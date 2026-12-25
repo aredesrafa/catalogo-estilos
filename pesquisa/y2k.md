@@ -1,0 +1,8 @@
+# Y2K
+Rótulo retrospectivo da estética de futurismo de consumo em torno da virada do milênio, não fundador único. O CARI atribui a pesquisa de arquivo a Evan Collins, Froyo Tam e Terrell Davis; a investigação original de 2014 mirava aproximadamente 1996–2003. Neo-Y2K é um revival posterior, distinto.
+- [CARI, Y2K Aesthetic](https://www.cari.institute/aesthetics/y2k-aesthetic) e [história do projeto](https://cari.institute/history): eletrônicos arredondados, metálicos, gradientes e futurismo pop. Galeria para referência, não repositório de assets; nada reproduzido.
+- [2Advanced Studios v1 (2000)](https://www.webdesignmuseum.org/flash-websites/2advanced-studios-v1-2000): captura original vista; composição digital de linhas, grelha, tipografia espaçada e linguagem tecnológica. Direitos dos criadores, sem reprodução.
+- [Matinee Sound & Vision (2000)](https://www.webdesignmuseum.org/exhibitions/matinee-sound-vision-2000): captura vista, objetos cromados em cápsulas, reflexos e navegação em volume. Inspira formas de interface, não copiar composição.
+- [Factory512 (2000)](https://www.webdesignmuseum.org/exhibitions/factory512-2000): captura vista, formas curvilíneas, cores fortes, camadas digitais e contraste tipográfico. Direitos dos criadores, sem reprodução.
+- [Apple: iMac 2001](https://www.apple.com/newsroom/2001/04/19Apple-Ships-5-Millionth-iMac/): comunicado original documenta carcaças coloridas translúcidas e relação com multimídia pessoal. Nenhuma marca ou produto reconhecível reproduzido.
+Regra: plástico colorido e cromo especular estruturam a interface como um dispositivo de mídia de um futuro imaginado em 2000. Não confundir com Frutiger Aero: não usar gramado, água, céu claro ou naturalismo.

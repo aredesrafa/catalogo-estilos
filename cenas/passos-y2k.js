@@ -1,0 +1,15 @@
+const path=require('path'),{Resvg}=require('@resvg/resvg-js'),sharp=require('sharp');
+const root=path.join(__dirname,'..'),bg='#262b6c',w='#eef4ff',lime='#caff58',cy='#39d8e8',violet='#6b33c3';
+const r=(x,y,ww,h,f,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+ww+'" height="'+h+'" rx="'+rx+'" fill="'+f+'"/>';
+const c=(x,y,z,f)=>'<circle cx="'+x+'" cy="'+y+'" r="'+z+'" fill="'+f+'"/>';
+const t=(x,y,v,n=32,col=w,f='Inter Tight')=>'<text x="'+x+'" y="'+y+'" font-family="'+f+'" font-weight="'+(f==='Inter Tight'?600:400)+'" font-size="'+n+'" fill="'+col+'">'+v+'</text>';
+const pol=(x,y,R,a)=>[x+R*Math.cos(a*Math.PI/180),y+R*Math.sin(a*Math.PI/180)].map(v=>v.toFixed(3)).join(' ');
+const sector=(x,y,R,a,b,col)=>'<path d="M'+x+' '+y+'L'+pol(x,y,R,a)+'A'+R+' '+R+' 0 0 1 '+pol(x,y,R,b)+'Z" fill="'+col+'"/>';
+const defs='<defs><linearGradient id="metal" x1="0" y1="0" x2="0.2" y2="1"><stop stop-color="#ffffff"/><stop offset=".33" stop-color="#9caad6"/><stop offset=".49" stop-color="#242e76"/><stop offset=".52" stop-color="#f8f8ff"/><stop offset="1" stop-color="#a4c5ec"/></linearGradient><radialGradient id="gel" cx=".28" cy=".22"><stop stop-color="#fff"/><stop offset=".28" stop-color="#a9a2ff"/><stop offset=".65" stop-color="#7242c8"/><stop offset="1" stop-color="#2e2675"/></radialGradient></defs>';
+const fonts=['InterTight-600.ttf','Michroma-400.ttf'].map(n=>path.join(root,'fonte/letras',n));
+async function rend(v,i){const png=new Resvg('<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600">'+defs+r(0,0,960,600,bg)+v+'</svg>',{font:{fontFiles:fonts,loadSystemFonts:false,defaultFontFamily:'Inter Tight'}}).render().asPng();await sharp(png).webp({quality:86}).toFile(path.join(root,'fonte/passos/y2k-'+i+'.webp'))}
+const disc=(x,y,R)=>c(x,y,R+4,'url(#metal)')+Array.from({length:120},(_,i)=>sector(x,y,R,i*3,(i+1)*3.1,['#e4e8ff','#bfb1f5','#8de2ef','#eefab4','#a5b5ea','#e3a2f5'][Math.floor(i/20)%6])).join('')+Array.from({length:14},(_,i)=>'<circle cx="'+x+'" cy="'+y+'" r="'+(R*(.25+i*.049))+'" fill="none" stroke="#fff" opacity=".35" stroke-width="1.5"/>').join('')+c(x,y,R*.19,'url(#gel)');
+(async()=>{await rend(t(48,67,'01 / MATERIAIS SINTÉTICOS',24)+r(55,150,270,330,'url(#metal)',90)+r(345,150,270,330,'url(#gel)',135)+r(635,150,270,330,lime,70)+t(60,525,'CROMO',26)+t(350,525,'GEL VIOLETA',26)+t(640,525,'LIMA',26),0);
+await rend(t(48,67,'02 / DISCO IRIDESCENTE',24)+disc(360,305,215)+t(626,255,'REFLEXÃO',25)+t(626,296,'ANGULAR',25)+t(626,363,'CAMADAS',25)+t(626,404,'CONCÊNTRICAS',25),1);
+await rend(t(48,67,'03 / ARCO DE 270 GRAUS',24)+disc(317,305,170)+'<path d="M'+pol(317,305,197,135)+'A197 197 0 1 1 '+pol(317,305,197,405)+'" stroke="#141a50" stroke-width="18" fill="none"/><path d="M'+pol(317,305,197,135)+'A197 197 0 0 1 '+pol(317,305,197,245)+'" stroke="'+lime+'" stroke-width="14" fill="none" stroke-linecap="round"/>'+t(597,281,'23h41',50,lime,'Michroma')+t(597,334,'41 / 120 min',26)+t(597,389,'O número permanece',24)+t(597,422,'legível sem o efeito.',24),2);
+await sharp(path.join(root,'herois/y2k.webp')).resize(960,600,{fit:'cover'}).webp({quality:86}).toFile(path.join(root,'fonte/passos/y2k-3.webp'))})();
