@@ -1,0 +1,7 @@
+Design, texto, código, arte de caracteres, etapas e imagem conceitual do hero originais. Hero gerado para o projeto, retrato de terminal genérico fictício, não fotografia histórica. Nenhum áudio.
+Referências (sem reprodução de imagens ou código):
+Computer History Museum, VT100 https://www.computerhistory.org/revolution/input-output/14/349/1697 (foto copyright Mark Richards)
+Manual técnico DEC VT100 https://vt100.net/dec/ek-vt100-tm-002.pdf (documentação DEC)
+htop, screenshots https://htop.dev/screenshots.html (capturas do projeto, apenas consultadas)
+Microsoft Learn, Windows Terminal https://learn.microsoft.com/windows/terminal/ (referência oficial)
+IBM Plex Mono 400/600 e VT323 400: TTF originais OFL 1.1 já presentes em fonte/letras, LICENCAS.md, sem alteração; aliases locais no CSS.
