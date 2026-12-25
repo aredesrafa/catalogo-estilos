@@ -1,0 +1,10 @@
+Futurism / Oitava, O som tem peso.
+Interface, trajetória paramétrica SVG, ícones, cartaz e diagramas originais do catálogo. Hero: escultura abstrata imaginada e gerada em OpenAI ImageGen especificamente para este board. Sem áudio; nenhum ativo de terceiros incorporado.
+
+Referências visuais consultadas, sem reprodução:
+- Umberto Boccioni, Unique Forms of Continuity in Space (1913), MoMA. https://www.moma.org/collection/works/81179
+- F. T. Marinetti, A Tumultuous Assembly (1919), The Met; imagem restrita. https://www.metmuseum.org/art/collection/search/345679
+- Giacomo Balla, Dynamism of a Dog on a Leash (1912), Buffalo AKG Art Museum. © Estate of Giacomo Balla / ARS / SIAE. https://buffaloakg.org/blog/exhibition-spotlight%E2%80%94menagerie-animals-view%E2%80%94dogs
+- Formula E, Race Centre (2026); captura oficial protegida. https://www.fiaformulae.com/en/news/races/infosys-and-formula-e-launch-ai-powered-race-centre
+
+Oswald 700 e Inter Tight 400/600: fontes OFL 1.1 já licenciadas em LICENCAS.md e licencas/. Nenhuma fonte ou dependência nova.

@@ -18,15 +18,18 @@ S['retrofuturism']=P=>{const o='#e4572e',T='#0f6e73',Y='#f4b942',B='#f6ead2',N='
  g({transform:'rotate(-6 300 880)'},t(48,912,'Oitava',{f:'Yellowtail',fb:'cursive',s:150,c:B}))+star(690,872,74,26,7,Y,-90)+t(690,882,'105.8',{f:'Jost',s:32,w:700,c:N,a:'m'})+
  t(56,968,'Concerto para a madrugada. Sábado, 23h',{f:'Jost',s:28,w:500,c:B})};
 
-S['futurism']=P=>{const F=(x,y,s,z,a,k='#12110f',f='Bodoni Moda',w=900)=>g({transform:`translate(${x} ${y}) rotate(${a})`},t(0,0,s,{f,fb:'serif',s:z,w,c:k}));
- return r(0,0,800,1000,'#e9d9b4')+
- n(15,i=>p(`M800 ${-60+i*24}L${-100+i*22} ${1000}L${-40+i*36} 1000Z`,['#c8321f','#e9d9b4','#1d4a5e','#e9d9b4','#e08a1e'][i%5],{opacity:.9}))+
- n(9,i=>c(250+i*34,640-i*46,190-i*14,'none',{stroke:'#12110f','stroke-width':9-i*.8,'stroke-dasharray':`${150-i*9} ${40+i*10}`,opacity:1-i*.06}))+
- p('M60 690L250 640L440 560L700 330L470 640L262 700Z','#12110f')+p('M250 640L700 330L300 560Z','#c8321f')+
- F(24,250,'zzz',84,-14)+F(140,228,'ZZZ',112,-18)+F(330,212,'UUU',118,-20,'#c8321f')+F(590,150,'M',170,-24)+
- F(40,420,'TA',130,8,'#1d4a5e')+F(196,440,'TA',92,4)+F(306,444,'ta',74,0)+F(376,444,'ta',50,-6)+F(424,438,'ta',32,-12)+
- F(486,770,'+ + +',84,-34,'#c8321f','Oswald',700)+F(560,832,'105.8',92,-34,'#12110f','Oswald',700)+
- r(0,846,800,154,'#12110f')+g({transform:'skewX(-16)'},t(290,962,'OITAVA',{f:'Oswald',s:128,w:700,c:'#e9d9b4',ls:2}))+t(790,884,'sábado 23h',{f:'Oswald',s:30,w:500,c:'#e08a1e',a:'e'})+F(490,846,'',1,0)+t(794,980,'concerto = madrugada + velocidade',{f:'Oswald',s:17.5,w:500,c:'#e9d9b4',a:'e'})};
+S['futurism']=P=>{
+ const I='#1d201f',B='#f3ead7',V='#c8321f',M='#745844';
+ const faixa=(i)=>p('M'+(15+i*16)+' '+(850-i*14)+' C'+(130+i*23)+' '+(770-i*3)+' '+(200+i*44)+' '+(765-i*43)+' '+(760+i*6)+' '+(235-i*16)+' Q'+(520+i*25)+' '+(510-i*21)+' '+(385+i*28)+' '+(695-i*15)+' Q'+(116+i*24)+' '+(830-i*13)+' '+(15+i*16)+' '+(850-i*14)+'Z',i%3===0?M:V,{opacity:.35+i*.07});
+ return r(0,0,800,1000,B)+r(35,35,730,4,I)+
+ t(38,67,'RÁDIO OITAVA / FIG. 01',{f:'Inter Tight',s:19,w:600,c:I,ls:1.2})+
+ t(760,68,'105.8 FM',{f:'Inter Tight',s:19,w:600,c:V,a:'e'})+
+ n(7,i=>faixa(i))+
+ g({transform:'skewX(-7)'},t(85,255,'O SOM',{f:'Oswald',s:190,w:700,c:I,ls:-7}),t(95,419,'TEM',{f:'Oswald',s:180,w:700,c:V,ls:-6}),t(110,579,'PESO.',{f:'Oswald',s:185,w:700,c:I,ls:-6}))+
+ p('M36 856H764V959H36Z',I)+t(53,900,'CONCERTO PARA A MADRUGADA',{f:'Oswald',s:40,w:700,c:B})+
+ t(53,937,'SÁBADO 23H / DUAS HORAS DE PIANO',{f:'Inter Tight',s:22,w:600,c:B})+
+ t(760,987,'01 / TEMPO E MATÉRIA',{f:'Inter Tight',s:16,w:600,c:V,a:'e'});
+};
 
 S['cyberpunk']=P=>{
  const A='#b8f34c',K='#080d12',M='#152229',I='#dee9e5',G='#526461',R='#e5654e',ale=rnd(212);

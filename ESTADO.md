@@ -1,6 +1,6 @@
 # Estado
 
-Nove estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Dez estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 **Próximos na fila:** constructivism e memphis-design. Rótulo informal fica para o fim.
 
@@ -28,7 +28,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | Estilo | Origem | Board | Observação |
 |---|---|---|---|
 | retrofuturism | nome posterior | falta |  |
-| futurism | documentada | falta |  |
+| futurism | documentada | pronto | O som tem peso; rastros paramétricos, cinco peças e hero original |
 | cyberpunk | documentada | pronto | Frequência clandestina; espectro simulado, cinco peças e hero original |
 | solarpunk | documentada | falta |  |
 | steampunk | documentada | falta |  |
