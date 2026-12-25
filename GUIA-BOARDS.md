@@ -6,8 +6,8 @@ Modelos de qualidade: `boards/glassmorphism` (aprovado como modelo) e `boards/sk
 
 ## O que o dono do projeto pediu
 - Board no lugar do pôster: player, card de dashboard, formulário de contato, website (hero com imagem representativa e duas seções) e admin SaaS com cadastro de cliente.
-- "é importante pesquisar e usar referências": vale para todo estilo.
-- "mostrar o que você realmente é capaz de fazer com código para uma interface deslumbrante". Exemplo com cara de artificial é o principal motivo de recusa.
+- Pesquisar e usar referências, em todo estilo.
+- Uma interface que impressione pelo que o código consegue fazer. Exemplo com cara de artificial é o principal motivo de recusa.
 - O efeito visual vem antes da acessibilidade, porque é conceitual. Mantenha o que não custa nada ao visual: rótulo, foco visível, teclado, movimento reduzido.
 - Imagem do hero coerente com o estilo, com rascunho na paleta do board antes de gerar.
 
@@ -67,10 +67,12 @@ A imagem precisa ser coerente com o estilo. Nem sempre é fotorrealismo: às vez
 - **Foto**: algo real que nasceu do estilo, com licença que permita o uso (domínio público, CC0 ou CC com crédito). Autor, licença e link vão para `CREDITOS.txt` e `refs`.
 - **Recriação**: um exemplar genérico e plausível, sem copiar obra protegida, produto ou marca.
 - **Ilustração**: desenho, colagem ou composição gráfica. Se der para fazer em código, faça: sai exato e na paleta.
+
+Quem faz o board faz a imagem, no próprio ambiente. O caminho preferido é código (Blender por Python em `cenas/`, SVG ou canvas), que sai na paleta e pode ser refeito. Se vier de um gerador de imagem, `CREDITOS.txt` diz.
 A rádio não precisa aparecer na imagem quando ela força algo artificial.
 
 1. Primeiro o rascunho, com a **paleta real do board**, a composição e os elementos. A esquerda calma para o título, o objeto inteiro no recorte do celular.
-2. Escreva `rascunhos/<slug>.md`: tipo, paleta em hex, luz, materiais e textura, o que é cada elemento, o que manter, o que refinar, o que não pode aparecer. Só depois use gerador de imagem, se for usar.
+2. Escreva `rascunhos/<slug>.md`: tipo, paleta em hex, luz, materiais e textura, o que é cada elemento, o que manter, o que refinar, o que não pode aparecer. Só depois gere a imagem.
 3. A imagem do board fica em `herois/<slug>.png` ou `.jpg` (1536 x 1024). **Compare com o board** antes de aceitar: se destoar em cor ou textura, ajuste o `.md` e refaça.
 
 ## Etapa 5: texto e prancha
@@ -85,6 +87,7 @@ A rádio não precisa aparecer na imagem quando ela força algo artificial.
 5. Diga no pull request o que não foi conferido (Safari e iPhone de verdade, por exemplo).
 
 ## Etapa 7: entregar
+O merge na `main` publica a página, que é pública. A entrega é sempre um pull request.
 1. Atualize a linha do estilo em `ESTADO.md`.
 2. Abra o pull request com imagens do board em 390 e 1200 px, as referências com link e o que veio de cada uma.
 

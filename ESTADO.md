@@ -2,7 +2,7 @@
 
 Dez estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
-**Próximos na fila:** constructivism e memphis-design. Rótulo informal fica para o fim.
+Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
 O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não foram conferidos em Safari.
 
