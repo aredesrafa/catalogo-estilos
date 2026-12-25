@@ -28,19 +28,29 @@ S['futurism']=P=>{const F=(x,y,s,z,a,k='#12110f',f='Bodoni Moda',w=900)=>g({tran
  F(486,770,'+ + +',84,-34,'#c8321f','Oswald',700)+F(560,832,'105.8',92,-34,'#12110f','Oswald',700)+
  r(0,846,800,154,'#12110f')+g({transform:'skewX(-16)'},t(290,962,'OITAVA',{f:'Oswald',s:128,w:700,c:'#e9d9b4',ls:2}))+t(790,884,'sábado 23h',{f:'Oswald',s:30,w:500,c:'#e08a1e',a:'e'})+F(490,846,'',1,0)+t(794,980,'concerto = madrugada + velocidade',{f:'Oswald',s:17.5,w:500,c:'#e9d9b4',a:'e'})};
 
-S['cyberpunk']=P=>{const Y='#f7ee2a',M='#ff1f6b',C='#1fe5e8',K='#07080d',R=rnd(42);
- const win=(x,y,w,h,k)=>{let s=r(x,y,w,h,k);for(let a=y+16;a<Math.min(y+h,760);a+=18)for(let b=x+10;b<x+w-10;b+=16)if(R()>.72)s+=r(b,a,8,9,[M,C,Y,'#ff9b3d'][R()*4|0],{opacity:(.35+R()*.6).toFixed(2)});return s};
- const cut=(x,y,w,h,f,q=26,o)=>p(`M${x} ${y}H${x+w-q}L${x+w} ${y+q}V${y+h}H${x+q}L${x} ${y+h-q}Z`,f,o);
- return `<defs>${lg(P+'s',[[0,'#07080d'],[.6,'#2a0b3d'],[1,'#a01257']])}${blur(P+'b',22)}<clipPath id="${P}1">${r(0,540,800,40,'#000')}</clipPath><clipPath id="${P}2">${r(0,610,800,22,'#000')}</clipPath></defs>`+r(0,0,800,1000,`url(#${P}s)`)+
- win(0,220,130,600,'#0d0f1a')+win(150,120,110,700,'#0a0c15')+win(560,170,120,640,'#0d0f1a')+win(700,60,110,760,'#0a0c15')+win(280,300,90,520,'#10121f')+win(430,240,100,600,'#0b0d17')+
- g({filter:`url(#${P}b)`},r(596,196,64,280,M,{opacity:.8}),r(60,300,56,190,C,{opacity:.6}))+r(596,196,64,280,'#1a0512',{stroke:M,'stroke-width':4})+['深','夜','放','送'].map((s,i)=>t(628,254+i*64,s,{f:'Shippori Mincho',fb:'serif',s:52,w:600,c:'#ffd6e4',a:'m'})).join('')+
- r(60,300,56,190,'#04191c',{stroke:C,'stroke-width':3})+['電','波'].map((s,i)=>t(88,370+i*70,s,{f:'Shippori Mincho',fb:'serif',s:46,w:600,c:'#d5ffff',a:'m'})).join('')+
- n(70,i=>{const x=R()*800,y=R()*820;return l(x.toFixed(0),y.toFixed(0),(x-7).toFixed(0),(y+34).toFixed(0),'#bfefff',1.4,{opacity:.3})})+
- cut(36,520,728,176,Y,34)+t(62,688,'OITAVA',{f:'Chakra Petch',s:216,w:700,c:K,ls:-6})+
- mv('glitch',0,0,0,g({'clip-path':`url(#${P}1)`},r(36,540,728,40,Y),t(80,688,'OITAVA',{f:'Chakra Petch',s:216,w:700,c:M,ls:-6}),t(72,688,'OITAVA',{f:'Chakra Petch',s:216,w:700,c:K,ls:-6})),g({'clip-path':`url(#${P}2)`},r(20,610,760,22,Y),t(36,688,'OITAVA',{f:'Chakra Petch',s:216,w:700,c:'#0aa9ad',ls:-6}),t(44,688,'OITAVA',{f:'Chakra Petch',s:216,w:700,c:K,ls:-6})))+
- cut(36,716,440,96,K,22,{stroke:C,'stroke-width':3})+t(60,758,'Concerto para a madrugada',{f:'Chakra Petch',s:28,w:700,c:C})+t(60,792,'sinal pirata, 105.8 FM',{f:'Chakra Petch',s:23,w:500,c:'#fff'})+
- cut(496,716,268,96,M,22)+t(630,782,'SÁB 23h',{f:'Chakra Petch',s:52,w:700,c:'#fff',a:'m'})+
- r(0,840,800,160,K)+n(34,i=>r(40+i*9.6,866,[2,5,3,7][i*7%4],70,Y))+t(40,966,'SEM LICENÇA / NÃO RASTREAR',{f:'Chakra Petch',s:22,w:500,c:Y})+n(12,i=>p(`M${470+i*26} 936L${490+i*26} 866H${504+i*26}L${484+i*26} 936Z`,i<7?Y:'#3a3710'))+t(764,966,'v.23',{f:'Chakra Petch',s:22,w:500,c:Y,a:'e'})};
+S['cyberpunk']=P=>{
+ const A='#b8f34c',K='#080d12',M='#152229',I='#dee9e5',G='#526461',R='#e5654e',ale=rnd(212);
+ // Uma rádio independente inserida na infraestrutura da cidade. O mesmo sinal ácido do board.
+ const tower=(x,y,w,h)=>r(x,y,w,h,M)+n(12,j=>n(5,k=>ale()>.74?r(x+10+k*(w-20)/5,y+13+j*22,6,9,ale()>.88?A:'#768c87',{opacity:.55}):''));
+ const ticks=n(81,i=>l(41+i*8.9,842,41+i*8.9,842+(i%10===0?14:6),G,1.4));
+ const bars=n(80,i=>{const f=88+i/79*20,h=10+112*[91.1,98.7,101.3,105.8].reduce((a,s)=>a+Math.exp(-Math.pow((s-f)/.47,2)),0)+7*Math.sin(i*2);return r(43+i*8.9,836-h,5,h,A,{opacity:.85})});
+ return '<defs>'+lg(P+'n',[[0,'#080d12'],[1,'#1b2c2e']])+'</defs>'+
+ r(0,0,800,1000,K)+r(0,0,800,560,'url(#'+P+'n)')+
+ tower(25,126,103,375)+tower(139,185,92,316)+tower(258,92,126,408)+tower(395,155,84,344)+tower(530,80,149,420)+tower(693,145,107,358)+
+ p('M0 20H800V100L0 260Z','#202d32')+p('M0 212L800 69V105L0 253Z','#405255')+r(0,251,39,312,'#27393d')+
+ p('M397 320H705L766 373V525H376V350Z','#202c30',{stroke:G,'stroke-width':2})+
+ r(418,359,312,26,A)+r(428,405,126,119,'#0b1518',{stroke:G,'stroke-width':3})+r(569,405,146,119,'#10191c',{stroke:G,'stroke-width':3})+
+ n(5,i=>r(586+i*24,435,13,49,i%3===0?A:'#61716a'))+p('M558 306V225H576V306M567 225L606 196', 'none',{stroke:I,'stroke-width':3})+
+ n(25,i=>{const x=ale()*800,y=ale()*560;return l(x,y,x-8,y+31,'#a0bab3',1,{opacity:.16})})+
+ r(0,540,800,460,K)+r(40,46,270,25,K)+t(49,65,'RETRANSMISSOR 08 / FLN',{f:'IBM Plex Mono',s:15,w:400,c:A})+
+ t(40,645,'OITAVA.',{f:'Chakra Petch',s:170,w:700,c:I,ls:-11})+
+ r(42,665,717,3,A)+t(43,707,'105.8 FM / SINAL LIVRE',{f:'IBM Plex Mono',s:24,w:400,c:A})+
+ r(41,722,718,120,M,{stroke:G,'stroke-width':1})+
+ n(5,i=>l(41,740+i*24,759,740+i*24,G,1,{opacity:.55}))+bars+ticks+
+ t(43,895,'CONCERTO PARA A MADRUGADA',{f:'Chakra Petch',s:36,w:700,c:I,ls:-.5})+
+ t(42,934,'SÁBADO 23h / DUAS HORAS DE PIANO',{f:'IBM Plex Mono',s:20,w:400,c:A})+
+ r(43,961,572,7,A)+r(627,961,132,7,R)+t(759,992,'01 / FREQUÊNCIA ABERTA',{f:'IBM Plex Mono',s:12,w:400,c:'#91a3a5',a:'e'});
+};
 
 S['solarpunk']=P=>{const G='#1f6b45',D='#123f2c',L='#7cb95a',O='#f2b134',S1='#ffe9a8',W=5,st={stroke:D,'stroke-width':W,'stroke-linejoin':'round'};
  const leaf=(x,y,a,s,f)=>g({transform:`translate(${x} ${y}) rotate(${a}) scale(${s})`},p('M0 0C22 -30 26 -76 0 -110C-26 -76 -22 -30 0 0Z',f,{stroke:D,'stroke-width':W/s}),l(0,0,0,-84,D,3/s));
@@ -158,3 +168,4 @@ S['techno-organic']=P=>{const tube=(d,w,k=['#0c1210','#34463f','#6f897c','#b9cdb
  n(8,i=>c(150+(i%2)*14,320+i*30,6,'#f0b04a'))+n(8,i=>c(650-(i%2)*14,320+i*30,6,'#f0b04a'))+
  p('M0 846C140 806 260 872 400 846S660 806 800 846V1000H0Z','#080c0a')+t(400,920,'oitava',{f:'Michroma',s:62,c:'#dbe8dc',a:'m',ls:4})+t(400,966,'concerto para a madrugada, sáb 23h, 105.8',{f:'Michroma',s:17.5,c:'#a9bfb0',a:'m'})};
 module.exports=S;
+

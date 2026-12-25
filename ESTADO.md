@@ -29,7 +29,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 |---|---|---|---|
 | retrofuturism | nome posterior | falta |  |
 | futurism | documentada | falta |  |
-| cyberpunk | documentada | falta |  |
+| cyberpunk | documentada | pronto | Frequência clandestina; espectro simulado, cinco peças e hero original |
 | solarpunk | documentada | falta |  |
 | steampunk | documentada | falta |  |
 | y2k | nome posterior | falta |  |
@@ -86,3 +86,4 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | neo-skeuomorphism | rótulo informal | falta |  |
 | data-driven-aesthetic | rótulo informal | falta |  |
 | technical-minimalism | rótulo informal | falta |  |
+
