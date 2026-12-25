@@ -1,0 +1,9 @@
+Brutalism / Oitava: Sinal bruto.
+Interface, diagramas, marca fictícia, cartaz, tramos de tempo e tabela originais. Hero: fotografia conceitual gerada com OpenAI ImageGen de estação civil de rádio imaginária, sem reproduzir prédio existente. Nenhuma textura nos componentes; nenhum áudio ou ativo de terceiros incorporado.
+Referências visuais e históricas:
+- Alison e Peter Smithson, Smithdon School, Historic England: texto oficial OGL v3.0, foto Historic England Archive consultada sem reprodução. https://historicengland.org.uk/listing/the-list/list-entry/1077909?section=official-list-entry
+- Barbican, fotos e artigo curatorial consultados sem reprodução. https://www.barbican.org.uk/s/barbicanfacts/
+- Lina Bo Bardi, estudo preliminar MASP (1968), texto curatorial. https://masp.org.br/acervo/obra/estudo-preliminar-esculturas-praticaveis-do-belvedere-do-museu-de-arte-trianon
+- David Copeland, Brutalist Web Design, CC BY-NC-SA 4.0. Site consultado, sem cópia de texto, imagem ou código. https://brutalist-web.design/
+- Brutalist Websites, arquivo consultado sem reproduzir capturas. https://brutalistwebsites.com/
+Archivo Black, Arimo e Space Mono: OFL 1.1 já licenciadas. Sem dependência nova.

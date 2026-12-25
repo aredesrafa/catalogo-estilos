@@ -6,18 +6,14 @@ S['minimalism']=P=>{const B='#f6f5f0',I='#161716',A='#2447d3';
  l(61,630,739,630,'#d5d6cf',1.5)+l(61,630,293,630,I,1.5)+c(293,630,13,A)+t(61,670,'23h',{f:'Inter Tight',s:21,w:400,c:'#686b65'})+t(400,670,'0h',{f:'Inter Tight',s:21,w:400,c:'#686b65',a:'m'})+t(739,670,'1h',{f:'Inter Tight',s:21,w:400,c:'#686b65',a:'e'})+
  t(61,904,'Concerto para a madrugada',{f:'Inter Tight',s:28,w:500,c:I})+t(61,937,'Sábado, 23h',{f:'Inter Tight',s:23,w:400,c:'#686b65'})+c(703,910,35,I)+play(706,910,24,B)};
  
-S['brutalism']=P=>{const T=(x,y,s,o)=>t(x,y,s,{f:'Tinos',fb:'serif',s:26,...o}),B='#0000ee',u={'text-decoration':'underline',c:B};
- const td=(y,a,b)=>r(24,y,300,48,'none',{stroke:'#808080','stroke-width':2})+r(324,y,452,48,'none',{stroke:'#808080','stroke-width':2})+T(36,y+33,a,{w:700})+T(336,y+33,b);
- return r(0,0,800,1000,'#fff')+T(24,46,'index',u)+T(100,46,'|')+T(122,46,'programa',u)+T(236,46,'|')+T(258,46,'arquivo',u)+T(352,46,'|')+T(374,46,'contato',u)+
- l(24,68,776,68,'#808080',2)+l(24,70,776,70,'#dcdcdc',2)+
- T(10,246,'OITAVA',{s:216,w:700,ls:-9})+
- T(24,306,'Rádio. 105.8 FM. Transmitindo desde sempre, sem logotipo.',{s:28})+
- td(338,'Programa','Concerto para a madrugada')+td(386,'Quando','Sábado, 23h')+td(434,'Formato','audio/mpeg, 128 kbps')+td(482,'Última edição','ontem')+
- r(24,560,220,56,'#efefef',{stroke:'#555','stroke-width':3})+T(134,597,'Tocar agora',{a:'m'})+T(262,597,'(abre em outra janela)',{c:'#555'})+
- l(24,652,776,652,'#808080',2)+T(24,700,'Lista de músicas',{s:38,w:700})+
- ['Abertura, 4:12','Marés, 6:03','Sem título, 3:47','Vento de sul, 8:20'].map((s,i)=>c(48,734+i*40,5,'#000')+T(66,743+i*40,s,u)).join('')+
- t(24,934,'404 locutor não encontrado',{f:'Space Mono',fb:'monospace',s:24,c:'#f00'})+T(24,974,'Voltar ao topo',u)};
-
+S['brutalism']=P=>{const B='#eaeae4',I='#171817',G='#babbb5',A='#163bb5';
+return r(0,0,800,1000,B)+r(0,0,800,70,I)+t(38,44,'OITAVA / TRANSMISSÃO',{f:'Space Mono',s:22,c:B})+t(762,44,'105.8 FM',{f:'Space Mono',s:22,c:B,a:'e'})+
+r(0,70,800,359,G)+l(0,429,800,429,I,3)+t(29,229,'SINAL',{f:'Archivo Black',s:184,c:I,ls:-11})+t(29,393,'BRUTO.',{f:'Archivo Black',s:177,c:I,ls:-10})+
+t(37,479,'POSIÇÃO NO PROGRAMA',{f:'Space Mono',s:22,c:I})+
+n(12,i=>r(37+(i%6)*121,508+Math.floor(i/6)*104,121,104,i===4?I:i<4?G:B,{stroke:I,'stroke-width':2})+t(47+(i%6)*121,538+Math.floor(i/6)*104,String(i+1).padStart(2,'0'),{f:'Space Mono',s:19,c:i===4?B:I})+t(47+(i%6)*121,587+Math.floor(i/6)*104,((23+Math.floor(i/6))%24).toString().padStart(2,'0')+':'+String((i%6)*10).padStart(2,'0'),{f:'Space Mono',s:25,c:i===4?B:I,ls:-1}))+
+t(37,759,'TRAMO 05 / 12',{f:'Space Mono',s:21,c:I})+t(762,759,'23h41',{f:'Space Mono',s:26,c:A,a:'e'})+
+r(0,806,800,194,I)+t(37,865,'Concerto para a madrugada',{f:'Arimo',s:37,w:700,c:B})+t(37,904,'Sábado, 23h',{f:'Space Mono',s:24,c:B})+r(37,925,292,53,B)+t(183,959,'OUVIR AGORA',{f:'Space Mono',s:24,c:A,a:'m'})};
+ 
 S['neobrutalism']=P=>{const K='#111',bx=(x,y,w,h,f,q=0,d=14)=>r(x+d,y+d,w,h,K,{rx:q})+r(x,y,w,h,f,{rx:q,stroke:K,'stroke-width':6});const A=(x,y,s,o)=>t(x,y,s,{f:'Archivo Black',c:K,...o});
  return r(0,0,800,1000,'#ffd93d')+n(9,i=>n(12,j=>c(40+i*90,40+j*90,3,'#111',{opacity:.25})))+
  bx(48,52,540,150,'#fff')+A(74,160,'OITAVA',{s:104,ls:-3})+
