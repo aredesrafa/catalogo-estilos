@@ -1,0 +1,9 @@
+Minimalism / Oitava: O tempo de ouvir.
+Projeto original de interface, marca fictícia, cartaz, seleção geométrica e etapas. Fotografia conceitual da esfera mineral criada com OpenAI ImageGen para o catálogo; não reproduz escultura ou objeto existente. Nenhum áudio, código ou imagem de terceiros incorporados.
+
+Referências consultadas, sem reprodução:
+- Frank Stella, The Marriage of Reason and Squalor, II (1959), MoMA. https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/frank-stella-the-marriage-of-reason-and-squalor-ii-1959/
+- Donald Judd, Untitled (Stack), 1967, MoMA; © Judd Foundation / Artists Rights Society. https://www.moma.org/collection/works/81324
+- John Pawson, Plain Space (2010), Design Museum, fotos de Gilbert McCarragher. https://designmuseum.org/designers/john-pawson
+- Kate Moran, The Characteristics of Minimalism in Web Design (2015), Nielsen Norman Group; capturas de sites e artigo consultados. https://www.nngroup.com/articles/characteristics-minimalism/
+Inter Tight: OFL 1.1 (400, 500, 600, 700), já licenciada no catálogo. Nenhuma dependência nova.

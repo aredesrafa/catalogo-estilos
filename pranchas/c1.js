@@ -1,12 +1,11 @@
 const {t,r,c,e,l,p,g,n,mv,lg,rg,blur,sh,ish,grain,rnd,pol,arc,play}=require('./lib.js');
 const S={};
-S['minimalism']=P=>r(0,0,800,1000,'#fbfbfa')+
- t(72,112,'Oitava',{s:40,w:500,c:'#111',ls:-1})+
- l(72,640,728,640,'#111',1.5)+mv('float',600,640,0,c(601,640,13,'#111'))+
- t(601,600,'105.8',{s:22,w:500,c:'#111',a:'m'})+
- t(72,904,'Concerto para a madrugada',{s:22,c:'#111'})+t(72,936,'Sábado, 23h',{s:22,c:'#767676'})+
- c(700,908,28,'#111')+play(700,908,17,'#fbfbfa');
-
+S['minimalism']=P=>{const B='#f6f5f0',I='#161716',A='#2447d3';
+ return r(0,0,800,1000,B)+t(61,91,'oitava',{f:'Inter Tight',s:47,w:600,c:I,ls:-3})+t(739,89,'105.8 FM',{f:'Inter Tight',s:24,w:400,c:I,a:'e'})+
+ t(54,323,'O tempo',{f:'Inter Tight',s:120,w:500,c:I,ls:-5})+t(54,442,'de ouvir.',{f:'Inter Tight',s:120,w:500,c:I,ls:-5})+
+ l(61,630,739,630,'#d5d6cf',1.5)+l(61,630,293,630,I,1.5)+c(293,630,13,A)+t(61,670,'23h',{f:'Inter Tight',s:21,w:400,c:'#686b65'})+t(400,670,'0h',{f:'Inter Tight',s:21,w:400,c:'#686b65',a:'m'})+t(739,670,'1h',{f:'Inter Tight',s:21,w:400,c:'#686b65',a:'e'})+
+ t(61,904,'Concerto para a madrugada',{f:'Inter Tight',s:28,w:500,c:I})+t(61,937,'Sábado, 23h',{f:'Inter Tight',s:23,w:400,c:'#686b65'})+c(703,910,35,I)+play(706,910,24,B)};
+ 
 S['brutalism']=P=>{const T=(x,y,s,o)=>t(x,y,s,{f:'Tinos',fb:'serif',s:26,...o}),B='#0000ee',u={'text-decoration':'underline',c:B};
  const td=(y,a,b)=>r(24,y,300,48,'none',{stroke:'#808080','stroke-width':2})+r(324,y,452,48,'none',{stroke:'#808080','stroke-width':2})+T(36,y+33,a,{w:700})+T(336,y+33,b);
  return r(0,0,800,1000,'#fff')+T(24,46,'index',u)+T(100,46,'|')+T(122,46,'programa',u)+T(236,46,'|')+T(258,46,'arquivo',u)+T(352,46,'|')+T(374,46,'contato',u)+
