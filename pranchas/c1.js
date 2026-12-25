@@ -20,18 +20,11 @@ S['neobrutalism']=P=>{const K='#191919',B='#fff8eb',V='#b9a5ff',A='#e5fc52',bx=(
  bx(37,414,716,303,B,13)+n(14,i=>{const vs=[18,21,20,26,31,29,36,42,47,45,58,71,78,84],h=vs[i]*2.65,x=63+48*i;return i===9?r(x+6,670-h+6,35,h,A,{stroke:K,'stroke-width':4}):bx(x,670-h,35,h,V,5)})+
  bx(37,758,716,188,A,13)+T(61,827,'Concerto para',45,{ls:-2})+T(61,878,'a madrugada',45,{ls:-2})+t(62,920,'Sábado, 23h',{f:'Familjen Grotesk',s:25,w:700,c:K})+bx(620,813,100,102,B,9)+play(669,860,45,K)};
  
-S['neumorphism']=P=>{const B='#e3e8ef',T='#5b6678',o=`filter:url(#${P}o)`;
- return `<defs>${sh(P+'o',[[-14,-14,16,'#ffffff',1],[14,14,18,'#a9b4c6',.75]],.6)}${ish(P+'i',[[9,9,8,'#a3afc2',.85],[-9,-9,8,'#ffffff',1]])}${sh(P+'s',[[-7,-7,8,'#ffffff',1],[7,7,9,'#a9b4c6',.8]],.7)}${lg(P+'g',[[0,'#eef2f7'],[1,'#d6dce6']],1,1)}</defs>`+
- r(0,0,800,1000,B)+r(90,80,620,840,B,{rx:72,filter:`url(#${P}o)`})+
- t(400,168,'Oitava',{s:38,w:700,c:T,a:'m',ls:.5})+t(400,204,'105.8 FM',{s:24,w:500,c:'#6c788b',a:'m'})+
- c(400,410,160,B,{filter:`url(#${P}o)`})+c(400,410,124,'#dfe5ed',{filter:`url(#${P}i)`})+c(400,410,78,`url(#${P}g)`,{filter:`url(#${P}s)`})+
- mv('sweep',400,410,0,c(400,352,8,'#5a7be8'))+
- t(400,636,'Concerto para a madrugada',{s:28,w:600,c:T,a:'m'})+t(400,672,'Sábado, 23h',{s:23,w:500,c:'#6c788b',a:'m'})+
- r(160,704,480,22,B,{rx:11,filter:`url(#${P}i)`})+r(163,707,290,16,'#5a7be8',{rx:8})+c(453,715,19,B,{filter:`url(#${P}s)`})+
- c(400,820,54,B,{filter:`url(#${P}s)`})+play(402,820,32,'#5a7be8')+
- c(250,820,38,B,{filter:`url(#${P}s)`})+c(550,820,38,B,{filter:`url(#${P}s)`})+
- p('M262 804L240 820L262 836ZM236 804V836',T,{stroke:T,'stroke-width':4,'stroke-linejoin':'round'})+p('M538 804L560 820L538 836ZM564 804V836',T,{stroke:T,'stroke-width':4,'stroke-linejoin':'round'})};
-
+S['neumorphism']=P=>{const B='#dce3eb',D='#24374d',A='#2e58a9';return '<defs>'+sh(P+'s',[[-12,-12,15,'#f8fcff',1],[12,12,15,'#a0afc2',1]],.6)+ish(P+'i',[[8,8,10,'#a0afc2',1],[-8,-8,10,'#f8fcff',1]])+'</defs>'+
+r(0,0,800,1000,B)+t(63,95,'oitava',{f:'Inter Tight',s:48,w:600,c:D,ls:-3})+t(737,91,'105.8 FM',{f:'Inter Tight',s:23,w:600,c:D,a:'e'})+
+c(400,414,244,B,{filter:'url(#'+P+'s)'})+c(400,414,204,'#b8c7d8')+p('M400 210 A204 204 0 0 1 575 520','none',{stroke:A,'stroke-width':15,'stroke-linecap':'round'})+c(400,414,181,B,{filter:'url(#'+P+'i)'})+t(400,387,'23:41',{f:'Inter Tight',s:90,w:600,c:D,a:'m',ls:-5})+t(400,431,'79 min restantes',{f:'Inter Tight',s:26,w:500,c:D,a:'m'})+c(400,499,43,B,{filter:'url(#'+P+'s)'})+play(400,499,31,A)+
+t(400,746,'Matéria silenciosa.',{f:'Inter Tight',s:64,w:600,c:D,a:'m',ls:-3})+t(400,805,'Concerto para a madrugada',{f:'Inter Tight',s:30,w:500,c:D,a:'m'})+t(400,851,'Sábado, 23h',{f:'Inter Tight',s:23,w:500,c:D,a:'m'})+r(227,890,346,58,B,{rx:29,filter:'url(#'+P+'s)'})+t(400,926,'Ouvir agora',{f:'Inter Tight',s:26,w:600,c:A,a:'m'})};
+ 
 S['glassmorphism']=P=>`<image href="fotos/vidro-0.jpg" width="800" height="1000"/>`+mv('fade',400,500,.7,`<image href="fotos/vidro-4.jpg" width="800" height="1000"/>`);
 
 S['skeuomorphism']=P=>`<image href="fotos/aparelho-0.jpg" width="800" height="1000"/>`+mv('fade',400,500,.7,`<image href="fotos/aparelho-1.jpg" width="800" height="1000"/>`);
