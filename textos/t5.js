@@ -31,22 +31,6 @@ u:'Calçados, música eletrônica, robótica, ferramentas.',a:'Sinal de perigo f
 v:['The Designers Republic, capas da Warp','Wipeout (1995)','Hyper Industrial, Adobe Express (2026)'],
 e:'Tudo parece especificação, e quase tudo é: programa, frequência e janela de operação.',s:[1,2,3,4]},
 
-{n:'Neo-Skeuomorphism',y:'2019 como neumorfismo, retorno em 2025',ys:2025.3,o:'Comunidade on-line; Califórnia',k:'inf',
-d:'O tato de volta, sem a fantasia: luz e material bem renderizados num objeto só.',
-h:'O termo vive sobretudo como explicação de neumorfismo, contração de “novo” e “skeuomorfismo”. No sentido mais amplo, o marco é o relançamento do Airbnb em 13 de maio de 2025, com ícones 3D animados; Kyle Chayka chamou aquilo de design hipertexturizado. Semanas depois veio o Liquid Glass, e a imprensa falou em golpe no flat. Não há definição consensual.',
-ax:['Neogrotesca atual, grande e limpa','Neutro claro com um objeto vivo','Objeto único, arestas suaves','Luz física, borracha, vidro, LED','Herói isolado, interface plana em volta'],
-u:'Ícones de produto, áudio, casa conectada, microinterações.',a:'O realismo custa produção e desempenho. Concentre-o num ponto e deixe o resto plano.',
-v:['Ícones do Airbnb (maio de 2025)','Apple Liquid Glass (junho de 2025)','Conceitos neumórficos (2019 e 2020)'],
-e:'Um botão que dá vontade de girar, sem madeira nem parafuso. O material não finge ser outro aparelho.',s:[1,3,4,5]},
-
-{n:'Data-driven Aesthetic',y:'Raízes de 1983 a 2017',ys:2005,o:'Estados Unidos e Itália',k:'inf',
-d:'O dado define a forma: a imagem é consequência da medição.',
-h:'O nome teórico mais próximo é info-aesthetics, projeto de Lev Manovich iniciado em 2000. Edward Tufte publicou The Visual Display of Quantitative Information em 1983; Nicholas Felton começou seus relatórios anuais em 2005; Giorgia Lupi lançou o manifesto Data Humanism em 2017. Eles puxam para lados opostos: Tufte corta o supérfluo, Lupi defende o subjetivo, e Refik Anadol usa dados como matéria sem mostrá-los.',
-ax:['Neutra e pequena, com anotações','Escala sequencial com sentido','Anel, barra, ponto, matriz','Nenhuma que não seja dado','A estrutura do conjunto define o layout'],
-u:'Relatórios, jornalismo, música, identidades generativas.',a:'Bonito e ilegível é decoração. Sempre diga o que é medido, em que unidade e de onde vem.',
-v:['Tufte, The Visual Display (1983)','Feltron Annual Reports (desde 2005)','Refik Anadol, Unsupervised (2022 e 2023)'],
-e:'Sete anéis são os dias, 24 fatias são as horas. O cartaz só anuncia o que o pico mostra. Dados fictícios.',s:[1,2,3,4,5]},
-
 {n:'Technical Minimalism',y:'Raízes de 1955 a 2011',ys:1956,o:'Frankfurt e Estocolmo',k:'inf',
 d:'O aparelho bem resolvido: poucos controles, rótulo exato, um ponto de cor.',
 h:'É etiqueta recente, sem autor. A raiz alemã é Dieter Rams, na Braun desde 1955, com o SK 4 (1956) feito com Hans Gugelot e os dez princípios do fim dos anos 1970. A outra referência constante é o OP-1, da Teenage Engineering (2011). Só que Jesper Kouthoofd cita o Casio VL-1 e os sintetizadores japoneses como influência, não Rams: a filiação que se repete por aí é analogia visual.',

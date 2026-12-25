@@ -2,7 +2,7 @@
   "name": "catalogo-estilos",
   "version": "1.0.0",
   "private": true,
-  "description": "Catálogo visual de 56 estilos de design, com boards de interface",
+  "description": "Catálogo visual de 54 estilos de design, com boards de interface",
   "engines": { "node": ">=22.22.2" },
   "scripts": {
     "montar": "node fonte/montar.js",

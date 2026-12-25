@@ -169,6 +169,4 @@ Ponto de partida, a confirmar na pesquisa de cada estilo. Se não houver foto co
 | editorial-minimalism | foto | uma imagem só, com muito branco |
 | neo-bauhaus | ilustração | círculo, quadrado e triângulo em código |
 | techno-industrial | recriação | peça usinada com etiqueta técnica |
-| neo-skeuomorphism | recriação | um objeto só, luz e material bem feitos |
-| data-driven-aesthetic | ilustração | a imagem sai de um conjunto de dados real |
 | technical-minimalism | recriação | aparelho genérico de poucos controles |

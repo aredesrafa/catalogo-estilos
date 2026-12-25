@@ -1,6 +1,6 @@
 # Catálogo de estilos de design
 
-Página única, em português, que explica 56 estilos de design (origem, elementos, quando usar, cuidado, fontes) e refaz o mesmo anúncio de uma rádio fictícia, a Oitava 105.8, uma vez em cada estilo. Aos poucos, o pôster de cada estilo vira um **board** de interface que funciona: player, dashboard, contato, website e admin. Veja `ESTADO.md` para saber quais já viraram.
+Página única, em português, que explica 54 estilos de design (origem, elementos, quando usar, cuidado, fontes) e refaz o mesmo anúncio de uma rádio fictícia, a Oitava 105.8, uma vez em cada estilo. Aos poucos, o pôster de cada estilo vira um **board** de interface que funciona: player, dashboard, contato, website e admin. Veja `ESTADO.md` para saber quais já viraram.
 
 O leitor é um Product Designer sênior. O que se julga aqui é a qualidade visual e a experiência de uso, não só o código passar.
 
@@ -32,7 +32,7 @@ O leitor é um Product Designer sênior. O que se julga aqui é a qualidade visu
 5. A imagem do hero é feita por quem faz o board: foto livre, recriação em 3D ou ilustração, conforme a tabela do guia. Não dependa de outra pessoa nem do computador dela para gerar imagem.
 6. Nada de marca, personagem ou obra reconhecível. Código, imagem ou fonte de terceiros só com licença que permita, e com crédito em `CREDITOS.txt` e `LICENCAS.md`.
 7. Dependência nova só com motivo no pull request.
-8. Aurora UI e Bento UI foram retirados a pedido. Não volte com eles.
+8. Aurora UI, Bento UI, Neo-Skeuomorphism e Data-driven Aesthetic foram retirados a pedido. Não volte com eles.
 
 ## Como propor uma mudança
 1. Atualize a `main` e veja os pull requests abertos: um estilo com pull request aberto está ocupado.

@@ -2,7 +2,7 @@
 
 No ar: https://aredesrafa.github.io/catalogo-estilos/
 
-56 estilos, um único briefing. Cada um tem origem, elementos, quando usar, cuidados, fontes e um exemplo original; parte deles já tem um board de interface que funciona.
+54 estilos, um único briefing. Cada um tem origem, elementos, quando usar, cuidados, fontes e um exemplo original; parte deles já tem um board de interface que funciona.
 
 ```
 npm ci

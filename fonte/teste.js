@@ -1,4 +1,4 @@
-// A página inteira em jsdom: índice, os 56 estilos, comparação, busca e teclado. Uso: node fonte/teste.js <largura>
+// A página inteira em jsdom: índice, os 54 estilos, comparação, busca e teclado. Uso: node fonte/teste.js <largura>
 const {JSDOM, VirtualConsole} = require('jsdom'), fs = require('fs');
 const P = __dirname + '/../pagina/';
 const vc = new VirtualConsole(); const err = [];
@@ -18,6 +18,8 @@ const $ = s => w.document.querySelector(s), $$ = s => [...w.document.querySelect
   console.log('imagens que faltam', $$('#parede img').filter(i => !fs.existsSync(P + i.getAttribute('src'))).length, 'menções', (html.match(/aurora ui|bento ui|aurora-ui|bento-ui/gi) || []).length);
   console.log('parede', $$('#parede img').length, $$('#parede .faixa').length);
   const ruins = [];
+  const estilos = JSON.parse($('#dados').textContent).estilos;
+  if (estilos.length !== 54 || estilos.some(x => ['neo-skeuomorphism','data-driven-aesthetic'].includes(x.slug)) || !estilos.some(x => x.slug === 'skeuomorphism') || /neo-skeuomorphism|data-driven-aesthetic/i.test(html)) ruins.push('catálogo: remoção de Neo-Skeuomorphism e Data-driven Aesthetic');
   for (const x of JSON.parse($('#dados').textContent).estilos) {
     await go(x.slug);
     const ok = $('#estacao h1').textContent === x.n && (x.board ? $('#estacao .casa').shadowRoot && $$('#estacao .passos li').length : $('#estacao .prancha svg')) && $$('#estacao .vizinhos li').length && $$('#estacao .fontes a').length && !$('#estacao').hidden;

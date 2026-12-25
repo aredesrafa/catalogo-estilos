@@ -5,7 +5,7 @@ module.exports=[
 ['flat-design','corporate-memphis','Flat é regra de superfície e serve a qualquer tema. Corporate Memphis é um gênero de ilustração de figuras que usa essa superfície.'],
 ['swiss-design','swiss-modernism','O primeiro é o movimento impresso de 1950 e 1960: proporção, papel e tinta. O segundo é o reúso atual em tela: corpo que estoura, grade desenhada, estado ativo.'],
 ['bauhaus','neo-bauhaus','A escola usava primárias e ligava forma a função. O revival troca a paleta, soma gradiente e grão e trata a forma como módulo animável.'],
-['skeuomorphism','neo-skeuomorphism','O antigo copia um objeto existente, com madeira e parafuso. O novo inventa um objeto e investe em luz e material, cercado de interface plana.'],
+['skeuomorphism','neumorphism','No skeuomorphism, a interface representa objetos e materiais conhecidos. O neumorphism cria relevo contínuo com a própria cor da superfície, sem necessariamente imitar um objeto físico.'],
 ['cyber-minimalism','technical-minimalism','Um é tela: preto, brilho e mistério. O outro é aparelho: claro, medido e rotulado.'],
 ['brutalism','neobrutalism','O brutalismo não decora, usa o que o navegador dá. O neobrutalismo decora com crueza: contorno, cor e sombra dura são escolhas de estilo.'],
 ['brutalism','anti-design','O NN/g separa bem: o brutalismo é cru, o antidesign é intencionalmente feio ou desorientador.'],
@@ -47,8 +47,6 @@ module.exports=[
 ['techno-industrial','hud-fui-design','O techno-industrial é impresso sobre o objeto. O FUI é projetado em luz.'],
 ['techno-industrial','cyberpunk','O cyberpunk conta uma história de cidade. O techno-industrial finge um manual.'],
 ['monochromatic','minimalism','Uma cor só não significa poucos elementos. O monocromático limita o matiz; o minimalismo, a quantidade.'],
-['data-driven-aesthetic','hud-fui-design','No data-driven cada marca responde a um valor. No FUI a densidade é cenográfica.'],
-['data-driven-aesthetic','swiss-design','O suíço organiza informação dada. O data-driven deixa a informação gerar a forma.'],
 ['handcrafted','wabi-sabi','O artesanal mostra a mão de quem faz. O wabi-sabi mostra o tempo que passou depois.'],
 ['pop-art','flat-design','A cor chapada é comum aos dois. A pop comenta o consumo com retícula e contorno; o flat só quer ser claro.'],
 ['quiet-luxury','editorial-minimalism','O quiet luxury fala por material e marca discreta. O editorial minimalista fala por imagem e composição.']
