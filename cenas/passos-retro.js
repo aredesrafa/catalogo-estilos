@@ -1,0 +1,13 @@
+// Diagramas de construção do cronômetro orbital. Imagens próprias.
+const sharp=require('sharp'),path=require('path'),dir=path.join(__dirname,'../fonte/passos');
+const I='#163c3f',B='#f3ebd3',C='#d45231',Y='#eab852',M='#a8c9b7';
+const cos=Math.cos,sin=Math.sin,tilt=-.35;
+function xy(f){const a=Math.PI-2*Math.PI*f,x=270*cos(a),y=89*sin(a);return [480+x*cos(tilt)-y*sin(tilt),300+x*sin(tilt)+y*cos(tilt)]}
+function arc(a,b){return Array.from({length:81},(_,i)=>xy(a+(b-a)*i/80)).map(([x,y],i)=>(i?'L':'M')+x.toFixed(2)+' '+y.toFixed(2)).join(' ')}
+const svg=(body)=>'<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600"><defs><clipPath id="pl"><circle cx="480" cy="300" r="106"/></clipPath><pattern id="dot" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="'+I+'" opacity=".28"/></pattern></defs><rect width="960" height="600" fill="'+B+'"/><rect x="29" y="29" width="902" height="542" fill="none" stroke="'+I+'" stroke-width="2"/>'+body+'</svg>';
+const ring=(a,b,color,extra='')=>'<path d="'+arc(a,b)+'" stroke="'+color+'" stroke-width="4" fill="none" '+extra+'/>';
+const [x,y]=xy(.34);
+const base='<path d="M120 300H840M480 90V510" stroke="'+I+'" opacity=".3" stroke-dasharray="4 6"/><circle cx="480" cy="300" r="106" fill="none" stroke="'+I+'" stroke-width="2"/>';
+const planeta='<circle cx="480" cy="300" r="106" fill="'+C+'" stroke="'+I+'" stroke-width="3"/><g clip-path="url(#pl)"><path d="M365 256Q480 198 595 246V288Q480 250 365 297Z" fill="'+Y+'"/><path d="M365 330Q480 287 595 333V385Q480 346 365 390Z" fill="'+M+'"/><circle cx="480" cy="300" r="106" fill="url(#dot)"/></g>';
+const point='<circle cx="'+x+'" cy="'+y+'" r="21" fill="'+B+'" stroke="'+I+'" stroke-width="2"/><circle cx="'+x+'" cy="'+y+'" r="13" fill="'+C+'"/>';
+(async()=>{let s=[svg(base+ring(0,1,I)+'<circle cx="480" cy="300" r="270" fill="none" stroke="'+I+'" stroke-dasharray="3 9" opacity=".35"/>'+point),svg(ring(.5,1,C,'stroke-dasharray="8 7"')+'<circle cx="480" cy="300" r="106" fill="'+M+'" stroke="'+I+'" stroke-width="3"/>'+ring(0,.5,I)+point),svg(ring(.5,1,C,'stroke-dasharray="8 7"')+planeta+ring(0,.5,I)+ring(0,.34,C)+point+'<rect x="79" y="68" width="65" height="37" fill="'+I+'"/><rect x="154" y="68" width="65" height="37" fill="'+C+'"/><rect x="229" y="68" width="65" height="37" fill="'+Y+'"/><rect x="304" y="68" width="65" height="37" fill="'+M+'"/>')];for(let i=0;i<s.length;i++)await sharp(Buffer.from(s[i])).webp({quality:87}).toFile(path.join(dir,'retro-'+i+'.webp'));await sharp(path.join(__dirname,'../herois/retrofuturism.webp')).resize(960,600,{fit:'contain',background:B}).webp({quality:85}).toFile(path.join(dir,'retro-3.webp'))})();

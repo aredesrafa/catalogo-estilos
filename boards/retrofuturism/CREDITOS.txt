@@ -1,0 +1,9 @@
+Retrofuturism / Oitava: O amanhã sintoniza aqui.
+Interface, marca fictícia, cartaz, cronômetro orbital SVG, registro perfurado e etapas originais. Hero: ilustração original criada com OpenAI ImageGen para este board. A rádio, observatório e cenário 2068 são ficção; sem áudio real. Nenhum ativo protegido de terceiros incluído.
+
+Referências consultadas, sem reprodução:
+- Futurama, 1940; The Henry Ford, acervo 85.1.10.1. https://www.thehenryford.org/collections/explore/artifact/367304
+- Erik Nitsche, Atomo per la pace, 1955; Cooper Hewitt, Smithsonian. Obra protegida, somente referência. https://www.cooperhewitt.org/2018/08/13/looking-ahead-in-the-atomic-age-repost/
+- Richard Arbib, Design for a Visionette Portable Television (1947); Cooper Hewitt, Smithsonian. Desenho consultado, não reproduzido. https://www.cooperhewitt.org/2017/01/04/a-traveling-television/
+- NASA/JPL-Caltech, Visions of the Future. Imagens e texto consultados; licença de uso sujeita a condições específicas https://www.jpl.nasa.gov/jpl-image-use-policy/. Nenhuma imagem ou logotipo copiado. https://www.jpl.nasa.gov/galleries/visions-of-the-future/
+Josefin Sans e Outfit, OFL 1.1 já licenciadas no catálogo. Nenhuma dependência nova.

@@ -2,22 +2,18 @@ const {t,r,c,e,l,p,g,n,mv,lg,rg,blur,sh,ish,grain,rnd,pol,arc,play}=require('./l
 const S={};
 const star=(x,y,R,q,k,f,a0=0)=>p('M'+Array.from({length:k*2},(_,i)=>pol(x,y,i%2?q:R,a0+i*180/k).join(' ')).join('L')+'Z',f);
 
-S['retrofuturism']=P=>{const o='#e4572e',T='#0f6e73',Y='#f4b942',B='#f6ead2',N='#17323a';
- return `<defs>${lg(P+'s',[[0,'#0f6e73'],[.62,'#4fa79a'],[1,'#f4c97a']])}</defs>`+r(0,0,800,1000,`url(#${P}s)`)+
- n(26,i=>{const R=rnd(i*77+5);const x=R()*800,y=R()*430;return star(x,y,5+R()*7,1.6,4,B,0)})+
- c(590,250,120,Y)+g({'clip-path':`url(#${P}c)`},r(460,200,260,16,o),r(460,238,260,30,'#f7d58a'),r(460,296,260,12,o))+`<clipPath id="${P}c">${c(590,250,120,'#000')}</clipPath>`+
- g({transform:'rotate(-18 590 250)'},p('M400 250A190 42 0 0 0 780 250A190 26 0 0 1 400 250Z',B),p('M472 226A190 42 0 0 0 400 250A190 26 0 0 0 480 268Z',B))+
- p('M0 760Q200 700 400 742T800 720V1000H0Z',N)+p('M0 800Q240 748 460 790T800 770V1000H0Z',o)+
- // torre foguete
- p('M250 760C224 640 224 430 288 250C352 430 352 640 326 760Z',B)+p('M288 250C352 430 352 640 326 760H288Z','#dccba4')+p('M254 366Q288 350 322 366L330 404Q288 388 246 404Z',o)+
- p('M238 600C190 640 170 720 168 800L252 740Z',T)+p('M338 600C386 640 406 720 408 800L324 740Z','#0b565a')+c(288,470,27,T)+c(288,470,16,Y)+c(288,560,19,T)+c(288,560,10,Y)+l(288,250,288,150,B,6)+
- mv('pulse',288,150,0,[34,62,90].map((q,i)=>p(arc(288,150,q,-50,50)+arc(288,150,q,130,230),undefined,{stroke:B,'stroke-width':7-i*1.5,'stroke-linecap':'round'})).join(''),c(288,150,13,o))+
- // cidade
- p('M470 780V650H500V780M520 780V600Q548 560 576 600V780M600 780V680H640V780','#17323a')+e(548,602,56,13,Y)+e(620,682,44,10,Y)+l(548,570,548,520,'#17323a',5)+
- p('M430 790Q600 700 800 742','none',{stroke:B,'stroke-width':7})+r(690,712,66,24,B,{rx:12})+r(700,717,34,10,T,{rx:5})+
- g({transform:'rotate(-6 300 880)'},t(48,912,'Oitava',{f:'Yellowtail',fb:'cursive',s:150,c:B}))+star(690,872,74,26,7,Y,-90)+t(690,882,'105.8',{f:'Jost',s:32,w:700,c:N,a:'m'})+
- t(56,968,'Concerto para a madrugada. Sábado, 23h',{f:'Jost',s:28,w:500,c:B})};
-
+S['retrofuturism']=P=>{const I='#163c3f',B='#f3ebd3',C='#d45231',Y='#eab852',M='#a8c9b7';
+return `<defs><clipPath id="${P}p">${c(405,410,143,'white')}</clipPath><pattern id="${P}d" width="7" height="7" patternUnits="userSpaceOnUse">${c(2,2,1,I,{opacity:.27})}</pattern></defs>`+
+r(0,0,800,1000,B)+r(28,28,744,944,'none',{stroke:I,'stroke-width':2})+
+t(54,83,'OITAVA / EXPOSIÇÃO 2068',{f:'Outfit',s:25,w:500,c:I,ls:2})+t(747,83,'105.8 FM',{f:'Outfit',s:24,w:700,c:C,a:'e'})+l(53,106,747,106,I,2)+
+n(9,i=>star(82+i*80,177+(i%3)*55,12+(i%2)*8,2.8,4,I))+
+g({transform:'rotate(-20 405 410)'},e(405,410,291,94,'none',{stroke:I,'stroke-width':2}),e(405,410,255,76,'none',{stroke:C,'stroke-width':4,'stroke-dasharray':'7 6'}))+
+c(405,410,143,C)+g({'clip-path':`url(#${P}p)`},p('M250 340Q400 280 560 325V390Q394 348 250 400Z',Y),p('M250 454Q398 380 560 452V516Q400 454 250 530Z',M),r(255,265,300,300,`url(#${P}d)`))+
+g({transform:'rotate(-20 405 410)'},p('M114 410A291 94 0 0 0 696 410','none',{stroke:I,'stroke-width':5}),c(610,477,18,Y,{stroke:I,'stroke-width':3}),c(610,477,5,C))+
+t(54,655,'O amanhã',{f:'Josefin Sans',s:104,w:700,c:I,ls:-5})+t(54,752,'sintoniza',{f:'Josefin Sans',s:109,w:700,c:C,ls:-5})+t(54,851,'aqui.',{f:'Josefin Sans',s:125,w:700,c:I,ls:-7})+
+c(662,782,71,Y,{stroke:I,'stroke-width':2})+t(662,787,'2068',{f:'Josefin Sans',s:52,w:700,c:I,a:'m',ls:-3})+t(662,814,'AMANHÃ',{f:'Outfit',s:15,w:500,c:I,a:'m',ls:1})+
+l(53,879,747,879,I,2)+t(54,919,'Concerto para a madrugada',{f:'Outfit',s:28,w:700,c:I})+t(54,949,'Sábado, 23h',{f:'Outfit',s:24,w:500,c:I})+c(705,924,33,C)+play(705,924,24,B)};
+ 
 S['futurism']=P=>{
  const I='#1d201f',B='#f3ead7',V='#c8321f',M='#745844';
  const faixa=(i)=>p('M'+(15+i*16)+' '+(850-i*14)+' C'+(130+i*23)+' '+(770-i*3)+' '+(200+i*44)+' '+(765-i*43)+' '+(760+i*6)+' '+(235-i*16)+' Q'+(520+i*25)+' '+(510-i*21)+' '+(385+i*28)+' '+(695-i*15)+' Q'+(116+i*24)+' '+(830-i*13)+' '+(15+i*16)+' '+(850-i*14)+'Z',i%3===0?M:V,{opacity:.35+i*.07});
