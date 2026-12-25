@@ -1,0 +1,8 @@
+Design, texto, código, rede vetorial algorítmica, imagens de etapas e hero 3D original produzidos para o catálogo. Hero gerado especificamente: cápsula acústica fictícia de material celular, sem obra existente, sem áudio.
+Referências de estudo (sem reprodução de mídia ou código):
+MoMA, Neri Oxman: Material Ecology https://www.moma.org/calendar/exhibitions/5090
+OXMAN, Aguahoja https://www.oxman.com/projects/aguahoja (imagens de Neri Oxman/Mediated Matter)
+Michael Hansmeyer, Digital Grotesque I https://michael-hansmeyer.com/digital-grotesque-I.html
+Universidade de Stuttgart, Performative Morphology https://www.icd.uni-stuttgart.de/teaching/design-studio/performative-morphology-5/
+Nervous System, Cell Cycle https://n-e-r-v-o-u-s.com/projects/cellular/cell-cycle-app/
+Geist 400/600 e IBM Plex Mono 400, TTF originais OFL 1.1 do acervo fonte/letras sem alteração, LICENCAS.md, aliases CSS locais.

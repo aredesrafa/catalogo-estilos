@@ -1,6 +1,6 @@
 # Estado
 
-Trinta estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Trinta e um estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
@@ -39,7 +39,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | cyber-minimalism | rótulo informal | pronto | Anel angular de 120 minutos, luz funcional e abertura óptica virtual original |
 | terminal-cli-aesthetic | rótulo informal | pronto | Terminal local interativo com histórico, TUI em caracteres e hero de fósforo original |
 | hud-fui-design | nome posterior | pronto | Camadas vetoriais independentes, visualizador ilustrativo e estação de rádio original |
-| techno-organic | rótulo informal | falta |  |
+| techno-organic | rótulo informal | pronto | Crescimento de árvore de 31 ramos, duas morfologias e cápsula acústica original |
 
 ## Movimentos gráficos e artísticos
 
