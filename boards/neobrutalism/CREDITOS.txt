@@ -1,0 +1,6 @@
+Board, ilustração, etapas e código originais produzidos para o catálogo. Hero e etapas renderizáveis com node cenas/passos-neobrutalism.js. Não foram incorporadas imagens ou código das referências.
+Gumroad: https://gumroad.com/ (site proprietário, referência visual)
+Figma, Tori Hinn, 2019: https://www.figma.com/blog/bringing-new-life-to-figmas-brand/ (site proprietário, referência visual)
+Samuel Breznjak: https://www.neobrutalism.dev/docs/button (MIT, referência, sem código importado)
+Hayat Sheikh: https://www.nngroup.com/articles/neobrutalism/ (NN/g, 2025, texto e capturas apenas consultados)
+Fontes Archivo Black e Familjen Grotesk: SIL Open Font License, disponíveis no acervo tipográfico do repositório.

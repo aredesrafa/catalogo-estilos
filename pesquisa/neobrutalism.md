@@ -1,0 +1,7 @@
+# Neobrutalism: pesquisa visual
+- [Gumroad](https://gumroad.com/), home consultada e captura de 2025 em NN/g: grandes campos cromáticos, título e CTA desproporcionalmente grandes. Referência proprietária, não reproduzida.
+- [Figma: Bringing new life to Figma's brand](https://www.figma.com/blog/bringing-new-life-to-figmas-brand/), Tori Hinn, 2019. O texto e a captura da campanha mostram composições de formas em construção e tipografia com particularidades. Referência proprietária, sem cópia.
+- [Neobrutalism components: Button](https://www.neobrutalism.dev/docs/button), Samuel Breznjak, MIT. Variações de botão sem sombra e de sombra reversa, a diferença entre o acionável e o imóvel. Consultado, não importado.
+- [NN/g: Neobrutalism: Definition and Best Practices](https://www.nngroup.com/articles/neobrutalism/), Hayat Sheikh, 11/04/2025: define tendência de interface, distingue a crueza estrutural do Brutalism do vocabulário cromático e das sombras sólidas. Capturas de Gumroad, Figma e Dodonut abertas. Artigo proprietário, apenas referência.
+
+Não há manifesto fundador nem autoria única estabelecida. Nesta interpretação, três tintas, contorno e um deslocamento de direção constante mostram hierarquia e estado. A sombra de 4px pertence ao que pode ser pressionado; seleção persistente desloca a face sobre a sombra, em vez de mudar apenas a cor. Não há relevo fotográfico, textura ou objeto simulado.
