@@ -28,16 +28,11 @@ t(400,746,'Matéria silenciosa.',{f:'Inter Tight',s:64,w:600,c:D,a:'m',ls:-3})+t
 S['glassmorphism']=P=>`<image href="fotos/vidro-0.jpg" width="800" height="1000"/>`+mv('fade',400,500,.7,`<image href="fotos/vidro-4.jpg" width="800" height="1000"/>`);
 
 S['skeuomorphism']=P=>`<image href="fotos/aparelho-0.jpg" width="800" height="1000"/>`+mv('fade',400,500,.7,`<image href="fotos/aparelho-1.jpg" width="800" height="1000"/>`);
-S['flat-design']=P=>r(0,0,800,1000,'#1abc9c')+c(400,430,300,'#16a085')+
- r(170,300,460,300,'#ecf0f1',{rx:18})+r(170,300,460,36,'#bdc3c7',{rx:18})+r(170,318,460,18,'#ecf0f1')+
- l(560,302,640,150,'#34495e',12,{'stroke-linecap':'round'})+c(640,150,16,'#e74c3c')+
- c(300,450,104,'#34495e')+c(300,450,72,'#2c3e50')+mv('pulse',300,450,0,c(300,450,34,'#e74c3c'))+
- r(436,346,164,76,'#f1c40f',{rx:8})+n(6,i=>l(456+i*25,366,456+i*25,i%2?386:396,'#2c3e50',5))+r(534,354,6,60,'#e74c3c')+
- c(476,488,34,'#e67e22')+r(473,458,6,24,'#ecf0f1',{rx:3})+c(562,488,34,'#3498db')+r(559,458,6,24,'#ecf0f1',{rx:3})+
- r(436,542,164,14,'#bdc3c7',{rx:7})+r(436,542,96,14,'#e74c3c',{rx:7})+r(214,600,60,22,'#34495e',{rx:4})+r(526,600,60,22,'#34495e',{rx:4})+
- r(0,760,800,240,'#2c3e50')+t(60,846,'Oitava 105.8',{f:'Open Sans',s:56,w:700,c:'#fff',ls:-1})+t(60,896,'Concerto para a madrugada',{f:'Open Sans',s:28,c:'#fff'})+t(60,936,'Sábado, 23h',{f:'Open Sans',s:28,c:'#bdc3c7'})+
- c(676,876,56,'#e74c3c')+play(680,876,38,'#fff');
-
+S['flat-design']=P=>{const I='#16394a',G='#087d78',B='#f8f7f2',O='#f8a445',L='#c2ded8';return r(0,0,800,1000,B)+r(0,0,800,115,I)+t(45,74,'oitava',{f:'Outfit',s:58,w:700,c:B,ls:-3})+t(754,74,'105.8 FM',{f:'Outfit',s:25,w:500,c:B,a:'e'})+
+r(0,115,800,390,O)+t(40,270,'Frequência',{f:'Outfit',s:102,w:700,c:I,ls:-4})+t(40,380,'de cor.',{f:'Outfit',s:114,w:700,c:I,ls:-4})+c(655,386,70,I)+play(658,386,41,B)+
+n(100,i=>r(42+(i%20)*36,550+Math.floor(i/20)*38,31,33,i<38?G:i<59?I:i<73?O:L))+t(45,787,'100% = 100 células',{f:'Outfit',s:34,w:700,c:I})+
+r(0,829,800,171,G)+t(45,898,'Concerto para a madrugada',{f:'Outfit',s:42,w:700,c:B,ls:-1})+t(45,946,'Sábado, 23h',{f:'Outfit',s:28,w:500,c:B})};
+ 
 S['claymorphism']=P=>{const F=`url(#${P}c)`,b=(x,y,w,h,f,q)=>r(x,y,w,h,f,{rx:q,filter:F});
  return `<defs><filter id="${P}c" x="-40%" y="-40%" width="180%" height="190%"><feOffset in="SourceAlpha" dx="-14" dy="-16"/><feGaussianBlur stdDeviation="13" result="a"/><feComposite in="SourceAlpha" in2="a" operator="out" result="A"/><feFlood flood-color="#3b1a78" flood-opacity=".34"/><feComposite in2="A" operator="in" result="dk"/><feOffset in="SourceAlpha" dx="12" dy="14"/><feGaussianBlur stdDeviation="9" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="B"/><feFlood flood-color="#fff" flood-opacity=".75"/><feComposite in2="B" operator="in" result="lt"/><feGaussianBlur in="SourceAlpha" stdDeviation="22"/><feOffset dx="0" dy="28" result="d"/><feFlood flood-color="#7a4bc4" flood-opacity=".42"/><feComposite in2="d" operator="in" result="dr"/><feMerge><feMergeNode in="dr"/><feMergeNode in="SourceGraphic"/><feMergeNode in="dk"/><feMergeNode in="lt"/></feMerge></filter>${lg(P+'g',[[0,'#d9c6ff'],[1,'#b79bff']])}</defs>`+
  r(0,0,800,1000,`url(#${P}g)`)+
