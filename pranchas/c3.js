@@ -1,9 +1,6 @@
 const {t,r,c,e,l,p,g,n,mv,lg,rg,blur,sh,ish,grain,rnd,pol,arc,play}=require('./lib.js');
 const S={};
-S['swiss-design']=P=>{const A='#e30613';let x=48,s='';for(let i=0;i<8;i++){const w=2.9*Math.pow(2,i*.86);s+=`<g class="a-bar" style="transform-origin:0 0;animation-delay:${i*.12}s">${r(x.toFixed(1),0,w.toFixed(1),(150+i*70),i===5?A:'#111')}</g>`;x+=w+14+i*1.5}
- return r(0,0,800,1000,'#f4f3ef')+s+
- t(44,816,'oitava',{s:176,w:700,c:'#111',ls:-9})+
- t(48,876,'Concerto',{s:25,w:500,c:'#111'})+t(48,906,'para a madrugada',{s:25,w:500,c:'#111'})+t(330,876,'Sábado',{s:25,w:500,c:'#111'})+t(330,906,'23h',{s:25,w:500,c:'#111'})+t(612,876,'105.8 FM',{s:25,w:500,c:'#111'})+t(612,906,'Rádio',{s:25,w:500,c:'#111'})+t(48,960,'Oito barras: cada uma é 1,8 vez mais larga que a anterior',{s:19,c:'#111'})};
+S['swiss-design']=P=>{const K='#171714',A='#c92925',C='#f5f3ed',T=(x,y,v,o={})=>t(x,y,v,{f:'Arimo',s:25,w:400,c:K,...o});return '<defs><clipPath id="'+P+'keyboard">'+r(496,171,256,544,'#fff')+'</clipPath></defs>'+r(0,0,800,1000,C)+T(47,107,'oitava.',{s:83,w:700,ls:-6})+T(748,104,'105.8 FM',{s:30,w:700,a:'e'})+r(48,133,704,5,K)+r(496,171,256,544,'#e2e0d7')+g({'clip-path':'url(#'+P+'keyboard)'},g({transform:'rotate(-16 624 443)'},n(10,i=>r(385+i*59,130,36,555,i%3===0?'#343431':K))))+T(45,255,'Concerto',{s:93,w:700,ls:-6})+T(45,351,'para a',{s:93,w:700,ls:-6})+T(45,447,'madrugada.',{s:82,w:700,ls:-5})+T(47,508,'Duas horas de piano.',{s:29})+T(47,542,'Para quem está acordado.',{s:29})+r(48,607,270,57,A)+T(64,645,'OUVIR AGORA',{s:25,c:C,w:700})+r(48,746,704,81,A)+T(64,799,'23h',{s:43,c:C,w:700})+T(400,795,'Programa 08',{s:24,c:C,a:'m'})+T(737,799,'1h',{s:43,c:C,w:700,a:'e'})+r(48,853,704,1,K)+T(48,900,'Sábado',{s:33,w:700})+T(402,900,'Rádio Oitava',{s:33,w:700})+T(48,943,'Frequência 105.8 FM',{s:22})+T(402,943,'Concerto para a madrugada',{s:22})};
 
 S['bauhaus']=P=>{const K='#1b1a18',C='#ebe6dc',R='#c9301c';
  return r(0,0,800,1000,C)+`<image href="fotos/bauhaus.jpg" x="150" y="0" width="650" height="845"/>`+r(0,0,150,1000,K)+
