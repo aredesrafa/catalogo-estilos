@@ -1,0 +1,9 @@
+Design, texto, código, formas vetoriais, imagens de etapas e ilustração original do hero produzidos para o catálogo. Imagem gerada especificamente para o projeto; sem imagens de terceiros incorporadas ou áudio.
+Referências de análise e leitura:
+Designie, https://designie.com.au/insights/cyber-minimalism-web-design-trend
+Linear, https://linear.app/now/how-we-redesigned-the-linear-ui
+Nothing, https://nothing.tech/nothing-os e https://whatsnew-phone1.nothing.tech/
+Resend, https://resend.com e https://supabase.com/customers/resend
+Vercel Geist, https://vercel.com/geist/introduction
+Direitos de suas imagens, interface e marcas pertencem aos titulares. Nenhuma redistribuída.
+Geist 400/600 e IBM Plex Mono 400 já licenciadas no catálogo; TTF originais sem alteração incorporados do acervo fonte/letras (OFL 1.1, LICENCAS.md), com aliases locais no CSS.
