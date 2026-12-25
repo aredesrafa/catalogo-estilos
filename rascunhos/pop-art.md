@@ -1,0 +1,4 @@
+# Oitava / Rádio em série
+Regra: o mesmo objeto banal se torna imagem reproduzível, com três chapas e retícula visíveis. Ciano #47d3ef, rosa #f25493, amarelo #f9dc42, tinta #171516 e papel #fff5dd. Bangers títulos, Arimo conteúdo.
+Hero: anúncio editorial original em blocos coloridos de quatro pequenos rádios de mesa de formato inventado (mesmo objeto repetido), cada bloco uma combinação de duas tintas, contornos fortes e retícula de meio-tom, sem marca, sem texto, sem personagens, sem reconstrução de obra conhecida.
+Player: SVG de rádio anônimo com chapas coloridas independentes e contorno preto; slider de registro 0–12 unidades desloca chapas em direções distintas de modo intencional; slider de retícula muda raio de pontos, mantendo texto e ações estáveis. Dashboard em recortes de anúncio, números e gráficos objetivos; formulários com marcas de edição gráfica e fundos chapados; website com colagem original.
