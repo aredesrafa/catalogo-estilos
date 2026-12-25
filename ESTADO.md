@@ -1,6 +1,6 @@
 # Estado
 
-Onze estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Doze estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
@@ -19,7 +19,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | flat-design | nome posterior | falta |  |
 | claymorphism | documentada | falta |  |
 | soft-ui | rótulo informal | falta |  |
-| liquid-design | rótulo informal | falta |  |
+| liquid-design | rótulo informal | pronto | Campo escalar com refração WebGL e alternativa SVG; hero original |
 | editorial-ui | rótulo informal | falta |  |
 | anti-design | nome posterior | pronto | Hero em colagem própria; aceita versão melhor |
 
