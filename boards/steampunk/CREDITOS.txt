@@ -1,0 +1,9 @@
+Direção, código, marca, engrenagens em SVG, mostradores e etapas originais para o catálogo.
+Hero steampunk.webp: recriação original gerada de um aparelho fictício, sem reproduzir máquina histórica específica.
+Old Standard TT e IBM Plex Mono: OFL, já creditadas em LICENCAS.md.
+Referências consultadas, sem reprodução:
+Oxford, Museum of the History of Science https://www.mhs.ox.ac.uk/exhibits/steampunk/ (direitos reservados)
+Science Museum Group, John Wood Engine https://collection.sciencemuseumgroup.org.uk/objects/co8404861/john-wood-diagonal-reciprocating-steam-engine-steam-engine (dados CC0, texto CC BY 4.0, imagem CC BY-NC-SA 4.0, não usada)
+Science Museum Group, Governor https://collection.sciencemuseumgroup.org.uk/objects/co51286/governor-for-steam-engines (mesmas licenças)
+Tom Miller https://thomasmiller.artstation.com/projects/vd8nE (direitos reservados)
+Encyclopedia of Science Fiction https://sf-encyclopedia.com/entry/steampunk (direitos reservados)

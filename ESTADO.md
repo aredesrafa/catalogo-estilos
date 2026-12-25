@@ -1,6 +1,6 @@
 # Estado
 
-Vinte e dois estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Vinte e três estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
@@ -31,7 +31,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | futurism | documentada | pronto | O som tem peso; rastros paramétricos, cinco peças e hero original |
 | cyberpunk | documentada | pronto | Frequência clandestina; espectro simulado, cinco peças e hero original |
 | solarpunk | documentada | pronto | Autonomia energética simulada, territórios conectados e estação comunitária ilustrada |
-| steampunk | documentada | falta |  |
+| steampunk | documentada | pronto | Transmissão 24:12 de engrenagens, mostrador real e oficina acústica original |
 | y2k | nome posterior | falta |  |
 | frutiger-aero | nome posterior | falta |  |
 | vaporwave | documentada | falta |  |
