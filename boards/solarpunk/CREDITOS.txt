@@ -1,0 +1,10 @@
+Composição, código, marca fictícia e etapas originais para o catálogo.
+Hero solarpunk.webp: ilustração original gerada, estação comunitária imaginada. Não representa projeto real.
+Jost e Federo: OFL, já creditadas em LICENCAS.md.
+Referências somente consultadas:
+ReDes: A Solarpunk Manifesto, CC BY-SA 4.0, https://re-des.org/a-solarpunk-manifesto/
+Low-tech Magazine https://solar.lowtechmagazine.com/about/the-solar-website/
+Ars Electronica https://ars.electronica.art/starts-prize/en/solar-powered-website/
+Solarpunks Collective https://www.solarpunks.club/art
+Christian Holland https://subholland.com/solarpunk
+Nenhuma obra, código ou imagem de terceiros reproduzida.

@@ -51,17 +51,12 @@ S['cyberpunk']=P=>{
  r(43,961,572,7,A)+r(627,961,132,7,R)+t(759,992,'01 / FREQUÊNCIA ABERTA',{f:'IBM Plex Mono',s:12,w:400,c:'#91a3a5',a:'e'});
 };
 
-S['solarpunk']=P=>{const G='#1f6b45',D='#123f2c',L='#7cb95a',O='#f2b134',S1='#ffe9a8',W=5,st={stroke:D,'stroke-width':W,'stroke-linejoin':'round'};
- const leaf=(x,y,a,s,f)=>g({transform:`translate(${x} ${y}) rotate(${a}) scale(${s})`},p('M0 0C22 -30 26 -76 0 -110C-26 -76 -22 -30 0 0Z',f,{stroke:D,'stroke-width':W/s}),l(0,0,0,-84,D,3/s));
- return `<defs><clipPath id="${P}a">${p('M60 720V400A340 340 0 0 1 740 400V720Z','#000')}</clipPath></defs>`+r(0,0,800,1000,'#f7edcf')+p('M60 720V400A340 340 0 0 1 740 400V720Z','#bfe3dc')+
- g({'clip-path':`url(#${P}a)`},n(16,i=>{const a=180+i*11.25,[x,y]=pol(400,420,520,a),[X,Y]=pol(400,420,520,a+11.25);return p(`M400 420L${x} ${y}L${X} ${Y}Z`,i%2?'#ffd873':'#ffe9a8',st)}),c(400,420,120,O,st),p('M0 600Q200 500 400 580T800 540V760H0Z',L,st),p('M0 660Q220 580 460 640T800 620V760H0Z',G,st),
-  // torres com jardins
-  [[170,400,76],[560,350,92]].map(([x,y,w])=>p(`M${x} 700V${y+60}Q${x+w/2} ${y-30} ${x+w} ${y+60}V700Z`,'#fdf6e3',st)+n(4,i=>e(x+w/2,y+90+i*62,w*.72,17,i%2?L:G,st)+r(x+w*.3,y+108+i*62,w*.4,22,'#8fd0d6',{rx:11,stroke:D,'stroke-width':3}))).join(''),
-  // painéis solares como pétalas
-  g({transform:'translate(395 640)'},l(0,60,0,-150,D,12),n(7,i=>g({transform:`translate(0 -150) rotate(${-90+i*30})`},p('M0 0L-26 -96Q0 -122 26 -96Z','#2b6fa3',{stroke:D,'stroke-width':5}),l(0,0,0,-106,'#bfe3f2',2),l(-15,-54,15,-54,'#bfe3f2',2),l(-22,-84,22,-84,'#bfe3f2',2))),c(0,-150,20,O,st)))+
- p('M60 720V400A340 340 0 0 1 740 400V720Z','none',{stroke:D,'stroke-width':14})+p('M84 720V400A316 316 0 0 1 716 400V720Z','none',{stroke:O,'stroke-width':4})+
- [[30,730,-20,1.25,L],[56,650,24,1.1,G],[24,560,-14,1,L],[58,470,30,.9,G],[770,730,20,1.25,L],[744,650,-24,1.1,G],[776,560,14,1,L],[742,470,-30,.9,G]].map(a=>leaf(...a)).join('')+p('M40 740C20 600 70 520 44 400M760 740C780 600 730 520 756 400','none',{stroke:D,'stroke-width':6})+
- t(400,846,'Oitava',{f:'Federo',fb:'serif',s:132,c:D,a:'m'})+t(400,902,'Concerto para a madrugada',{f:'Federo',fb:'serif',s:40,c:G,a:'m'})+t(400,952,'105.8 FM, movida a sol. Sábado, 23h',{f:'Federo',fb:'serif',s:27,c:D,a:'m'})};
+S['solarpunk']=P=>{const D='#204c3e',L='#91b86e',O='#f4c94d',C='#f7f3de',A='#bd6546',N=(x,y,v,o={})=>t(x,y,v,{f:'Federo',s:46,c:D,...o});
+ return r(0,0,800,1000,C)+c(660,110,65,O)+N(48,120,'oitava',{s:100,ls:-5})+t(51,163,'105.8 FM · RÁDIO COMUNITÁRIA',{f:'Jost',s:20,w:600,c:D,ls:2})+
+ p('M48 631V380A352 265 0 0 1 752 380V631Z',L,{stroke:D,'stroke-width':4})+p('M80 610Q260 430 452 549T720 466V631H80Z',D)+p('M245 328L542 275L655 336V571H245Z',C,{stroke:D,'stroke-width':5})+p('M245 328L542 275L655 336L359 389Z',A,{stroke:D,'stroke-width':5})+
+ g({transform:'skewY(-10)'},r(350,330,256,60,D,{stroke:C,'stroke-width':4})+n(8,i=>l(350+i*32,330,350+i*32,390,C,2))+l(350,360,606,360,C,2))+
+ r(297,409,108,122,D,{rx:46})+r(472,389,119,182,D,{rx:5})+r(485,406,93,78,O,{rx:4})+l(530,403,530,482,D,5)+n(6,i=>p('M'+(108+i*94)+' 628Q'+(85+i*94)+' 543 '+(122+i*94)+' 524Q'+(155+i*94)+' 560 '+(108+i*94)+' 628Z',i%2?L:O,{stroke:D,'stroke-width':3}))+c(146,300,55,O)+l(650,305,650,224,D,5)+l(622,246,677,246,D,5)+
+ N(50,729,'Uma frequência',{s:75,ls:-3})+N(50,807,'que floresce.',{s:82,ls:-3})+l(50,841,750,841,D,2)+t(50,882,'CONCERTO PARA A MADRUGADA',{f:'Jost',s:25,w:600,c:D})+t(50,921,'Sábado, 23h · Energia local · Vozes de todos',{f:'Jost',s:22,c:D})+c(704,917,43,O)+play(704,917,27,D)};
 
 S['steampunk']=P=>{const gear=(x,y,R,k,f,o={})=>{let d='';for(let i=0;i<k;i++){const a=i*360/k,w=360/k;d+=[pol(x,y,R*.86,a),pol(x,y,R,a+w*.12),pol(x,y,R,a+w*.42),pol(x,y,R*.86,a+w*.54)].map((q,j)=>(i+j?'L':'M')+q.join(' ')).join('')}
   return g({filter:`url(#${P}s)`},p(d+'Z'+n(6,i=>{const[a,b]=pol(x,y,R*.5,i*60+30),q=R*.17;return `M${a-q} ${b}a${q} ${q} 0 1 0 ${q*2} 0a${q} ${q} 0 1 0 ${-q*2} 0Z`}),f,{'fill-rule':'evenodd',stroke:'#2a1608','stroke-width':2}))+c(x,y,R*.2,`url(#${P}c)`,{stroke:'#2a1608','stroke-width':3})+c(x,y,R*.07,'#2a1608')};
