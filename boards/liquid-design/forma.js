@@ -70,7 +70,7 @@ const corpo=(el,caixa,movel=(a,b)=>b,k0)=>{const c=le(el.dataset.corpo),dono=n=>
 const fluida=P=>{const f=n=>n.toFixed(1);return P.map((p,i)=>{if(!i)return 'M'+f(p[0])+' '+f(p[1]);const a=P[i-1],b=P[Math.max(0,i-2)],c=P[Math.min(P.length-1,i+1)];return 'C'+f(a[0]+(p[0]-b[0])/6)+' '+f(a[1]+(p[1]-b[1])/6)+' '+f(p[0]-(c[0]-a[0])/6)+' '+f(p[1]-(c[1]-a[1])/6)+' '+f(p[0])+' '+f(p[1])}).join('')};
 /* fio do tempo: o trecho tocado é líquido grosso que termina em gota; o resto é um filete com uma gota no fim */
 const fio=(L,v)=>{const x=20+(L-40)*v,c=[{x:5,y:18,w:Math.max(2,x-5),h:14,r:quatro(7)},{x,y:25,r:17},{x:12,y:25,r:10}],r=[{x:L-9,y:25,r:5.5}],a=x+25;if(L-12-a>4)r.push({x:a,y:23,w:L-12-a,h:4,r:quatro(2)});
- return{cheio:contorno(campo(c,{k:26,a:2.6,l:11,f:-v*150}),0,0,L+6,50,3),resto:x>L-34?'':contorno(campo(r,{k:9}),0,0,L,50,2)}};
+ return{cheio:contorno(campo(c,{k:26,a:2.6,l:11,f:-v*150}),-9,-3,L+6,54,3),resto:x>L-34?'':contorno(campo(r,{k:9}),0,0,L+4,50,2)}};
 const F={corpo,fluida,fio,dist,junta,onda,campo,contorno,le,quatro,formas,mapa,refrata,lim,LENTE};
 if(typeof module!=='undefined'&&module.exports)module.exports=F;else casa.FORMA=F;
 })(typeof window!=='undefined'?window:globalThis);
