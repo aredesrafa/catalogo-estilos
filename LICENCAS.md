@@ -19,7 +19,9 @@ Os arquivos em `fonte/letras/` e `fonte/letras-pagina/` vêm do Google Fonts e s
 | Comic Neue | Copyright 2014 The Comic Neue Project Authors (https://github.com/crozynski/comicneue) | OFL 1.1 |
 | Cormorant Garamond | Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant) | OFL 1.1 |
 | Cousine | Copyright 2026 The Cousine Project Authors (https://github.com/googlefonts/cousine) | OFL 1.1 |
+| Dela Gothic One | Copyright 2020 The Dela Gothic Project Authors (https://github.com/syakuzen/DelaGothic) | OFL 1.1 |
 | Doto | Copyright 2024-2024 The Doto Project Authors (https://github.com/oliverlalan/Doto) | OFL 1.1 |
+| Familjen Grotesk | Copyright 2021 The Familjen Grotesk Project Authors (https://github.com/Familjen-Sthlm/Familjen-Grotesk) | OFL 1.1 |
 | Federo | Copyright (c) 2011 by Olexa M. Volochay , Cyreal.org. All rights reserved. | OFL 1.1 |
 | Geist | Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font) | OFL 1.1 |
 | IBM Plex Mono | Copyright 2017 IBM Corp. All rights reserved. | OFL 1.1 |

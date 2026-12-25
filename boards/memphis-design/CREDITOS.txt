@@ -1,0 +1,18 @@
+Referências do board Memphis Design. Nenhuma foto, estampa, código ou móvel foi copiado: o móvel-rádio, os três objetos e as cinco estampas foram desenhados para este catálogo.
+
+Estante Carlton e luminária Tahiti, de Ettore Sottsass, 1981 (só estudo): peças que parecem tortas e seguem uma malha exata, um laminado por face.
+https://www.dezeen.com/2015/08/03/ettore-sottsass-memphis-group-carlton-storage-unit-tahiti-lamp-postmodernism/amp/
+Bacterio, laminado de Ettore Sottsass, 1978, The Met (só estudo): estampa tirada de uma superfície real. O desenho dele não aparece aqui.
+https://www.metmuseum.org/art/collection/search/759731
+Entrevista com Nathalie Du Pasquier, Metropolis (só estudo): mudar a superfície muda o que o objeto diz.
+https://metropolismag.com/profiles/qa-nathalie-dupasquier-queen-memphis/
+Aparador Casablanca, de Ettore Sottsass, 1981, V&A (só estudo).
+https://collections.vam.ac.uk/item/O58652
+The rise and fall of Milan Memphis, de Glenn Adamson, NGV (só estudo).
+https://www.ngv.vic.gov.au/essay/the-rise-and-fall-of-milan-memphis/
+Site oficial da Memphis Milano (visto em uso, só estudo): estampa e texto em faixas separadas.
+https://memphis.it/en/
+Página de demonstração "Memphis Design", no GitHub Pages de chrislemke (vista em uso, sem licença informada na página, sem código aproveitado): o que evitar.
+https://chrislemke.github.io/website_designs/examples/Memphis_Design.html
+
+Letras: Dela Gothic One e Familjen Grotesk, sob a SIL Open Font License, servidas pelo Google Fonts.
