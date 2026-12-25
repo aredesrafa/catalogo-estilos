@@ -1,0 +1,6 @@
+Board, código e composição originais. Hero original criado por geração de imagem para este catálogo, art direction em rascunhos/claymorphism.md. Etapas 0 a 2 produzidas em cenas/passos-clay.js, etapa 3 é o hero.
+Michal Malewicz: https://uxdesign.cc/claymorphism-in-user-interfaces-1757fabaa377 (artigo de 2021, sem reprodução)
+Pitch: https://pitch.com/blog/pitch-brand-evolution (referência visual, sem reprodução)
+Adrian Bece: https://www.smashingmagazine.com/2022/03/claymorphism-css-ui-design-trend/ (referência técnica e visual, sem código ou imagem importados)
+clay.css: https://github.com/codeAdrian/clay.css (referência técnica, sem uso da biblioteca)
+Outfit: SIL Open Font License, presente no catálogo.
