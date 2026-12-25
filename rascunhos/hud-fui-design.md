@@ -1,0 +1,4 @@
+# Oitava / Estação de escuta
+Regra: informação sobreposta tem âncora semântica. Camadas podem ser desligadas. Ciano #6fdfed, âmbar #ffc575 (estado), fundo azul-petróleo #0b1523, texto #edf4f8. Chakra Petch e IBM Plex Mono. Painéis de borda técnica, microlegendas, espaço para conteúdo.
+Hero: estação civil de rádio em penhasco costeiro à noite, mar, céu amplo, antena de radiodifusão simples, direção visual cinematográfica, sem marca, pessoa, militar, veículo, retículo ou texto. Código sobrepõe metadados da rádio de forma independente, não mira.
+Player: superfície de espectro sintético, 3 camadas independentes (sinal, tempo, contexto), controle de tempo altera linha de jornada; nenhuma emissão real. Dashboard TUI com módulos e amostra, contato e admin organizados em faixas de instrumentos. Website hero com cenário e anotação de frequência/horário vinculada a elementos do conteúdo, camadas interativas; nenhuma função de voo ou targeting.
