@@ -1,6 +1,6 @@
 # Estado
 
-Vinte estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Vinte e um estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
@@ -20,7 +20,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | claymorphism | documentada | pronto | Cápsula de tempo comprime por área, gráfico de volumes e hero 3D original |
 | soft-ui | rótulo informal | pronto | Paleta tonal adaptativa com contraste calculado, curva sem extrapolação e hero original |
 | liquid-design | rótulo informal | pronto | Contorno líquido calculado a partir do conteúdo nas cinco peças, lente de vidro em quatro pontos, membrana em WebGL; hero original |
-| editorial-ui | rótulo informal | falta |  |
+| editorial-ui | rótulo informal | pronto | Índice de capítulos, manchete calculada e fotografia editorial original |
 | anti-design | nome posterior | pronto | Hero em colagem própria; aceita versão melhor |
 
 ## Estéticas futuristas e tecnológicas
