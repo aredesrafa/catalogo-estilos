@@ -1,0 +1,11 @@
+const path=require('path'),{Resvg}=require('@resvg/resvg-js'),sharp=require('sharp');
+const root=path.join(__dirname,'..'),g='#204c3e',p='#f7f3de',l='#91b86e',s='#f4c94d',a='#bd6546';
+const r=(x,y,w,h,c,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+c+'"/>';
+const c=(x,y,z,f)=>'<circle cx="'+x+'" cy="'+y+'" r="'+z+'" fill="'+f+'"/>';
+const t=(x,y,v,n=32,col=g,f='Jost')=>'<text x="'+x+'" y="'+y+'" font-family="'+f+'" font-size="'+n+'" font-weight="'+(f==='Jost'?600:400)+'" fill="'+col+'">'+v+'</text>';
+const fonts=['Jost-600.ttf','Federo-400.ttf'].map(n=>path.join(root,'fonte/letras',n));
+async function rend(v,i){const png=new Resvg('<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600">'+r(0,0,960,600,p)+v+'</svg>',{font:{fontFiles:fonts,loadSystemFonts:false,defaultFontFamily:'Jost'}}).render().asPng();await sharp(png).webp({quality:86}).toFile(path.join(root,'fonte/passos/solar-'+i+'.webp'))}
+(async()=>{await rend(t(52,75,'01 / INFRAESTRUTURA VISÍVEL',26)+r(52,128,856,380,g,65)+'<path d="M220 301C310 301 320 320 374 320M590 320C648 320 662 301 747 301" fill="none" stroke="'+s+'" stroke-width="17" stroke-linecap="round"/>'+c(190,300,70,s)+r(378,241,210,154,p,18)+r(394,259,177,115,l,7)+r(588,286,12,67,p,4)+r(741,231,85,140,l,39)+t(156,438,'Sol',30,p)+t(430,438,'Reserva',30,p)+t(731,438,'Estúdio',30,p),0);
+await rend(t(52,75,'02 / ORÇAMENTO FINITO',26)+t(52,160,'480 Wh × 50% = 240 Wh',54,g,'Federo')+r(52,204,856,70,'#dce5c4',16)+r(52,204,428,70,l,16)+r(52,326,396,176,g,26)+r(464,326,444,176,s,26)+t(76,378,'Normal · 80 W',29,p)+t(76,463,'3 horas',66,p,'Federo')+t(490,378,'Economia · 40 W',29)+t(490,463,'6 horas',66,g,'Federo')+t(52,555,'Valores hipotéticos: energia ÷ potência.',22),1);
+await rend(t(52,75,'03 / TERRITÓRIO E COMUNIDADE',26)+r(52,121,856,400,'#dce5c4',50)+'<path d="M80 430C280 158 482 491 860 210" stroke="'+g+'" stroke-width="13" fill="none" stroke-linecap="round"/>'+[[155,350,s],[345,282,a],[610,353,l],[799,239,s]].map(([x,y,z])=>c(x,y,67,z)+c(x,y,9,g)).join('')+t(104,490,'Cultura',30)+t(355,490,'Tecnologia',30)+t(692,490,'Vizinhança',30),2);
+await sharp(path.join(root,'herois/solarpunk.webp')).resize(960,600,{fit:'cover'}).webp({quality:82}).toFile(path.join(root,'fonte/passos/solar-3.webp'))})();
