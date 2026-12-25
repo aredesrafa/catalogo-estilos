@@ -33,16 +33,11 @@ r(0,115,800,390,O)+t(40,270,'Frequência',{f:'Outfit',s:102,w:700,c:I,ls:-4})+t(
 n(100,i=>r(42+(i%20)*36,550+Math.floor(i/20)*38,31,33,i<38?G:i<59?I:i<73?O:L))+t(45,787,'100% = 100 células',{f:'Outfit',s:34,w:700,c:I})+
 r(0,829,800,171,G)+t(45,898,'Concerto para a madrugada',{f:'Outfit',s:42,w:700,c:B,ls:-1})+t(45,946,'Sábado, 23h',{f:'Outfit',s:28,w:500,c:B})};
  
-S['claymorphism']=P=>{const F=`url(#${P}c)`,b=(x,y,w,h,f,q)=>r(x,y,w,h,f,{rx:q,filter:F});
- return `<defs><filter id="${P}c" x="-40%" y="-40%" width="180%" height="190%"><feOffset in="SourceAlpha" dx="-14" dy="-16"/><feGaussianBlur stdDeviation="13" result="a"/><feComposite in="SourceAlpha" in2="a" operator="out" result="A"/><feFlood flood-color="#3b1a78" flood-opacity=".34"/><feComposite in2="A" operator="in" result="dk"/><feOffset in="SourceAlpha" dx="12" dy="14"/><feGaussianBlur stdDeviation="9" result="b"/><feComposite in="SourceAlpha" in2="b" operator="out" result="B"/><feFlood flood-color="#fff" flood-opacity=".75"/><feComposite in2="B" operator="in" result="lt"/><feGaussianBlur in="SourceAlpha" stdDeviation="22"/><feOffset dx="0" dy="28" result="d"/><feFlood flood-color="#7a4bc4" flood-opacity=".42"/><feComposite in2="d" operator="in" result="dr"/><feMerge><feMergeNode in="dr"/><feMergeNode in="SourceGraphic"/><feMergeNode in="dk"/><feMergeNode in="lt"/></feMerge></filter>${lg(P+'g',[[0,'#d9c6ff'],[1,'#b79bff']])}</defs>`+
- r(0,0,800,1000,`url(#${P}g)`)+
- g({transform:'rotate(24 560 200)'},b(542,90,36,190,'#ffb3d1',18))+c(604,96,38,'#ff7eb3',{filter:F})+
- b(120,240,560,390,'#ff9ecb',130)+c(290,436,124,'#fff3b8',{filter:F})+c(290,436,62,'#ffce4a',{filter:F})+
- b(446,318,180,92,'#fff',46)+t(536,378,'105.8',{f:'Baloo 2',s:46,w:800,c:'#5b2aa8',a:'m'})+
- c(490,500,46,'#7fe3d4',{filter:F})+c(590,500,46,'#8fb8ff',{filter:F})+b(190,612,96,62,'#ff7eb3',30)+b(514,612,96,62,'#ff7eb3',30)+
- t(400,794,'Oitava',{f:'Baloo 2',s:104,w:800,c:'#4a1f91',a:'m',ls:-2})+t(400,842,'Concerto para a madrugada',{f:'Baloo 2',s:34,w:700,c:'#4a1f91',a:'m'})+
- b(276,868,248,82,'#fff',41)+t(400,922,'Sábado, 23h',{f:'Baloo 2',s:32,w:800,c:'#4a1f91',a:'m'})};
-
+S['claymorphism']=P=>{const B='#fff5eb',V='#ada4f5',C='#ff947b',Y='#ffdf9a',I='#393154';const F=P+'clay';
+return '<defs><linearGradient id="'+F+'" x2=".8" y2="1"><stop stop-color="#dfd5ff"/><stop offset=".62" stop-color="'+V+'"/><stop offset="1" stop-color="#8568b9"/></linearGradient></defs>'+r(0,0,800,1000,B)+t(55,95,'oitava',{f:'Outfit',s:55,w:700,c:I,ls:-3})+t(745,90,'105.8 FM',{f:'Outfit',s:25,w:500,c:I,a:'e'})+
+c(470,302,213,V)+c(390,238,170,B)+c(681,225,44,Y)+n(7,i=>{const h=[105,175,100,258,207,140,95][i];return e(88+i*104,586,50,13,'#8f6295',{opacity:.18})+r(55+i*104,580-h,73,h,i===2?C:i===5?C:'url(#'+F+')',{rx:36})})+
+t(55,704,'O som ganha',{f:'Outfit',s:100,w:700,c:I,ls:-5})+t(55,812,'corpo.',{f:'Outfit',s:112,w:700,c:I,ls:-5})+t(55,885,'Concerto para a madrugada',{f:'Outfit',s:34,w:500,c:I})+t(55,941,'Sábado, 23h',{f:'Outfit',s:26,w:500,c:I})+c(698,911,48,C)+play(701,911,32,I)};
+ 
 S['soft-ui']=P=>`<defs>${lg(P+'b',[[0,'#fdf1f4'],[.5,'#f0eefd'],[1,'#e6f4fb']],1,1)}${sh(P+'s',[[0,34,34,'#8f86d8',.26]],.4)}${sh(P+'c',[[0,16,16,'#6d5ce0',.45]],.6)}${lg(P+'a',[[0,'#ffc2d4'],[1,'#a99cff']],1,1)}${lg(P+'v',[[0,'#8f7ff7'],[1,'#6d5ce0']])}${blur(P+'u',30)}</defs>`+
  r(0,0,800,1000,`url(#${P}b)`)+t(72,116,'Bom dia, coruja',{s:46,w:700,c:'#2e2a4f',ls:-1})+t(72,158,'Oitava 105.8 FM',{s:27,w:500,c:'#625d86'})+c(698,116,36,`url(#${P}a)`)+
  r(72,206,656,470,'#fff',{rx:48,filter:`url(#${P}s)`})+`<clipPath id="${P}k">${r(104,238,592,270,'#000',{rx:32})}</clipPath>`+g({'clip-path':`url(#${P}k)`},r(104,238,592,270,`url(#${P}a)`),c(560,330,60,'#fff',{opacity:.85}),g({filter:`url(#${P}u)`},e(260,520,240,90,'#fff',{opacity:.8}),e(560,530,220,70,'#fff',{opacity:.7})))+

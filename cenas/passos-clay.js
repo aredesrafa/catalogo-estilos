@@ -1,0 +1,10 @@
+const path=require('path'),{Resvg}=require('@resvg/resvg-js'),sharp=require('sharp');
+const root=path.join(__dirname,'..'),p='#fff5eb',ink='#393154',v='#ada4f5',c='#ff947b',y='#ffdf9a';
+const r=(x,y,w,h,f,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+f+'"/>';
+const t=(x,y,s,n=35)=>'<text x="'+x+'" y="'+y+'" font-family="Outfit" font-weight="700" font-size="'+n+'" fill="'+ink+'">'+s+'</text>';
+const defs='<defs><linearGradient id="a" x2=".8" y2="1"><stop stop-color="#ddd2ff"/><stop offset=".65" stop-color="'+v+'"/><stop offset="1" stop-color="#8065bd"/></linearGradient><linearGradient id="b" x2=".8" y2="1"><stop stop-color="#ffc0a6"/><stop offset=".65" stop-color="'+c+'"/><stop offset="1" stop-color="#d66b69"/></linearGradient><filter id="s" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="12"/></filter></defs>';
+const shape=(x,y,w,h,f)=>'<ellipse cx="'+(x+w/2+6)+'" cy="'+(y+h+8)+'" rx="'+(w*.56)+'" ry="14" fill="#9375a3" opacity=".33" filter="url(#s)"/>'+r(x,y,w,h,f,w/2);
+const font=path.join(root,'fonte/letras/Outfit-700.ttf');
+async function render(s,out){let svg='<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600">'+defs+r(0,0,960,600,p)+s+'</svg>';let png=new Resvg(svg,{font:{fontFiles:[font],loadSystemFonts:false,defaultFontFamily:'Outfit'}}).render().asPng();await sharp(png).webp({quality:89}).toFile(out)}
+(async()=>{const arr=[t(48,72,'01 / COR E VOLUME')+r(80,170,230,280,v,110)+r(365,170,230,280,c,110)+r(650,170,230,280,y,110)+t(80,523,'Lavanda',28)+t(365,523,'Coral',28)+t(650,523,'Amarelo',28),t(48,72,'02 / MESMA ÁREA PROJETADA')+shape(166,156,130,300,'url(#a)')+shape(635,231,173.33,225,'url(#b)')+t(350,310,'→',100)+t(112,530,'130 × 300',28)+t(610,530,'173 × 225',28),t(48,72,'03 / A ALTURA CONTA OS DADOS')+[18,21,20,26,31,29,36,42,47,45,58,71,78,84].map((a,i)=>shape(61+i*60,482-a*4,39,a*4,i===9?'url(#b)':'url(#a)')).join('')+t(50,548,'14 amostras, escala de 0 a 90',30)];
+for(let i=0;i<arr.length;i++)await render(arr[i],path.join(root,'fonte/passos/clay-volume-'+i+'.webp'))})();
