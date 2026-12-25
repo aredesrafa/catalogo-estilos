@@ -64,21 +64,18 @@ window.reage=(raiz,calmo,casa)=>{
    const a=gl.getAttribLocation(program,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
    for(const k of ['u_res','u_t','u_pause'])loc[k]=gl.getUniformLocation(program,k);
    stage.dataset.render='webgl';
-   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();gl=null;stage.dataset.render='svg'});
+   canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();gl=null;stage.dataset.render='svg';render(current)});
   }catch(e){gl=null;stage.dataset.render='svg'}
  }
+ /* sem WebGL, o contorno sai do mesmo campo do shader, na caixa de 480 por 360 do SVG */
  function vetorial(t){
-  const n=34+88*t, a=240-n,b=240+n, y=125-15*t, h=132+22*t;
-  const neck=Math.max(8,39*(1-t)),m=240;
-  // No extremo, o mesmo campo se divide; no modo vetorial dois contornos passam a ser independentes.
-  const f=x=>x.toFixed(2);
-  const ellipse=(x,y,rx,ry)=>'M'+f(x-rx)+' '+f(y)+'a'+rx+' '+ry+' 0 1 0 '+2*rx+' 0a'+rx+' '+ry+' 0 1 0 '+(-2*rx)+' 0Z';
-  return t>.82?ellipse(a,h,73,66)+ellipse(b,y,67,64):
-   'M'+f(a-73)+' '+f(h)+'C'+f(a-73)+' '+f(h-72)+' '+f(a+30)+' '+f(h-94)+' '+f(a+59)+' '+f(h-34)+'C'+f(m-24)+' '+f(y-neck)+' '+f(m+14)+' '+f(y-neck)+' '+f(b-56)+' '+f(y-30)+'C'+f(b-19)+' '+f(y-99)+' '+f(b+73)+' '+f(y-65)+' '+f(b+68)+' '+f(y)+'C'+f(b+65)+' '+f(y+69)+' '+f(b-18)+' '+f(y+84)+' '+f(b-56)+' '+f(y+30)+'C'+f(m+17)+' '+f(y+neck)+' '+f(m-18)+' '+f(y+neck)+' '+f(a+48)+' '+f(h+35)+'C'+f(a+8)+' '+f(h+87)+' '+f(a-73)+' '+f(h+70)+' '+f(a-73)+' '+f(h)+'Z';
+  const d=.16+.4*t,bola=(x,y,a,b)=>Math.exp(-x*x/a/a-y*y/b/b);
+  return F.contorno((X,Y)=>{const x=(X/240-1)*1.06,y=(1-(Y+24)/180)*.795-.21;
+   return .41-bola(x+d,y+.12-t*.09,.34,.31)*1.10-bola(x-d,y-.19+t*.1,.34,.29)*1.14-bola(x-.01,y+.025,.29,.19)*.2*(1-t*.72)},0,-24,480,336,6);
  }
  function render(t){
   current=t;
-  shape.setAttribute('d',vetorial(t));stage.dataset.tensao=(t*100).toFixed(2);
+  if(!gl)shape.setAttribute('d',vetorial(t));stage.dataset.tensao=(t*100).toFixed(2);
   if(gl){
    gl.viewport(0,0,canvas.width,canvas.height);
    gl.uniform2f(loc.u_res,canvas.width,canvas.height);gl.uniform1f(loc.u_t,t);gl.uniform1f(loc.u_pause,pl.classList.contains('pausado')?1:0);
