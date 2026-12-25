@@ -1,0 +1,9 @@
+Design, texto, código, vetores, imagens de etapas e arte do hero originais para o catálogo. Hero gerado especificamente para o projeto com ferramenta de imagem, sem imagens de referência incorporadas. Nenhum áudio ou material musical reproduzido.
+Referências de estudo, sem redistribuição:
+Paul Ballam-Cross (2021), UC Press, https://online.ucpress.edu/jpms/article/33/1/70/116330/Reconstructed-NostalgiaAesthetic-Commonalities-and
+CARI, https://www.cari.institute/aesthetics/corporate-synthwave (arquivo de referência)
+SEGA AGES Out Run, https://segaages.sega.com/project/out-run/index.htm (copyright SEGA)
+James White / Signalnoise, https://signalnoise.com/the-overdrive-series (copyright autor)
+Computer History Museum, https://www.computerhistory.org/revolution/computer-games/16/185/768?position=0 (copyright Atari)
+Fontes Orbitron, Saira Condensed e Inter Tight já licenciadas no acervo do catálogo.
+Saira Condensed 700/900 e Orbitron 900 incorporadas no HTML como TTF originais, sem alteração, a partir do acervo OFL 1.1 em fonte/letras e LICENCAS.md. Família CSS local usa alias para garantir a exibição mesmo sem fonte remota.

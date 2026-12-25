@@ -1,6 +1,6 @@
 # Estado
 
-Vinte e seis estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Vinte e sete estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
@@ -35,7 +35,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | y2k | nome posterior | pronto | Disco óptico iridescente, arco de tempo interativo e cápsulas de audiência |
 | frutiger-aero | nome posterior | pronto | Água proporcional à seção circular, bolhas de audiência e paisagem eco-tech original |
 | vaporwave | documentada | pronto | Desktop fictício com janelas móveis e foco, arquivo de audiência e praça virtual original |
-| synthwave | nome posterior | falta |  |
+| synthwave | nome posterior | pronto | Percurso vetorial animado, intensidade de luz ajustável e estrada costeira original |
 | cyber-minimalism | rótulo informal | falta |  |
 | terminal-cli-aesthetic | rótulo informal | falta |  |
 | hud-fui-design | nome posterior | falta |  |

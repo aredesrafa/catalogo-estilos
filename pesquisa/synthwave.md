@@ -1,0 +1,8 @@
+# Synthwave
+Nostalgia reconstruída de cinema, arcades e design dos anos 1980; gênero musical começa nos anos 2000 e se torna mais visível na década seguinte. Aqui só estudamos a manifestação visual.
+- [Paul Ballam-Cross, Reconstructed Nostalgia (2021)](https://online.ucpress.edu/jpms/article/33/1/70/116330/Reconstructed-NostalgiaAesthetic-Commonalities-and): distingue homenagem synthwave da ironia vaporwave; o horizonte rodoviário e a liberdade de movimento derivam de memórias mediadas. Análise textual, sem áudio.
+- [CARI, Corporate Synthwave](https://www.cari.institute/aesthetics/corporate-synthwave): neons saturados, aerógrafo, grades de laser, recorrência comercial desde começo dos anos 2010. Acervo para análise, não redistribuição.
+- [SEGA AGES Out Run](https://segaages.sega.com/project/out-run/index.htm): capturas históricas do arcade de 1986 vistas via busca de imagem; a profundidade da estrada e o ponto de fuga dão a sensação de deslocamento. Copyright SEGA; nenhuma captura, marca ou veículo específico reproduzido.
+- [James White / Signalnoise](https://signalnoise.com/the-overdrive-series): portfólio e capturas de trabalhos vistas; contraste quente/frio, brilho seletivo, grandes formas geométricas contra fundo escuro. Copyright autor, referência, sem reprodução.
+- [Computer History Museum, Tempest](https://www.computerhistory.org/revolution/computer-games/16/185/768?position=0): arcade vetorial colorido de 1980, importante referência de economia gráfica e percepção de velocidade. Copyright Atari; somente análise.
+Não é cyberpunk (decadência urbana e vigilância), nem vaporwave (memória fragmentada e ironia). A sensação é de deslocamento, horizonte e euforia cinematográfica.
