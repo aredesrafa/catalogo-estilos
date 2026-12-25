@@ -1,0 +1,8 @@
+Design, texto, código, esquema vetorial, etapas, pôster e composição tipográfica originais. Fotografia conceitual de teclas gerada para o catálogo, sem reprodução de pôster, marca ou foto histórica. Nenhum áudio.
+Referências consultadas (sem mídia de terceiros incorporada):
+MoMA, Müller-Brockmann, 5th Spring Concert 1953 https://www.moma.org/collection/works/6313
+SFMOMA, Hofmann, Giselle 1959 https://www.sfmoma.org/artwork/2014.669/
+Museum für Gestaltung Zürich, Corporate Diversity Geigy https://museum-gestaltung.ch/en/article/corporate-diversity-swiss-graphics-and-advertising-geigy-1940-1970
+MoMA, The Modern Poster https://assets.moma.org/documents/moma_catalogue_1804_300074240.pdf
+SBB digital https://digital.sbb.ch/en/ (marca e capturas apenas consultadas)
+Arimo 400/700, TTF originais OFL 1.1 do acervo de fontes, sem alteração; alias local CSS. Ver fonte/letras e LICENCAS.md.
