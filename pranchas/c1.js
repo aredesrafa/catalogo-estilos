@@ -14,17 +14,12 @@ n(12,i=>r(37+(i%6)*121,508+Math.floor(i/6)*104,121,104,i===4?I:i<4?G:B,{stroke:I
 t(37,759,'TRAMO 05 / 12',{f:'Space Mono',s:21,c:I})+t(762,759,'23h41',{f:'Space Mono',s:26,c:A,a:'e'})+
 r(0,806,800,194,I)+t(37,865,'Concerto para a madrugada',{f:'Arimo',s:37,w:700,c:B})+t(37,904,'Sábado, 23h',{f:'Space Mono',s:24,c:B})+r(37,925,292,53,B)+t(183,959,'OUVIR AGORA',{f:'Space Mono',s:24,c:A,a:'m'})};
  
-S['neobrutalism']=P=>{const K='#111',bx=(x,y,w,h,f,q=0,d=14)=>r(x+d,y+d,w,h,K,{rx:q})+r(x,y,w,h,f,{rx:q,stroke:K,'stroke-width':6});const A=(x,y,s,o)=>t(x,y,s,{f:'Archivo Black',c:K,...o});
- return r(0,0,800,1000,'#ffd93d')+n(9,i=>n(12,j=>c(40+i*90,40+j*90,3,'#111',{opacity:.25})))+
- bx(48,52,540,150,'#fff')+A(74,160,'OITAVA',{s:104,ls:-3})+
- g({transform:'rotate(7 666 138)'},bx(610,92,140,88,'#ff6b9d',44,8)+A(680,148,'105.8',{s:34,a:'m'}))+
- bx(48,256,690,440,'#6c8cff',28)+
- bx(84,292,618,190,'#fff',14,0)+g({},n(17,i=>{const h=[50,90,140,70,110,150,60,100,130,80,150,60,110,140,70,95,45][i];return `<g class="a-bar" style="transform-origin:0 462px;animation-delay:${-i*.13}s">${r(108+i*34,462-h,24,h,i%3?K:'#ff6b9d')}</g>`}))+
- bx(84,520,200,136,'#b8ff5c',68,10)+play(184,588,60,K)+
- A(320,574,'Concerto para',{s:42,c:'#fff',ls:-1})+A(320,622,'a madrugada',{s:42,c:'#fff',ls:-1})+
- bx(48,752,330,182,'#ff8a3d')+A(76,820,'Sábado',{s:52,ls:-1})+A(76,894,'23h',{s:78,ls:-2})+
- bx(424,752,314,182,'#fff')+t(452,806,'Lembrete',{s:30,w:700,c:K})+r(452,836,120,62,'#b8ff5c',{rx:31,stroke:K,'stroke-width':6})+c(541,867,22,K)+t(592,877,'Ligado',{s:30,w:700,c:K})};
-
+S['neobrutalism']=P=>{const K='#191919',B='#fff8eb',V='#b9a5ff',A='#e5fc52',bx=(x,y,w,h,f,d=12)=>r(x+d,y+d,w,h,K)+r(x,y,w,h,f,{stroke:K,'stroke-width':5});const T=(x,y,v,s,o={})=>t(x,y,v,{f:'Archivo Black',s,c:K,ls:-4,...o});
+ return r(0,0,800,1000,B)+r(0,0,800,70,K)+t(38,46,'OITAVA / AUMENTA O SINAL',{f:'Familjen Grotesk',s:23,w:700,c:B})+t(760,46,'105.8 FM',{f:'Familjen Grotesk',s:23,w:700,c:B,a:'e'})+
+ bx(37,112,716,268,V,13)+T(62,237,'Aumenta',115)+T(62,338,'o sinal!',115)+
+ bx(37,414,716,303,B,13)+n(14,i=>{const vs=[18,21,20,26,31,29,36,42,47,45,58,71,78,84],h=vs[i]*2.65,x=63+48*i;return i===9?r(x+6,670-h+6,35,h,A,{stroke:K,'stroke-width':4}):bx(x,670-h,35,h,V,5)})+
+ bx(37,758,716,188,A,13)+T(61,827,'Concerto para',45,{ls:-2})+T(61,878,'a madrugada',45,{ls:-2})+t(62,920,'Sábado, 23h',{f:'Familjen Grotesk',s:25,w:700,c:K})+bx(620,813,100,102,B,9)+play(669,860,45,K)};
+ 
 S['neumorphism']=P=>{const B='#e3e8ef',T='#5b6678',o=`filter:url(#${P}o)`;
  return `<defs>${sh(P+'o',[[-14,-14,16,'#ffffff',1],[14,14,18,'#a9b4c6',.75]],.6)}${ish(P+'i',[[9,9,8,'#a3afc2',.85],[-9,-9,8,'#ffffff',1]])}${sh(P+'s',[[-7,-7,8,'#ffffff',1],[7,7,9,'#a9b4c6',.8]],.7)}${lg(P+'g',[[0,'#eef2f7'],[1,'#d6dce6']],1,1)}</defs>`+
  r(0,0,800,1000,B)+r(90,80,620,840,B,{rx:72,filter:`url(#${P}o)`})+
