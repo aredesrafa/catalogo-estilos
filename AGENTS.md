@@ -29,9 +29,10 @@ O leitor é um Product Designer sênior. O que se julga aqui é a qualidade visu
 2. O estilo é a matéria da interface, não a cor dos cartões. Se a pele de um board serve em outro sem mexer na marcação, está raso.
 3. Não mude os `id` dos campos nem os `data-*` que `fonte/board.js` usa, e mantenha as cinco peças.
 4. Texto em português do Brasil, direto, sem travessão. Fato só entra com fonte lida; o que é incerto se diz.
-5. Nada de marca, personagem ou obra reconhecível. Código, imagem ou fonte de terceiros só com licença que permita, e com crédito em `CREDITOS.txt` e `LICENCAS.md`.
-6. Dependência nova só com motivo no pull request.
-7. Aurora UI e Bento UI foram retirados a pedido. Não volte com eles.
+5. A imagem do hero é feita por quem faz o board: foto livre, recriação em 3D ou ilustração, conforme a tabela do guia. Não dependa de outra pessoa nem do computador dela para gerar imagem.
+6. Nada de marca, personagem ou obra reconhecível. Código, imagem ou fonte de terceiros só com licença que permita, e com crédito em `CREDITOS.txt` e `LICENCAS.md`.
+7. Dependência nova só com motivo no pull request.
+8. Aurora UI e Bento UI foram retirados a pedido. Não volte com eles.
 
 ## Como propor uma mudança
 1. Atualize a `main` e veja os pull requests abertos: um estilo com pull request aberto está ocupado.
@@ -40,7 +41,9 @@ O leitor é um Product Designer sênior. O que se julga aqui é a qualidade visu
 4. Rode `npm run teste`.
 5. No pull request, em português: o que muda para quem vê, imagens em 390 e 1200 px, referências com link e licença, e o que não deu para conferir.
 
-A página no ar é atualizada por outra pessoa depois do merge. Não publique nada.
+Este repositório é a única fonte do catálogo. Ele e a página são públicos: https://aredesrafa.github.io/catalogo-estilos/. Cada merge na `main` testa e publica a página sozinho, pelo GitHub Pages. Por isso nada entra na `main` sem o dono do projeto aprovar, e nada de dado pessoal, segredo ou material sem licença no repositório.
+
+Board novo só quando o dono do projeto pedir. Não há fila nem agenda.
 
 ## Code Review Rules
 - Aponte quebra em 390 px, texto cortado, contraste ilegível, interação que não responde e imagem que falta.

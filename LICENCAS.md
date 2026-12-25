@@ -60,7 +60,7 @@ Os arquivos em `fonte/letras/` e `fonte/letras-pagina/` vêm do Google Fonts e s
 - Bibliotecas do `package.json` são instaladas pelo npm e mantêm as próprias licenças: `@resvg/resvg-js` (MPL 2.0), `@takumi-rs/*` (MIT ou Apache 2.0), `jsdom` e `opentype.js` (MIT), `sharp` (Apache 2.0).
 
 ## Imagens
-Todas as imagens foram desenhadas ou renderizadas para este catálogo, com os scripts de `cenas/`, `pranchas/` e `boards/`. Nenhuma foto de terceiros está no repositório. As referências de cada board estão em `boards/<slug>/CREDITOS.txt`; servem de estudo e não foram copiadas.
+As imagens foram feitas para este catálogo, com os scripts de `cenas/`, `pranchas/` e `boards/`. Quando um hero vem de um gerador de imagem, o `CREDITOS.txt` do board diz. Nenhuma foto de terceiros está no repositório. As referências de cada board estão em `boards/<slug>/CREDITOS.txt`; servem de estudo e não foram copiadas.
 
 ## Este projeto
-Repositório privado, sem licença de uso para terceiros.
+O repositório e a página são públicos para consulta. Isso não é uma licença: código, textos e imagens próprios têm todos os direitos reservados, salvo o que as seções acima dizem.
