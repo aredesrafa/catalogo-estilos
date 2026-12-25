@@ -1,6 +1,6 @@
 # Estado
 
-Trinta e quatro estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Trinta e cinco estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
@@ -53,7 +53,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | art-nouveau | documentada | pronto | Hero de vitral, final |
 | memphis-design | documentada | pronto | Móvel-rádio de laminado; cada estação troca a estampa do board, cinco peças e hero em 3D |
 | pop-art | documentada | pronto | Prova de impressão interativa, retícula ajustável e arte seriada original |
-| postmodernism | nome posterior | falta |  |
+| postmodernism | nome posterior | pronto | Laboratório de citação paramétrico, estrutura estável e fachada arquitetônica original |
 | expressionism | nome posterior | falta |  |
 | abstract-geometric | rótulo informal | pronto | Hero em código, final |
 | maximalism | rótulo informal | falta |  |
