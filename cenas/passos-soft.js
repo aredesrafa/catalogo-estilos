@@ -1,0 +1,9 @@
+const path=require('path'),{Resvg}=require('@resvg/resvg-js'),sharp=require('sharp');
+const root=path.join(__dirname,'..'),paper='#f2f6fb',ink='#22304d',accent='#4b65af',tone='#dce4fb';
+const r=(x,y,w,h,f,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+f+'"/>';
+const t=(x,y,s,n=35,c=ink)=>'<text x="'+x+'" y="'+y+'" font-family="Inter Tight" font-weight="600" font-size="'+n+'" fill="'+c+'">'+s+'</text>';
+const defs='<defs><filter id="s" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="20"/></filter></defs>';
+const font=path.join(root,'fonte/letras/InterTight-600.ttf');
+async function render(s,out){const png=new Resvg('<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600">'+defs+r(0,0,960,600,paper)+s+'</svg>',{font:{fontFiles:[font],loadSystemFonts:false,defaultFontFamily:'Inter Tight'}}).render().asPng();await sharp(png).webp({quality:88}).toFile(out)}
+(async()=>{const s=[t(48,75,'01 / UMA FAMÍLIA TONAL')+r(48,145,210,350,'#eef2fa',30)+r(269,145,210,350,tone,30)+r(490,145,210,350,'#647ecb',30)+r(711,145,201,350,accent,30)+t(60,535,'Superfície',27)+t(284,535,'Tom',27)+t(506,535,'Realce',27)+t(722,535,'Ação',27),t(48,75,'02 / PROFUNDIDADE SUAVE')+'<rect x="95" y="213" width="350" height="300" rx="42" fill="#9ba9c7" opacity=".5" filter="url(#s)"/>'+r(95,180,350,300,'#fff',42)+r(520,180,350,300,tone,42)+t(130,235,'Leitura',44)+r(145,362,255,69,accent,18)+t(174,406,'Ação',27,'white')+t(553,235,'Informação',44)+t(553,414,'Sem relevo interno',23),t(48,75,'03 / A COR MUDA, A REGRA NÃO')+[['Sereno','#475fa4','#dce4fb'],['Pêssego','#9b5142','#f8dfd3'],['Sálvia','#357b57','#dcece2']].map(([n,a,b],i)=>r(48+i*295,170,270,280,b,28)+t(72+i*295,242,n,37)+r(72+i*295,310,222,65,a,18)+t(129+i*295,352,'Ouvir',30,'white')).join('')+t(48,530,'Cada ação: contraste com branco ≥ 4,5:1',29)];
+for(let i=0;i<s.length;i++)await render(s[i],path.join(root,'fonte/passos/soft-tone-'+i+'.webp'))})();

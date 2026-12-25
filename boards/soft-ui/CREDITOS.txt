@@ -1,0 +1,6 @@
+Board, código e direção de arte próprios. Hero original gerado para catálogo, com direção em rascunhos/soft-ui.md. Etapas 0 a 2 renderizadas em cenas/passos-soft.js; quarta etapa é o hero.
+Creative Tim: https://github.com/creativetimofficial/soft-ui-dashboard (MIT, referência visual, sem código incorporado)
+Google Design: https://design.google/library/colors-change (documento conceitual, sem reprodução)
+Android Open Source: https://source.android.com/docs/core/display/material (referência visual, sem reprodução)
+Material Design 3: https://m3.material.io/components/buttons/overview (referência de hierarquia, sem reprodução)
+Inter Tight: SIL Open Font License, presente no catálogo.

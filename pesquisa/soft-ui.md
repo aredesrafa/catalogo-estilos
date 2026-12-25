@@ -1,0 +1,7 @@
+# Soft UI
+O rótulo também é empregado como sinônimo de Neumorphism. Não há uma escola independente ou definição consensual. Aqui é usado no sentido amplo de interfaces suaves, sem exigir a ilusão de extrusão do mesmo fundo.
+- [Creative Tim, Soft UI Dashboard](https://www.creative-tim.com/learning-lab/bootstrap/overview/soft-ui-dashboard): design system e captura de dashboard consultados, cards brancos separados, sombra difusa, realce cromático. [Repo MIT](https://github.com/creativetimofficial/soft-ui-dashboard). Nada copiado.
+- [Google Design: Colors Change](https://design.google/library/colors-change): Material You demonstra como uma cor de origem gera tons contrastantes. Referência de hierarquia tonal adaptativa, não identificação de Material como Soft UI.
+- [Android Open Source: Material You](https://source.android.com/docs/core/display/material): screenshot de papéis cromáticos, contraste e paleta. Referência técnica oficial, sem copiar tokens ou arte.
+- [Material Design 3: Buttons](https://m3.material.io/components/buttons/overview): diferencia botões preenchidos, tonais, contornados e textuais; convenções visuais mantidas sem necessidade de sombras fortes.
+Direção: superfícies claras, elevação difusa controlada apenas nos elementos prioritários, sombras sem extrusão/inset. Uma família tonal adaptável gerada por matiz, com contraste verificável, coordena as cinco peças. Uma única ação primaria de maior peso por peça; sem formas insufladas ou textura realista.
