@@ -1,0 +1,5 @@
+# Oitava / Horizonte 105.8
+Regra: toda peça usa perspectiva e luz direcional, como estrada que conduz ao ponto de fuga. O neon destaca apenas o caminho acionável.
+Paleta: noite #110a29, miragem #2b1249, violeta #6c48a7, ciano #63e8ff, rosa #ff4d9c, sol #ffb65a. Tipografia Saira Condensed e Inter Tight; Orbitron só no número/marca.
+Hero: paisagem fictícia de estrada costeira rumo a horizonte âmbar geométrico, asfalto violeta e linhas ciano/magenta, colinas baixas e poucos contornos de palmeiras escuras. Estética de pôster digital por aerógrafo, ampla atmosfera e direção de movimento, sem marca, carro icônico, personagem, texto ou estética de colagem vaporwave.
+Player: túnel de perspectiva vetorial vivo com facho que converge para o horizonte; controle de intensidade da luz (não volume real), alterando horizonte, densidade e velocidade visual. Controle de tempo real do player altera a posição no percurso. Dashboard em perfil de equalização vetorial com amostra legível. Formulários em trilhos laterais, seções recortadas; website em hero cinematográfico com programa e lugares de escuta. Nada de reprodução de áudio.
