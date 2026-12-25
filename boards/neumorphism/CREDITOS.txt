@@ -1,0 +1,6 @@
+Board, código, imagens e etapas originais; hero calculado com campo de alturas, render lambertiano e oclusão aproximada em cenas/neumorphism-relevo.py.
+Oleksandr Plyuto: https://dribbble.com/shots/7994421-Skeuomorph-Mobile-Banking (referência visual proprietária, sem reprodução)
+Michal Malewicz: https://uxdesign.cc/neumorphism-in-user-interfaces-b47cef3bf3a6 (2019, texto consultado)
+Adam Giebl: https://github.com/adamgiebl/neumorphism (BSD-3-Clause, sem código incorporado)
+CRED Synth: https://github.com/CRED-CLUB/synth-android (Apache 2.0, sem código incorporado)
+Inter Tight: SIL Open Font License, presente no catálogo.

@@ -1,6 +1,6 @@
 # Estado
 
-Dezesseis estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Dezessete estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
@@ -13,7 +13,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | minimalism | nome posterior | pronto | Escala e ponto funcional, gráfico inspecionável e foto conceitual original |
 | brutalism | nome posterior | pronto | Grade de tempo e dados brutos alternáveis, interface plana; hero arquitetônico original |
 | neobrutalism | rótulo informal | pronto | Teclas de dados com sombra de pressão, cinco peças e hero vetorial original |
-| neumorphism | documentada | falta |  |
+| neumorphism | documentada | pronto | Luz direcional compartilhada, anel interativo e relevo procedural original |
 | glassmorphism | nome posterior | pronto | Aprovado como modelo. Hero: piano de vidro em 3D; aceita versão melhor |
 | skeuomorphism | nome posterior | pronto | Mesma régua do modelo. Hero: rádio em 3D; aceita versão melhor |
 | flat-design | nome posterior | falta |  |
