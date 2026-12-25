@@ -13,7 +13,7 @@ h:'Walter Gropius a fundou em Weimar em 1919 e, em 1923, virou o rumo para a pro
 ax:['Geométrica, só minúsculas','Vermelho, azul e amarelo com preto','Círculo, quadrado, triângulo','Chapada, sem ornamento','Barras, eixos deslocados, texto a 90 graus'],
 u:'Educação, arquitetura, mobiliário, sistemas modulares.',a:'Primárias e três formas são a casca. O argumento da escola era a relação entre forma, material e uso.',
 v:['Marianne Brandt, infusor de chá (c. 1924)','Marcel Breuer, cadeira Wassily (1925)','Edifício de Dessau, Gropius (1926)'],
-e:'O alto-falante junta as três formas num objeto só. O nome sobe na vertical, em minúsculas.',s:[1,2,3]},
+e:'Três blocos sob uma lâmpada. A sombra do cone é o ponteiro que aponta a estação. O nome sobe na vertical, em minúsculas.',s:[1,2,3]},
 
 {n:'Constructivism',y:'Por volta de 1915, nome de 1921',ys:1921,o:'Moscou',k:'doc',
 d:'O artista como engenheiro: composição a serviço da mobilização.',
@@ -29,7 +29,7 @@ h:'Começou como revista. Theo van Doesburg lançou o primeiro número em outubr
 ax:['Letra construída com retângulos','Vermelho, azul, amarelo, preto, branco e cinza','Plano e linha, nunca curva','Chapada e opaca','Assimetria equilibrada, linhas que passam do quadro'],
 u:'Identidades modulares, arquitetura, embalagens, painéis.',a:'O clichê do quadriculado colorido vem da distribuição uniforme. O estilo vive de proporções desiguais.',
 v:['Revista De Stijl nº 1, capa de Vilmos Huszár (1917)','Rietveld, cadeira vermelha e azul (1918, cor c. 1923)','Composições de Piet Mondrian (anos 1920)'],
-e:'Até o V obedece ao ângulo reto. O nome é estrutura da grade, não legenda.',s:[1,2,3,4]},
+e:'A letra foi feita só com vertical e horizontal e estica até encher o plano. As linhas de ponta amarela são as que se puxam.',s:[1,2,3,4]},
 
 {n:'Art Deco',y:'Anos 1910 a 1930, nome dos anos 1960',ys:1925,o:'Paris',k:'pos',
 d:'Luxo moderno: geometria, simetria e material nobre em ritmo de jazz.',

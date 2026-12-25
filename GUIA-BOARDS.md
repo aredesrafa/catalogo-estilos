@@ -51,6 +51,12 @@ O que se mantém: as cinco peças, o conteúdo da Rádio Oitava, os ids dos camp
 - `boards/art-deco/board.js` tem `letreiro()` (letra de três filetes, só acima de 40 px). `boards/art-nouveau/linha.js` tem `chicote()` (traço de espessura viva).
 - Foto real em CC0 para troca futura: Art Images for College Teaching, Universidade de Michigan (https://quod.lib.umich.edu/a/aict).
 
+### Luz que informa e composição que se arrasta (Bauhaus e De Stijl)
+- `boards/bauhaus/luz.js`: um fragment shader em WebGL2 desenha esfera, bloco e cone vistos de cima, com sombra que desfoca conforme se afasta do objeto. O mostrador é SVG e a sombra cai por cima. Sem WebGL, o board mostra as formas chapadas (`.ft`). O número e as estações são texto e botões comuns.
+- `foto-board.js` não executa a luz: `fonte/foto-luz.js` a fotografa antes, com `gl` instalado à parte (`npm i --no-save gl@9.0.0-rc.10`), e a foto entra no lugar do canvas.
+- `boards/de-stijl/`: a posição das linhas são duas variáveis de CSS (`--f` e `--vol`), e cada plano se mede por elas. A letra (`letra()` em `board.js`) é uma malha de 5 por 5 com traço fixo e miolo elástico: enche qualquer plano sem engordar.
+- Objetos e heros em Blender: `cenas/solidos.py` traz tinta esmaltada, gesso, blocos com quina, luz e câmera. `bauhaus-blocos.py` e `stijl-casa.py` usam. Etapas do Bauhaus em `cenas/passos-bauhaus.js`; as do De Stijl são os modos `passo0` a `passo2` e o próprio hero, cortados em 1200 x 750.
+
 ### Vidro (modelo do Glassmorphism, adaptado do Glasswork, MIT)
 - `vidro.js`: um WebGL2 para todas as peças, uma passada por elemento com `data-v`: `claro` (2,2 px), `barra` (9 px), `leite` (26 px). Números em `MAT`. Lê posição de caixa e palco a cada quadro.
 - O fundo decide: poucas formas grandes, arestas nítidas, cor limpa (`cenas/petalas.py`). Vidro dentro de vidro, não. Força da borda perto de 0,6.
@@ -122,9 +128,9 @@ Ponto de partida, a confirmar na pesquisa de cada estilo. Se não houver foto co
 | hud-fui-design | ilustração | gráfico vetorial de interface de cena |
 | techno-organic | recriação | tubo e tendão em 3D |
 | swiss-design | ilustração | composição tipográfica e grade próprias, sem copiar cartaz |
-| bauhaus | foto | prédio de Dessau ou objeto em licença aberta |
+| bauhaus | recriação | feito: piano montado com blocos pintados |
 | constructivism | ilustração | composição própria; cartazes originais como referência |
-| de-stijl | foto | Casa Schröder ou cadeira em licença aberta |
+| de-stijl | recriação | feito: maquete de casa com planos que passam uns dos outros |
 | art-deco | foto | saguão, fachada ou luminária dos anos 1920 e 1930 |
 | art-nouveau | foto | escadaria, ferragem ou vitral em licença aberta |
 | memphis-design | ilustração | laminado, estampa e forma totêmica; móveis têm direitos |

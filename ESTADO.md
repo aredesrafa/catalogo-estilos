@@ -1,8 +1,8 @@
 # Estado
 
-Seis estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Nove estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
-**Próximos na fila:** bauhaus e de-stijl. Rótulo informal fica para o fim.
+**Próximos na fila:** constructivism e memphis-design. Rótulo informal fica para o fim.
 
 O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não foram conferidos em Safari.
 
@@ -46,9 +46,9 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | Estilo | Origem | Board | Observação |
 |---|---|---|---|
 | swiss-design | nome posterior | falta |  |
-| bauhaus | documentada | falta |  |
+| bauhaus | documentada | pronto | Hero em 3D, final. Luz do player em WebGL2 |
 | constructivism | documentada | falta |  |
-| de-stijl | documentada | falta |  |
+| de-stijl | documentada | pronto | Hero em 3D, final |
 | art-deco | nome posterior | pronto | Hero em 3D, final |
 | art-nouveau | documentada | pronto | Hero de vitral, final |
 | memphis-design | documentada | falta |  |

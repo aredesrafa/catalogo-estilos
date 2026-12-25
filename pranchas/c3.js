@@ -5,13 +5,10 @@ S['swiss-design']=P=>{const A='#e30613';let x=48,s='';for(let i=0;i<8;i++){const
  t(44,816,'oitava',{s:176,w:700,c:'#111',ls:-9})+
  t(48,876,'Concerto',{s:25,w:500,c:'#111'})+t(48,906,'para a madrugada',{s:25,w:500,c:'#111'})+t(330,876,'Sábado',{s:25,w:500,c:'#111'})+t(330,906,'23h',{s:25,w:500,c:'#111'})+t(612,876,'105.8 FM',{s:25,w:500,c:'#111'})+t(612,906,'Rádio',{s:25,w:500,c:'#111'})+t(48,960,'Oito barras: cada uma é 1,8 vez mais larga que a anterior',{s:19,c:'#111'})};
 
-S['bauhaus']=P=>{const R='#d8311f',B='#1c4b9c',Y='#f0b81c',K='#161412',C='#efe6d2';
- return r(0,0,800,1000,C)+r(0,0,250,1000,K)+
- c(480,330,250,R)+p('M250 330L480 80V580Z',Y)+r(480,330,250,250,B)+c(480,330,92,C)+mv('spin',480,330,0,p(arc(480,330,92,-90,90)+'Z',K),c(480,330,30,R))+
- r(250,626,550,22,K)+r(250,662,370,12,R)+r(250,686,240,6,K)+
- g({transform:'translate(200 958) rotate(-90)'},t(0,0,'oitava',{f:'Jost',s:262,w:700,c:C,ls:-10}))+
- t(286,776,'concerto',{f:'Jost',s:74,w:700,c:K,ls:-2})+t(286,838,'para a',{f:'Jost',s:74,w:700,c:K,ls:-2})+t(286,900,'madrugada',{f:'Jost',s:74,w:700,c:R,ls:-2})+
- t(288,956,'sábado 23h',{f:'Jost',s:32,w:500,c:K})+t(764,956,'105.8',{f:'Jost',s:32,w:700,c:K,a:'e'})+r(720,686,80,80,Y)};
+S['bauhaus']=P=>{const K='#1b1a18',C='#ebe6dc',R='#c9301c';
+ return r(0,0,800,1000,C)+`<image href="fotos/bauhaus.jpg" x="150" y="0" width="650" height="845"/>`+r(0,0,150,1000,K)+
+ g({transform:'translate(122 966) rotate(-90)'},t(0,0,'oitava',{f:'Outfit',s:196,w:800,c:C,ls:-6}))+
+ t(196,896,'concerto para a madrugada',{f:'Outfit',s:44,w:800,c:K,ls:-1})+r(196,920,564,6,K)+t(196,966,'sábado, 23h',{f:'Outfit',s:34,w:700,c:R})+t(760,966,'105,8',{f:'Outfit',s:34,w:700,c:K,a:'e'})};
 
 S['constructivism']=P=>{const R='#c4281b',K='#15120f',C='#ead9b8';
  return `<filter id="${P}g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 .92 0 0 0 0 .85 0 0 0 0 .72 0 0 0 1.4 -.75"/></filter>`+r(0,0,800,1000,C)+
@@ -24,17 +21,15 @@ S['constructivism']=P=>{const R='#c4281b',K='#15120f',C='#ead9b8';
  g({transform:'rotate(-29 400 720)'},t(96,780,'OITAVA',{f:'Oswald',s:216,w:700,c:C,ls:-3})+r(96,806,640,14,K)+t(98,868,'CONCERTO PARA A MADRUGADA',{f:'Oswald',s:45,w:700,c:K}))+
  r(520,860,280,140,K)+t(544,924,'SÁBADO',{f:'Oswald',s:52,w:700,c:C})+t(544,976,'23 HORAS',{f:'Oswald',s:36,w:700,c:R})+t(780,976,'105.8',{f:'Oswald',s:30,w:700,c:C,a:'e'})+c(752,906,17,R)+r(0,0,800,1000,'#fff',{filter:`url(#${P}g)`,opacity:.4})};
 
-S['de-stijl']=P=>{const K='#141414',R='#d9281c',B='#1d3f94',Y='#f5c710',W='#f6f4ec';const b=(x,y,w,h,f=K)=>r(x,y,w,h,f);
- // letras só com retângulos ortogonais
- const Lt={O:(x,y)=>b(x,y,90,24)+b(x,y+106,90,24)+b(x,y,24,130)+b(x+66,y,24,130),I:(x,y)=>b(x,y,26,130),T:(x,y)=>b(x,y,90,24)+b(x+33,y,24,130),A:(x,y)=>b(x,y,90,24)+b(x,y,24,130)+b(x+66,y,24,130)+b(x,y+62,90,20),V:(x,y)=>b(x,y,24,62)+b(x+66,y,24,62)+b(x+13,y+56,24,46)+b(x+53,y+56,24,46)+b(x+28,y+96,34,34)};
- const G=(x1,y1,x2,y2,w=16)=>x1===x2?r(x1-w/2,y1,w,y2-y1,K):r(x1,y1-w/2,x2-x1,w,K);
- return r(0,0,800,1000,W)+r(0,0,176,250,Y)+r(520,0,280,420,R)+r(176,620,250,170,'#dcdad2')+r(0,790,176,210,B)+r(690,620,110,170,Y)+r(520,420,170,80,K)+r(426,790,94,210,R)+
- G(176,0,176,1000)+G(0,250,520,250)+G(520,0,520,1000,20)+G(520,420,800,420)+G(0,500,800,500)+G(0,620,800,620,22)+G(690,420,690,790)+G(0,790,800,790)+G(426,620,426,1000)+G(176,130,520,130,10)+
- Lt.O(210,286)+Lt.I(326,286)+Lt.T(378,286)+g({transform:'translate(0 0)'},'')+
- Lt.A(26,286)+''+ // o A inicial é apoio, sobrescrito abaixo
- r(18,262,150,230,W)+t(32,300,'rádio',{f:'Jost',s:32,w:700,c:K})+t(32,336,'105.8',{f:'Jost',s:32,w:700,c:K})+
- g({transform:'translate(0 0)'},Lt.A(200,640),Lt.V(312,640))+Lt.A(544,640)+
- t(200,554,'concerto para',{f:'Jost',s:36,w:700,c:K})+t(200,592,'a madrugada',{f:'Jost',s:36,w:700,c:K})+t(24,850,'sábado',{f:'Jost',s:38,w:700,c:W})+t(24,892,'23h',{f:'Jost',s:38,w:700,c:W})};
+S['de-stijl']=P=>{const {G}=require('../boards/de-stijl/board.js'),K='#141414',R='#d9281c',B='#1d3f94',Y='#f5c710',W='#f4f3ee',C='#d9dad8';
+ // a mesma letra do board: traço fixo, miolo que estica até encher o plano
+ const letra=(k,x,y,w,h,q,cor)=>{if(k==='I')return r(x,y,q,h,cor);const X=[0,q,(w-q)/2,(w+q)/2,w-q,w],Z=[0,q,(h-q)/2,(h+q)/2,h-q,h],m=G[k].replace(/ /g,'');let s='';for(let i=0;i<25;i++)if(m[i]==='1'){const a=i%5,b=i/5|0;s+=r((x+X[a]).toFixed(1),(y+Z[b]).toFixed(1),(X[a+1]-X[a]+.6).toFixed(1),(Z[b+1]-Z[b]+.6).toFixed(1),cor)}return s};
+ const palavra=(s,x,y,w,h,q,cor)=>{const n=[...s].filter(k=>k!=='I').length,v=q*.72,u=(w-v*(s.length-1)-q*(s.length-n))/n;let c=x;return [...s].map(k=>{const L=k==='I'?q:u,o=letra(k,c,y,L,h,q,cor);c+=L+v;return o}).join('')};
+ return r(0,0,800,1000,W)+r(0,0,560,300,R)+r(576,190,224,110,Y)+r(576,316,224,400,B)+r(576,732,224,268,C)+r(0,800,360,200,K)+
+ palavra('OITAVA',44,366,470,384,21,K)+
+ r(560,0,16,1000,K)+r(0,300,800,16,K)+r(0,784,576,16,K)+r(576,176,224,14,K)+r(576,716,224,16,K)+r(360,784,14,216,K)+r(560,0,16,26,Y)+r(560,974,16,26,Y)+r(0,300,26,16,Y)+r(774,300,26,16,Y)+
+ [150,206,96,176,128].map((v,i)=>r(576,560+i*26,v,12,'#fff')).join('')+
+ t(44,88,'CONCERTO',{f:'Archivo Narrow',s:53,w:700,c:'#fff'})+t(44,144,'PARA A MADRUGADA',{f:'Archivo Narrow',s:53,w:700,c:'#fff'})+t(40,884,'SÁBADO',{f:'Archivo Narrow',s:52,w:700,c:W})+t(40,946,'23 HORAS',{f:'Archivo Narrow',s:52,w:700,c:W})+t(780,978,'105,8',{f:'Archivo Narrow',s:46,w:700,c:K,a:'e'})};
 
 S['art-deco']=P=>{const D=require('../boards/art-deco/board.js'),K='#1a0f0c',I='#fbecca',N='#cfc8b8';
  const lt=(s,x,y,h,c)=>{const v=D.letreiro(s,'',K),w=+v.match(/viewBox="0 0 (\S+)/)[1]*h/100;return `<svg x="${(x-w/2).toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="${h}" color="${c}" ${v.match(/viewBox="[^"]+"/)[0]}>${v.replace(/^<svg[^>]*>/,'')}`};

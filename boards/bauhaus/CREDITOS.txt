@@ -1,0 +1,12 @@
+Referências do board Bauhaus. Nenhuma foto, código ou desenho foi copiado: o piano de blocos, os objetos, o mostrador e a luz foram desenhados e programados para este catálogo.
+
+Bauspiel "Ein Schiff", de Alma Siedhoff-Buscher, 1923, no Victoria and Albert Museum (só estudo): objeto construído com poucos blocos pintados.
+https://collections.vam.ac.uk/item/O93238
+Questionário de cor e forma de Wassily Kandinsky, por volta de 1923 (só estudo): triângulo amarelo, quadrado vermelho, círculo azul.
+https://artsandculture.google.com/story/OwURAJwcVUkTow
+Light Prop, de László Moholy-Nagy, 1930, e suas réplicas, num estudo da Tate (só estudo): sombras em movimento como obra.
+https://www.tate.org.uk/research/tate-papers/08/replicas-of-laszlo-moholy-nagys-light-prop-busch-reisinger-museum-and-harvard-university-art-museums
+Creating Daylight: The Shadows, basement.studio, 2024 (só estudo, sem licença declarada): numa tela, a sombra desfoca com a distância. O código daqui é outro.
+https://basement.studio/blog/daylight-shadows
+
+Letra: Outfit, sob a SIL Open Font License, servida pelo Google Fonts.

@@ -1,0 +1,15 @@
+Referências do board De Stijl. Nenhuma foto, código ou desenho foi copiado: a maquete, os objetos, a letra e a composição foram desenhados para este catálogo.
+
+Casa Rietveld Schröder, Utrecht, 1924 (só estudo): planos que passam uns dos outros e andar de cima com paredes de correr.
+https://www.rietveldschroderhuis.nl/en
+https://whc.unesco.org/document/154710
+Junta Rietveld (só estudo): três sarrafos em três direções, cada um passa do encontro.
+https://en.wikipedia.org/wiki/Rietveld_joint
+Cadeira vermelha e azul, de Gerrit Rietveld, 1918, cor por volta de 1923, MoMA (só estudo): a ponta do sarrafo pintada de amarelo.
+https://www.moma.org/collection/works/4044
+Alfabeto de Theo van Doesburg, 1919 (só estudo): letra em malha de 5 por 5. O desenho daqui é próprio, com traço fixo e miolo que estica.
+https://en.wikipedia.org/wiki/Architype_Van_Doesburg
+neoplasticism-svelte, de Oleg Polin, licença MIT (visto em uso, sem código aproveitado): biblioteca de componentes no estilo.
+https://neoplasticism-svelte.flenze.com
+
+Letra: Archivo Narrow, sob a SIL Open Font License, servida pelo Google Fonts.

@@ -23,9 +23,9 @@ if(pl){
     if(vo){const w=()=>{pl.style.setProperty('--vol',vo.value);const l=$('[data-ler-vol]',pl);if(l)l.textContent=vo.value};vo.addEventListener('input',w);w()}
     const gi=$('[data-giro]',pl),ang=e=>{const r=gi.getBoundingClientRect();return Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)*180/Math.PI};
     let a0=0,ac=null;
-    gi.addEventListener('pointerdown',e=>{gi.setPointerCapture(e.pointerId);a0=ang(e);ac=+si.value});
+    if(gi){gi.addEventListener('pointerdown',e=>{gi.setPointerCapture(e.pointerId);a0=ang(e);ac=+si.value});
     gi.addEventListener('pointermove',e=>{if(ac===null)return;const a=ang(e);let d=((a-a0+540)%360+360)%360-180;a0=a;ac=Math.min(108,Math.max(88,ac+d*20/(+pl.dataset.volta||720)));si.value=ac;m()});
-    for(const n of ['pointerup','pointercancel'])gi.addEventListener(n,()=>{ac=null});
+    for(const n of ['pointerup','pointercancel'])gi.addEventListener(n,()=>{ac=null})}
   }
 }
 /* dashboard */

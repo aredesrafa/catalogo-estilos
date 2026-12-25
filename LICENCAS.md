@@ -9,6 +9,7 @@ Os arquivos em `fonte/letras/` e `fonte/letras-pagina/` vêm do Google Fonts e s
 | Amarante | Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Amarante". | OFL 1.1 |
 | Anybody | Copyright 2020 The Anybody Project Authors (https://github.com/Etcetera-Type-Co/Anybody) | OFL 1.1 |
 | Archivo Black | Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack) | OFL 1.1 |
+| Archivo Narrow | Copyright 2019 The Archivo Narrow Project Authors (https://github.com/Omnibus-Type/ArchivoNarrow) | OFL 1.1 |
 | Arimo | Copyright 2020 The Arimo Project Authors (https://github.com/googlefonts/arimo) | OFL 1.1 |
 | Baloo 2 | Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2) | OFL 1.1 |
 | Bangers | Copyright 2010 The Bangers Project Authors (https://github.com/googlefonts/bangers) | OFL 1.1 |
@@ -36,6 +37,7 @@ Os arquivos em `fonte/letras/` e `fonte/letras-pagina/` vêm do Google Fonts e s
 | Open Sans | Copyright 2020 The Open Sans Project Authors (https://github.com/googlefonts/opensans) | OFL 1.1 |
 | Orbitron | Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron), with Reserved Font Name: "Orbitron". | OFL 1.1 |
 | Oswald | Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont) | OFL 1.1 |
+| Outfit | Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts) | OFL 1.1 |
 | Overlock | Copyright (c) 2011, Dario Manuel Muhafara (http://www.tipo.net.ar), with Reserved Font Name "Overlock". | OFL 1.1 |
 | Permanent Marker | Copyright (c) 2010 by Font Diner, Inc. All rights reserved. | Apache 2.0 |
 | Playfair Display | Copyright 2017 The Playfair Display Project Authors (https://github.com/clauseggers/Playfair-Display), with Reserved Font Name "Playfair Display". | OFL 1.1 |
