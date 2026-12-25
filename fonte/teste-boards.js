@@ -39,7 +39,7 @@ let ruins = 0;
     if (fs.existsSync(T)) {
       const casa = w.document.createElement('div'), raiz = casa.attachShadow({mode: 'open'}); w.document.body.append(casa);
       raiz.innerHTML = fs.readFileSync(P + 'boards/' + x.slug + '.txt', 'utf8'); w.vivo(raiz, false);
-      const R = P + 'boards/' + x.slug + '/reage.js'; if (fs.existsSync(R)) { w.eval(fs.readFileSync(R, 'utf8')); w.reage(raiz, false, casa); }
+      for (const u of x.board.script || []) w.eval(fs.readFileSync(P + 'boards/' + x.slug + '/' + u, 'utf8')); if (x.board.script) w.reage(raiz, false, casa);
       await require(T)({q: k => raiz.querySelector(k), qq: k => [...raiz.querySelectorAll(k)], ev, z, ok}); casa.remove();
     }
     ruins += falhas.length; console.log('board', x.slug, falhas.length ? falhas : 'ok');

@@ -62,6 +62,12 @@ O que se mantém: as cinco peças, o conteúdo da Rádio Oitava, os ids dos camp
 - Estampas próprias em `cenas/memphis-estampas.js`, em azulejo que emenda: servem ao CSS e ao Blender.
 - `--pele` guarda a estampa da estação e reveste o board inteiro. `.b` é o bloco em CSS, com topo e lado feitos por `skew`.
 
+### Contorno líquido (Liquid Design)
+- `boards/liquid-design/forma.js`: elemento com `data-corpo` vira uma massa só, e cada `data-g` dentro dele é uma caixa do contorno. `k` é a tensão (alcance da união), `a` e `l` a ondulação, `r` os quatro raios, `i` quanto engorda, `o` as bolhas penduradas (x, y, raio).
+- A irregularidade vem do conteúdo: larguras e alturas diferentes conforme o peso. Raio variado em caixas iguais continua parecendo cartão.
+- A lente é calculada em JavaScript comum sobre um canvas 2D, sem WebGL nem `backdrop-filter`. Só onde há imagem atrás.
+- `fonte/foto-liquid-design.js` mede as caixas e refaz contorno, membrana e lente para a foto sem navegador. Etapas em `cenas/passos-liquido.js`.
+
 ### Vidro (modelo do Glassmorphism, adaptado do Glasswork, MIT)
 - `vidro.js`: um WebGL2 para todas as peças, uma passada por elemento com `data-v`: `claro` (2,2 px), `barra` (9 px), `leite` (26 px). Números em `MAT`. Lê posição de caixa e palco a cada quadro.
 - O fundo decide: poucas formas grandes, arestas nítidas, cor limpa (`cenas/petalas.py`). Vidro dentro de vidro, não. Força da borda perto de 0,6.
