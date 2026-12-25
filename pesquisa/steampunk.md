@@ -1,0 +1,8 @@
+# Steampunk
+Gênero de ficção especulativa de história alternativa, não arte original vitoriana. A Encyclopedia of Science Fiction atribui o termo a K. W. Jeter em carta de abril de 1987 à Locus; o repertório chegou a artes, moda e objetos, incluindo a exposição de Oxford.
+- [Oxford / Museum of the History of Science: Steampunk](https://www.mhs.ox.ac.uk/exhibits/steampunk/): mostra de 2009–2010 com 18 artistas; imagens dos objetos vistas, combinação de ferragens, mostradores, tubos e ficção. Obras e fotos proprietárias, nada reproduzido.
+- [Science Museum Group, John Wood Diagonal Reciprocating Steam Engine](https://collection.sciencemuseumgroup.org.uk/objects/co8404861/john-wood-diagonal-reciprocating-steam-engine-steam-engine): máquina de 1890 em ferro e latão; fotografia vista, volante e estrutura portante. Foto CC BY-NC-SA 4.0, não reproduzida. Dados de acervo CC0, descrição CC BY 4.0.
+- [Science Museum Group, Governor for Steam Engines](https://collection.sciencemuseumgroup.org.uk/objects/co51286/governor-for-steam-engines): mecanismo de engrenagens e materiais de meados do séc. XIX; não replicar funcionamento técnico da máquina, apenas a linguagem de mecanismo visível. Imagem CC BY-NC-SA 4.0, sem uso.
+- [Tom Miller, Steampunk UI](https://thomasmiller.artstation.com/projects/vd8nE): interface conceitual industrial de jogo de treinamento de data center, organização por níveis e menu contextual. Direitos reservados, nada reproduzido.
+- [Encyclopedia of Science Fiction: Steampunk](https://sf-encyclopedia.com/entry/steampunk): contexto histórico do gênero e expansão para arte e moda; fonte de contexto, não de imagens.
+Regra: mostrador tem mecanismo funcional, e a ornamentação sublinha a construção. Não usar engrenagens gratuitas em toda área.
