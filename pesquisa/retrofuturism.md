@@ -1,0 +1,7 @@
+# Retrofuturism
+Pesquisa histórica e visual antes da composição, 25/12/2026.
+- [The Henry Ford, Futurama (1940)](https://www.thehenryford.org/collections/explore/artifact/367304): folheto e imagem aberta; arquitetura como espetáculo da previsão da vida em 1960. Extrair a linguagem editorial de uma exposição, não o edifício.
+- [Cooper Hewitt, Looking Ahead in the Atomic Age](https://www.cooperhewitt.org/2018/08/13/looking-ahead-in-the-atomic-age-repost/): cartaz de Nitsche, círculos coloridos e faixas ópticas, consultados. A publicidade apresentava como pacífico um setor associado à Defesa; neste estudo, imaginar uma rádio civil e criar órbita independente.
+- [Cooper Hewitt, A Traveling Television](https://www.cooperhewitt.org/2017/01/04/a-traveling-television/): desenho de Arbib com forma curva e cores industriais. Usar projeto de um objeto futuro, não réplica.
+- [NASA/JPL, Visions of the Future](https://www.jpl.nasa.gov/galleries/visions-of-the-future/): imagens de The Grand Tour e Venus abertas. Projeto contemporâneo inspirado em cartazes de turismo antigos, não arte histórica. Uma promessa específica converte-se em peça convincente. Uso sob [política JPL](https://www.jpl.nasa.gov/jpl-image-use-policy/), sem incorporar imagens.
+- [Smithsonian Archives, Yesterday's Tomorrow](https://siarchives.si.edu/collections/siris_sic_1690): registro de 1984, mais de 300 objetos. Confirma investigação histórica do tema.
