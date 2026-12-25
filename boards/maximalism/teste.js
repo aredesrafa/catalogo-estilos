@@ -1,0 +1,6 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ q('[data-pattern="star"]').click();ok('camada independente',q('[data-layer="star"]').getAttribute('visibility')==='hidden'&&q('[data-layer="leaf"]').getAttribute('visibility')==='visible'&&q('[data-layers-value]').textContent==='2 / 3');
+ const s=q('[data-scale]');s.value=140;ev(s,'input');ok('escala real',q('[data-repeat="leaf"]').getAttribute('width')==='116.20'&&q('[data-repeat="stripe"]').getAttribute('width')==='22.40'&&q('[data-scale-value]').textContent==='140%');q('[data-pattern-reset]').click();ok('recompor',q('[data-layers-value]').textContent==='3 / 3'&&q('[data-repeat="leaf"]').getAttribute('width')==='83.00'&&q('[data-scale-value]').textContent==='100%');
+ const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-scale-value]').textContent==='100%');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};
