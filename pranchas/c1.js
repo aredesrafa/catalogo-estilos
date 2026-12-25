@@ -71,14 +71,16 @@ S['soft-ui']=P=>`<defs>${lg(P+'b',[[0,'#fdf1f4'],[.5,'#f0eefd'],[1,'#e6f4fb']],1
  t(108,568,'Concerto para a madrugada',{s:35,w:700,c:'#2e2a4f',ls:-.8})+t(108,612,'Sábado, 23h',{s:27,w:500,c:'#625d86'})+c(646,594,42,`url(#${P}v)`,{filter:`url(#${P}c)`})+play(649,594,28,'#fff')+
  [['Marés','6:03','#ffd9e3'],['Vento de sul','8:20','#d8ecfb']].map(([a,b,k],i)=>r(72,724+i*124,656,100,'#fff',{rx:32,filter:`url(#${P}s)`})+r(92,742+i*124,64,64,k,{rx:22})+t(182,784+i*124,a,{s:29,w:600,c:'#2e2a4f'})+t(694,784+i*124,b,{s:26,w:500,c:'#625d86',a:'e'})).join('');
 
-S['liquid-design']=P=>{const sc=n(9,i=>p(`M-60 ${-40+i*130}C180 ${-160+i*130} 420 ${140+i*130} 860 ${-60+i*130}V${70+i*130}C420 ${270+i*130} 180 ${-30+i*130} -60 ${90+i*130}Z`,['#ff5a36','#ffb199','#0b57ff','#ffd8c4','#ff8a1f','#0a2a8a','#ffc7dd','#ff5a36','#0b57ff'][i]));
- const gl=(id,shape,cx,cy,k,edge)=>`<clipPath id="${P}${id}">${shape('#000')}</clipPath>`+g({filter:`url(#${P}d)`},shape('#fff',{opacity:.01}))+g({'clip-path':`url(#${P}${id})`},`<use href="#${P}S" xlink:href="#${P}S" transform="translate(${cx} ${cy}) scale(${k} ${-k*.72}) translate(${-cx} ${-cy})"/>`,g({filter:`url(#${P}b)`},shape('none',{stroke:'#fff','stroke-width':22,opacity:.7})),shape('#fff',{opacity:.16}))+shape('none',{stroke:`url(#${P}e)`,'stroke-width':3.5});
- const pill=(x,y,w,h)=>(f,o)=>r(x,y,w,h,f,{rx:h/2,...o}),blob=(f,o)=>p('M128 610C150 560 250 566 330 582C400 596 440 600 520 578C610 552 690 570 690 660C690 752 604 764 516 742C440 722 396 724 320 742C226 764 110 740 128 610Z',f,o);
- return `<defs><g id="${P}S">${r(0,0,800,1000,'#ffd8c4')}${sc}</g>${blur(P+'b',9)}<filter id="${P}d" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="16"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 .15 0 0 0 40 0"/><feOffset dy="16"/></filter>${lg(P+'e',[[0,'#fff',1],[.45,'#fff',.15],[1,'#fff',.9]],1,1)}</defs><use href="#${P}S" xlink:href="#${P}S"/>`+
- gl('a',pill(60,64,470,104),295,116,1.25)+t(100,132,'Oitava 105.8',{s:46,w:700,c:'#0a1f66',ls:-1})+gl('b',(f,o)=>c(684,116,52,f,o),684,116,1.4)+p('M664 104H704M664 116H704M664 128H704',undefined,{stroke:'#0a1f66','stroke-width':5,'stroke-linecap':'round'})+
- g({},gl('c',blob,410,660,1.3)+play(228,658,56,'#fff')+t(300,652,'Concerto para',{s:44,w:700,c:'#fff',ls:-1})+t(300,700,'a madrugada',{s:44,w:700,c:'#fff',ls:-1}))+
- gl('g',pill(230,846,340,88),400,890,1.3)+t(400,903,'Sábado, 23h',{s:36,w:700,c:'#0a1f66',a:'m'})};
-
+S['liquid-design']=P=>{const ink='#071e27',acid='#d5f76a',mist='#d5f5eb',blob='M98 450C54 262 234 168 355 291C399 333 416 404 463 358C543 280 693 292 708 429C723 561 576 616 485 533C440 492 414 502 362 565C256 691 131 643 98 450Z';
+return `<defs>${rg(P+'oil',[[0,'#c9f990'],[.28,'#327a71'],[.62,'#073c4d'],[.83,'#0b929d'],[1,'#071e27']],.72,.2,.9)}${lg(P+'rim',[[0,'#c5fff2'],[.25,acid],[.55,'#2b6e76'],[.8,'#73d7d0'],[1,'#153942']],1,1)}<clipPath id="${P}m">${p(blob,'white')}</clipPath></defs>`+
+r(0,0,800,1000,ink)+n(23,i=>l(0,i*42,800,i*42,'#1b4149',1))+n(20,i=>l(i*42,0,i*42,1000,'#1b4149',1))+
+p(blob,`url(#${P}oil)`,{stroke:`url(#${P}rim)`,'stroke-width':5})+
+g({'clip-path':`url(#${P}m)`},n(12,i=>p('M55 '+(200+32*i)+' C240 '+(80+32*i)+' 376 '+(640+20*i)+' 754 '+(180+44*i),'none',{stroke:'#8cdbcf','stroke-width':1.8,opacity:.27})))+
+p('M116 389C157 260 248 274 306 302M478 379C558 294 660 334 687 398','none',{stroke:'#e4ffc2','stroke-width':9,'stroke-linecap':'round',opacity:.88})+
+t(58,95,'oitava',{f:'Inter Tight',s:66,w:700,c:mist,ls:-3})+t(743,91,'105.8 FM',{f:'Inter Tight',s:29,w:600,c:acid,a:'e'})+
+t(64,752,'O som toma',{f:'Inter Tight',s:106,w:600,c:mist,ls:-5})+t(64,851,'forma.',{f:'Inter Tight',s:114,w:400,c:acid,ls:-7})+
+t(66,912,'Concerto para a madrugada',{f:'Inter Tight',s:31,w:600,c:mist})+t(66,951,'Sábado, 23h',{f:'Inter Tight',s:26,w:400,c:mist})+c(702,918,43,acid)+play(702,918,29,ink)};
+ 
 S['editorial-ui']=P=>{const N=(x,y,s,o)=>t(x,y,s,{f:'Newsreader',fb:'serif',s:22,c:'#1c1a17',...o}),col=(x,y,L,o)=>L.map((s,i)=>N(x,y+i*30,s,{s:20.5,...o})).join('');
  return `<defs>${lg(P+'s',[[0,'#0d1a2f'],[.55,'#33506d'],[1,'#c98f6a']])}${lg(P+'m',[[0,'#101c2b'],[1,'#05090f']])}<filter id="${P}g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 -.18"/></filter></defs>`+r(0,0,800,1000,'#fff')+
  t(48,52,'Música',{s:20,w:500,c:'#1c1a17'})+t(136,52,'Ensaio',{s:20,w:700,c:'#b3261e'})+t(224,52,'Entrevista',{s:20,w:500,c:'#1c1a17'})+t(752,52,'Edição 58',{s:20,w:500,c:'#1c1a17',a:'e'})+
