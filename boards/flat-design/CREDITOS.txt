@@ -1,0 +1,6 @@
+Board, arte, etapas e código originais. Hero geométrico e etapas regeneráveis com node cenas/passos-flat.js.
+Microsoft: https://learn.microsoft.com/en-us/archive/msdn-magazine/2012/january/windows-phone-design-your-windows-phone-apps-to-sell e https://blogs.windows.com/windowsexperience/2012/11/02/the-story-behind-the-windows-phone-8-start-screen/ (documentação e captura consultadas, sem reprodução)
+Apple: https://www.apple.com/br/newsroom/2013/06/10Apple-Unveils-iOS-7/ (texto oficial, sem reprodução)
+Designmodo: https://github.com/designmodo/Flat-UI (MIT e CC BY 3.0, referência visual, sem reutilização)
+GOV.UK: https://design-system.service.gov.uk/styles/colour/ (documentação oficial, sem copiar paleta)
+Outfit: SIL Open Font License, presente no catálogo.

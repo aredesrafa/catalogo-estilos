@@ -1,0 +1,2 @@
+# Frequência de cor
+Ilustração original chapada, 1536 × 1024: noite na cidade como uma construção geométrica de planos. Azul-petróleo #16394a, verde-petróleo #087d78, marfim #f8f7f2, laranja #f8a445. Sol/lua circular, edifícios em retângulos com janelas recortadas e três arcos de sinal, grande antena abstrata triangular. Sem sombras, relevo, gradientes, pincel ou fotorealismo. Composição centrada na antena e ondas, calmas nas bordas, recorte móvel inteiro.
