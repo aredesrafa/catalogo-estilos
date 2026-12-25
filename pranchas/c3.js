@@ -35,26 +35,8 @@ S['pop-art']=P=>{const K='#171516',C='#fff4d9',Y='#f9dc42',A='#f25493',B='#47d3e
 
 S['postmodernism']=P=>{const K='#2e1d35',C='#f0e9d7',W='#722f4b',V='#23665c',Y='#e5b65e',T=(x,y,v,o={})=>t(x,y,v,{f:'Instrument Serif',s:58,c:K,...o}),M=(x,y,v,o={})=>t(x,y,v,{f:'Arimo',s:22,w:700,c:K,...o});return r(0,0,800,1000,C)+T(45,106,'Oitava.',{s:105})+M(754,96,'105.8 FM',{a:'e',s:29})+r(45,120,710,2,K)+r(45,155,710,475,Y)+g({transform:'translate(32 167) scale(1.6)'},r(96,80,268,98,C,{stroke:K,'stroke-width':2})+l(96,116,364,116,K,1.5)+l(96,147,364,147,K,1.5)+r(199,95,63,83,V)+g({transform:'translate(-25 -5)'},p('M154 178V122A76 76 0 0 1 306 122V178Z',W)+p('M177 178V122A53 53 0 0 1 283 122V178Z',C))+g({transform:'translate(24 -8) rotate(-8 230 80)'},p('M82 80L230 19L378 80H82Z',C,{stroke:K,'stroke-width':2}))+r(337,75,48,90,V,{rx:24}))+r(45,534,710,96,W)+T(65,605,'O rádio é uma',{c:C,s:80})+T(47,745,'contradição.',{s:134,c:W})+M(48,805,'CONCERTO PARA A MADRUGADA',{s:26})+r(47,853,706,90,V)+T(65,914,'Sábado / 23h',{s:60,c:C})+play(704,898,27,C)};
 
-S['expressionism']=P=>{const K='#0d0b09',W='#efe6d0',Y='#e9b21a',R='#b3271a';const X=rnd(14);
- const win=(x,y,s,a)=>p(`M${x} ${y}l${22*s} ${-6*s}l${4*s} ${34*s}l${-20*s} ${8*s}Z`,Y,{transform:`rotate(${a} ${x} ${y})`});
- const cut=(k,q)=>n(q,()=>{const x=X()*800,y=X()*760,a=X()*60-80,L=20+X()*70;const[A,B]=pol(x,y,L,a),[C,D]=pol(x,y,L*.5,a+5);return p(`M${x.toFixed(0)} ${y.toFixed(0)}L${C.toFixed(0)} ${D.toFixed(0)}L${A.toFixed(0)} ${B.toFixed(0)}Z`,k)});
- const lt=(d,k=W)=>p(d,k);
- return r(0,0,800,1000,K)+cut(W,120)+
- p('M560 70L640 52L706 98L720 176L676 240L596 252L534 206L526 126Z',Y)+n(18,i=>{const[a,b]=pol(622,152,118,i*20),[A,B]=pol(622,152,190+(i%3)*50,i*20+4),[C,D]=pol(622,152,122,i*20+5);return p(`M${a} ${b}L${A} ${B}L${C} ${D}Z`,i%2?Y:W)})+
- // casas tortas
- p('M-10 720L30 300L96 214L150 330L170 720Z',W)+p('M16 720L52 316L96 246L132 340L146 720Z',K)+p('M140 720L214 250L300 130L340 300L330 720Z',W)+p('M170 720L236 270L296 168L318 306L306 720Z',K)+p('M640 720L604 330L690 260L742 380L790 720Z',W)+p('M664 720L630 344L686 292L720 388L762 720Z',K)+
- win(70,340,1.5,-6)+win(74,440,1.6,3)+win(64,560,1.5,-8)+win(240,320,1.7,8)+win(232,440,1.8,-7)+win(238,570,1.6,5)+win(664,400,1.5,10)+win(682,520,1.6,-6)+win(700,610,1.4,4)+
- // antena e grito
- p('M430 720L468 250L480 120L494 250L540 720L484 470Z',W)+p('M452 700L480 330L512 700L484 520Z',R)+p('M396 300L480 268L570 312L480 286ZM410 390L480 352L560 400L480 372Z',W)+
- mv('glitch',480,120,0,p('M480 120L402 70L452 60L410 10L470 40L480 -10L500 40L556 14L516 62L560 84Z',R))+
- p('M0 720L160 672L330 716L500 668L660 712L800 660V780H0Z',W)+p('M0 740L180 700L340 742L520 694L680 736L800 690V1000H0Z',K)+
- // letras entalhadas
- lt('M40 790L128 768L142 900L48 916ZM70 808L78 892L116 884L106 794Z',W).replace('<path','<path fill-rule="evenodd"')+lt('M168 780L200 770L212 904L178 912Z')+lt('M222 776L338 762L336 796L298 800L304 908L268 902L266 804L224 810Z')+
- lt('M388 764L420 768L464 912L428 910L418 876L378 872L364 916L332 906ZM402 806L386 846L412 848Z').replace('<path','<path fill-rule="evenodd"')+lt('M452 770L488 762L518 858L548 758L586 770L532 918L502 912Z')+lt('M634 756L668 762L718 916L680 908L668 870L626 868L610 912L576 906ZM648 800L632 842L660 844Z').replace('<path','<path fill-rule="evenodd"')+
- p('M728 780L764 772L748 866L732 866ZM728 880L752 876L752 902L730 906Z',R)+
- t(40,968,'concerto para a madrugada',{f:'Londrina Solid',s:42,c:Y})+t(760,968,'sábado 23h',{f:'Londrina Solid',s:42,c:W,a:'e'})};
+S['expressionism']=P=>{const K='#171713',C='#efe4c7',Y='#e3b342',R='#a9332e',V='#355146',T=(x,y,v,o={})=>t(x,y,v,{f:'Oswald',s:65,w:700,c:C,...o}),M=(x,y,v,o={})=>t(x,y,v,{f:'Arimo',s:23,w:700,c:C,...o}),key=(i)=>{const a=100+i*45,b=35+i*61,ay=497+22*Math.sin(i*.5),cy=751-14*Math.abs(Math.sin(i*1.5));return p('M'+a+' '+ay+'L'+(a+45)+' '+(497+22*Math.sin((i+1)*.5))+'L'+(b+61)+' '+(751-14*Math.abs(Math.sin((i+1)*1.5)))+'L'+b+' '+cy+'Z',C,{stroke:K,'stroke-width':4})};return r(0,0,800,1000,K)+p('M0 285L140 228L105 516L0 562ZM144 224L260 193L222 502L117 525ZM539 199L645 233L681 508L560 512ZM660 244L800 285V588L692 524Z',V)+p('M265 194L531 194L549 497L232 511Z',R)+n(12,i=>p('M'+(12+i*62)+' '+(280+i%3*43)+'l14 -10 31 19 -25 5Z',Y))+g({transform:'skewX(-5)'},T(58,115,'OITAVA.',{s:102,c:Y})+T(75,240,'NOITE EM',{s:110,c:C}))+T(45,356,'TENSÃO.',{s:141,c:Y})+n(12,key)+n(8,i=>p('M'+(138+i*61)+' 507l25 4 16 110 -34 -8Z',K))+p('M0 743L800 709V779L0 815Z',R)+T(45,866,'CONCERTO PARA',{s:58})+T(45,925,'A MADRUGADA.',{s:55})+M(48,971,'SÁBADO / 23H / 105.8 FM',{s:25,c:Y})+play(745,948,30,Y)};
 
-// o mesmo painel do board, com o disco girado vinte graus, e a frequência escrita em módulos
 S['abstract-geometric']=P=>{const {PAINEL,mod,ALG}=require('../boards/abstract-geometric/board.js'),pn=PAINEL.map(m=>mod(m,100)).join('');
  const num=(s,x,y,u,k)=>[...s].map(ch=>{let o='';if(ch===','){o=`<path fill="${k}" d="M${x} ${y+4*u}h${u}a${u} ${u} 0 0 1 ${-u} ${u}Z"/>`;x+=u*1.6;return o}
   [...ALG[ch]].forEach((f,i)=>{const X=x+(i%3)*u-(ch==='1'?u:0),Y=y+(i/3|0)*u;if(f==='z')return;const d={f:`M${X} ${Y}h${u}v${u}h${-u}Z`,a:`M${X} ${Y+u}a${u} ${u} 0 0 1 ${u} ${-u}v${u}Z`,b:`M${X} ${Y}a${u} ${u} 0 0 1 ${u} ${u}h${-u}Z`,c:`M${X} ${Y}h${u}a${u} ${u} 0 0 1 ${-u} ${u}Z`,d:`M${X} ${Y}h${u}v${u}a${u} ${u} 0 0 1 ${-u} ${-u}Z`}[f];o+=`<path fill="${k}" stroke="${k}" stroke-width=".8" d="${d}"/>`});x+=u*(ch==='1'?2.6:3.6);return o}).join('');
