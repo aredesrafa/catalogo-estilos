@@ -83,7 +83,5 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | editorial-minimalism | rótulo informal | falta |  |
 | neo-bauhaus | rótulo informal | falta |  |
 | techno-industrial | rótulo informal | falta |  |
-| neo-skeuomorphism | rótulo informal | falta |  |
-| data-driven-aesthetic | rótulo informal | falta |  |
 | technical-minimalism | rótulo informal | falta |  |
 
