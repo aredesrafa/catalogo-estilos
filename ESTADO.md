@@ -19,7 +19,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | flat-design | nome posterior | falta |  |
 | claymorphism | documentada | falta |  |
 | soft-ui | rótulo informal | falta |  |
-| liquid-design | rótulo informal | pronto | Campo escalar com refração WebGL e alternativa SVG; hero original |
+| liquid-design | rótulo informal | pronto | Contorno líquido calculado a partir do conteúdo nas cinco peças, lente de vidro em quatro pontos, membrana em WebGL; hero original |
 | editorial-ui | rótulo informal | falta |  |
 | anti-design | nome posterior | pronto | Hero em colagem própria; aceita versão melhor |
 

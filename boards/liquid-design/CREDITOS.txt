@@ -1,7 +1,11 @@
 Liquid Design / Oitava, Maré sonora.
-Interface, sinal, shader WebGL, membrana SVG, cartaz e etapas originais do catálogo. Hero: fotografia conceitual original, gerada com OpenAI ImageGen para este board. Sem áudio. Nenhum ativo de terceiros copiado.
+Interface, sinal, contorno líquido (forma.js), lentes de vidro, shader WebGL, membrana SVG, cartaz e etapas originais do catálogo. Hero: fotografia conceitual original, gerada com OpenAI ImageGen para este board. Sem áudio. Nenhum ativo de terceiros copiado.
 Referências consultadas para estudo visual e técnico:
 - Lucas Bebber, Creative Gooey Effects (2015), Codrops. Imagens e demonstrações consultadas, sem reprodução. https://tympanus.net/codrops/2015/03/10/creative-gooey-effects/
+- Lucas Bebber, demonstrações Menu e Selection vistas rodando em 25/12/2026. https://tympanus.net/Development/CreativeGooeyEffects/menu.html
+- Varun Vachhar, Metaballs (2017), a partir do script de Hiroyuki Sato. Princípio de unir formas por contorno vetorial; código não usado. https://varun.ca/writing/metaballs/
+- Google, Material 3 Expressive para Wear OS (2025). Recipientes de tamanho e forma variados; sem reprodução. https://developer.android.com/design/ui/wear/guides/get-started/apply
+- Aave Labs, Building Glass for the Web. Dose e lugar da lente; código não usado. https://aave.com/design/building-glass-for-the-web
 - Pavel Dobryakov, Fluid Simulation (2017), Experiments with Google. Imagem consultada; código MIT, copyright Pavel Dobryakov 2017, não incorporado. https://experiments.withgoogle.com/fluid-simulation e https://github.com/PavelDoGreat/WebGL-Fluid-Simulation/blob/master/LICENSE
 - Apple, Meet Liquid Glass (WWDC25) e anúncio de 9 de junho de 2025; documentação e imagens oficiais protegidas, sem reprodução. https://developer.apple.com/videos/play/wwdc2025/219/ e https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/
 Inter Tight 400, 600, 700: OFL 1.1, já licenciadas no catálogo. Nenhuma dependência nova.
