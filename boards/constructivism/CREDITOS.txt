@@ -1,0 +1,8 @@
+Design, texto, código, vetores, etapas e hero originais. Hero fotomontagem gerada para o catálogo (corneta acústica e disco anônimo), sem reproduzir peça histórica, símbolo político ou áudio.
+Referências (obras e documentação apenas consultadas, sem reproduzir imagem):
+MoMA, Russian Avant-Garde https://www.moma.org/explore/inside_out/2014/01/30/new-in-the-galleries-the-russian-avant-garde/
+MoMA, Rodchenko Pro eto 1923 https://www.moma.org/collection/works/16012
+MoMA, Spatial Construction no. 12 https://www.moma.org/collection/works/81043
+MoMA, Varvara Stepanova https://www.moma.org/artists/5643-varvara-stepanova
+Art Institute of Chicago, El Lissitzky https://archive.artic.edu/avant-garde/lissitzky/
+Oswald 700 e Arimo 400/700 TTF originais OFL 1.1 do acervo fonte/letras, sem alteração, LICENCAS.md. Aliases locais CSS.

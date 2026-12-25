@@ -7,16 +7,7 @@ S['bauhaus']=P=>{const K='#1b1a18',C='#ebe6dc',R='#c9301c';
  g({transform:'translate(122 966) rotate(-90)'},t(0,0,'oitava',{f:'Outfit',s:196,w:800,c:C,ls:-6}))+
  t(196,896,'concerto para a madrugada',{f:'Outfit',s:44,w:800,c:K,ls:-1})+r(196,920,564,6,K)+t(196,966,'sábado, 23h',{f:'Outfit',s:34,w:700,c:R})+t(760,966,'105,8',{f:'Outfit',s:34,w:700,c:K,a:'e'})};
 
-S['constructivism']=P=>{const R='#c4281b',K='#15120f',C='#ead9b8';
- return `<filter id="${P}g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 .92 0 0 0 0 .85 0 0 0 0 .72 0 0 0 1.4 -.75"/></filter>`+r(0,0,800,1000,C)+
- p('M0 1000V560L800 120V640L180 1000Z',R)+p('M0 560L800 120V170L0 610Z',K)+
- // torre treliçada
- g({transform:'rotate(-6 250 500)'},n(7,i=>{const y=860-i*112,w=130-i*17,W=130-(i+1)*17,Y=y-112;return p(`M${250-w} ${y}L${250-W} ${Y}H${250+W}L${250+w} ${y}ZM${250-w} ${y}L${250+W} ${Y}M${250+w} ${y}L${250-W} ${Y}`,undefined,{stroke:K,'stroke-width':10-i*.7,'stroke-linejoin':'miter'})}),l(250,80,250,20,K,8))+
- mv('pulse',216,56,0,[70,120,170].map((q,i)=>p(arc(216,56,q,-12,62),undefined,{stroke:i%2?K:R,'stroke-width':20})).join(''))+
- // corneta
- g({transform:'rotate(-29 470 420)'},p('M392 392L640 300V540L392 448Z',K)+r(330,392,70,56,C,{stroke:K,'stroke-width':9})+r(640,284,30,272,C,{stroke:K,'stroke-width':9})+[0,1,2].map(i=>p(`M700 ${340+i*70}L${800+i*30} ${316+i*70}V${352+i*70}L700 ${364+i*70}Z`,i%2?R:K)).join(''))+
- g({transform:'rotate(-29 400 720)'},t(96,780,'OITAVA',{f:'Oswald',s:216,w:700,c:C,ls:-3})+r(96,806,640,14,K)+t(98,868,'CONCERTO PARA A MADRUGADA',{f:'Oswald',s:45,w:700,c:K}))+
- r(520,860,280,140,K)+t(544,924,'SÁBADO',{f:'Oswald',s:52,w:700,c:C})+t(544,976,'23 HORAS',{f:'Oswald',s:36,w:700,c:R})+t(780,976,'105.8',{f:'Oswald',s:30,w:700,c:C,a:'e'})+c(752,906,17,R)+r(0,0,800,1000,'#fff',{filter:`url(#${P}g)`,opacity:.4})};
+S['constructivism']=P=>{const K='#171611',R='#bd2e23',C='#eee7d4',T=(x,y,v,o={})=>t(x,y,v,{f:'Oswald',s:65,w:700,c:K,...o}),M=(x,y,v,o={})=>t(x,y,v,{f:'Arimo',s:23,w:700,c:K,...o});return r(0,0,800,1000,C)+p('M0 635L800 248V365L0 752Z',R)+p('M0 619L800 232V253L0 640Z',K)+c(596,450,174,K)+c(596,450,47,C)+p('M482 310L749 179L775 215L509 344Z',K)+p('M496 313L670 256L735 340L590 422Z',R)+T(48,110,'OITAVA',{s:80,ls:2})+M(50,148,'105.8 FM / SÁBADO 23H')+T(46,291,'CONSTRUIR',{s:104,ls:-3})+T(45,409,'O SOM.',{s:142,ls:-6})+r(44,767,712,112,K)+T(60,822,'CONCERTO PARA',{s:52,c:C})+T(60,865,'A MADRUGADA.',{s:43,c:C})+r(44,905,712,55,R)+M(62,941,'OUVIR AGORA',{s:26,c:C})+play(718,933,26,C)};
 
 S['de-stijl']=P=>{const {G}=require('../boards/de-stijl/board.js'),K='#141414',R='#d9281c',B='#1d3f94',Y='#f5c710',W='#f4f3ee',C='#d9dad8';
  // a mesma letra do board: traço fixo, miolo que estica até encher o plano

@@ -1,6 +1,6 @@
 # Estado
 
-Trinta e dois estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Trinta e três estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
@@ -47,7 +47,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 |---|---|---|---|
 | swiss-design | nome posterior | pronto | Grade compartilhada revelável, tipografia assimétrica e fotografia original |
 | bauhaus | documentada | pronto | Hero em 3D, final. Luz do player em WebGL2 |
-| constructivism | documentada | falta |  |
+| constructivism | documentada | pronto | Escala diagonal paramétrica, projeção do tempo e fotomontagem original |
 | de-stijl | documentada | pronto | Hero em 3D, final |
 | art-deco | nome posterior | pronto | Hero em 3D, final |
 | art-nouveau | documentada | pronto | Hero de vitral, final |
