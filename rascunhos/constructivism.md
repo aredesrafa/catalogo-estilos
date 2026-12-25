@@ -1,0 +1,4 @@
+# Oitava / Construir o som
+Regra: as formas são partes em relação, com uma diagonal que organiza ação e massa visual. Vermelho tijolo #bf2c22, preto #171611, papel quente #eee7d4, branco #faf5e6. Oswald bold e Arimo. Sem sombras de objeto ou textura na UI.
+Hero original: colagem de fotografia de megafone acústico civil e fragmentos de engrenagens fonográficas e círculos gráficos, diagonal forte de papel vermelho e preto, composição em papel quente, sem texto, marca, símbolos políticos ou cartaz reconhecível.
+Player: escala de percurso diagonal construída com SVG e parâmetro de inclinação selecionável (12°/24°). O cursor do tempo se move sobre a linha, clique na escala projeta posição no eixo real; range e botões acessíveis equivalentes. Dashboard com gráfico escalonado e blocos de dados em retícula, formulários organizados em placas de número e o site com colagem original e títulos fortes. A diagonal estrutura a arte, e campos permanecem horizontais para leitura.
