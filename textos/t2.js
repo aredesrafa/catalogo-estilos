@@ -18,10 +18,10 @@ e:'“zzz ZZZ UUUM” é o som da estação sendo encontrada. A palavra desenha 
 {n:'Cyberpunk',y:'1980 a 1984',ys:1983,o:'Estados Unidos e Canadá',k:'doc',
 d:'Alta tecnologia e baixa qualidade de vida, à noite e na chuva.',
 h:'Bruce Bethke escreveu o conto “Cyberpunk” em 1980 e o publicou na Amazing Stories em novembro de 1983. O editor Gardner Dozois passou a usar a palavra para um grupo de autores, e Neuromancer, de William Gibson (1984), fixou o gênero. O código visual veio do cinema: Blade Runner é de 1982, anterior à palavra impressa. Ninguém está documentado como autor do cyberpunk enquanto estilo gráfico.',
-ax:['Técnica, cortada, com falha','Preto, amarelo ácido, magenta e ciano','Cantos chanfrados, código de barras, kanji','Néon, chuva, ruído de sinal','Camadas densas, etiquetas por cima da cidade'],
+ax:['Técnica, cortada, com falha','Preto, tons industriais e luz emissiva seletiva','Chanfros, etiquetas, tipografia funcional','Néon, chuva, ruído de sinal','Camadas densas, etiquetas por cima da cidade'],
 u:'Jogos, eventos de tecnologia, séries, produtos para desenvolvedores.',a:'O kanji decorativo é clichê orientalista; use só com sentido. E falha animada pode causar desconforto.',
 v:['Blade Runner (1982)','Neuromancer, William Gibson (1984)','Ghost in the Shell (1995)'],
-e:'Os letreiros dizem “transmissão da madrugada” e “ondas de rádio”. O nome falha como um sinal pirata.',s:[1,2,3,4,5]},
+e:'A transmissão ocupa o nível da rua: chapa, concreto, um único sinal ácido. O espectro do cartaz antecipa o receptor que funciona no board.',s:[1,2,3,4,5]},
 
 {n:'Solarpunk',y:'Palavra 2008, imagem 2014',ys:2008,o:'Internet; antologia pioneira no Brasil',k:'doc',
 d:'Um futuro em que a tecnologia trabalha com a natureza, e a cidade melhora.',
@@ -103,3 +103,4 @@ u:'Ficção, jogos, música, moda experimental, impressão 3D.',a:'Provoca desco
 v:['H. R. Giger, Necronomicon (1977)','Warlock, New Mutants nº 18 (1984)','Neri Oxman, design computacional'],
 e:'O alto-falante virou olho e os cabos, costelas. O rádio escuta de volta.',s:[1,2,3,4]}
 ];
+

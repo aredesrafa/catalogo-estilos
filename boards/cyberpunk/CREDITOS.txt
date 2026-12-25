@@ -1,0 +1,11 @@
+Cyberpunk / Oitava, frequência clandestina. Interface, ícones, espectro simulado, cartaz e diagramas originais deste projeto. Herói: imagem original gerada com OpenAI ImageGen para o catálogo. Nenhuma foto, captura, código, marca, personagem ou objeto de franquia foi incorporado. Sem áudio.
+
+Referências consultadas (sem reprodução de ativos):
+BFI, Blade Runner: anatomy of a classic. https://www.bfi.org.uk/features/blade-runner
+CD Projekt Red, #Shutterpunk2077. https://www.cyberpunk.net/en/news/37588/shutterpunk2077-photo-mode-contest-winners
+Ryan Klaverweide, Cyberpunk 2077 Iconography set. https://alrightok.artstation.com/projects/0n242K
+Sergey Glushakov, Cyberpunk 2077 Graphic assets concepts. https://ssglushakov.artstation.com/projects/g2qqmP
+Teenage Engineering, OP-Z interface overview. https://teenage.engineering/guides/op-z/interface-overview
+
+As obras e capturas originais pertencem aos titulares e serviram exclusivamente de referência. Nenhuma licença de redistribuição foi presumida.
+Tipografia do catálogo: Chakra Petch 700 (OFL 1.1), IBM Plex Mono 400 (OFL 1.1), conforme LICENCAS.md. Não foram adicionadas fontes ou dependências.
