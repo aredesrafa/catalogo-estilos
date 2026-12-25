@@ -1,0 +1,8 @@
+Direção, código, composição e ilustrações de etapas originais para o catálogo.
+Hero editorial-ui.webp: imagem original gerada para o catálogo, cena fictícia; não é reportagem real.
+Newsreader e Inter Tight: fontes OFL já creditadas em LICENCAS.md.
+Referências, sem reprodução de código ou imagens:
+The Guardian 2018 https://www.theguardian.com/guardian-australia-press-office/2018/jan/15/guardian-launches-digital-redesign-to-coincide-with-launch-of-new-guardian-tabloid-newspaper
+The Observer https://www.theguardian.com/mobile/gallery/observer-ipad-edition-design-evolution
+The Pudding https://pudding.cool/process/how-to-make-dope-shit-part-2/
+The Creative Independent https://thecreativeindependent.com/
