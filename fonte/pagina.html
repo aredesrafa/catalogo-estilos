@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Catálogo de estilos de design</title>
+<meta name="claude:search" content="Catálogo visual, em português, de %N% estilos de design: origem, elementos, quando usar, cuidados e fontes. Cada estilo refaz o mesmo anúncio de uma rádio fictícia, para que só o estilo mude. A pessoa navega por um dial de rádio na base da tela, busca, ordena por data e compara dois estilos lado a lado. Guia de estilos visuais, enciclopédia de tendências de UI, arte e branding.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,900&family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<div id="capa">
+  <div class="capa miolo">
+    <h1 aria-label="Catálogo de estilos de design">%TITULO%</h1>
+    <div class="intro"><p>%N% estilos, um único briefing. A Oitava 105.8 é uma rádio que não existe, e o anúncio do seu Concerto para a madrugada foi refeito uma vez em cada estilo. O conteúdo é sempre o mesmo, então tudo o que muda na imagem é estilo.</p><p class="retomar acoes"><a id="retomar" class="chip" style="text-decoration:none" hidden></a><button id="sorte" class="chip">Sortear um estilo</button></p></div>
+    <div class="barra">
+      <label class="busca"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5.5 5.5"/></svg><span class="sr">Buscar estilo, autor, década ou elemento</span><input id="q" type="search" placeholder="Estilo, autor ou elemento" autocomplete="off" spellcheck="false"></label>
+      <div class="filtros"><button class="chip" data-ordem="lista" aria-pressed="true">Por categoria</button><button class="chip" data-ordem="data" aria-pressed="false">Por data</button><label><span class="sr">Filtrar pela origem do nome</span><select id="origem" style="height:44px;border-width:1.5px;font-size:16px"><option value="">Qualquer origem</option><option value="doc">Origem documentada</option><option value="pos">Nome posterior</option><option value="inf">Rótulo informal</option></select></label></div>
+    </div><p id="achados" class="sr" role="status"></p>
+  </div>
+  <div id="parede"></div>
+  <div class="miolo nota">
+    <h2>De onde vêm os nomes</h2>
+    <div class="origens">%ORIGENS%</div>
+    <p>Datas e autores foram conferidos em museus, textos originais e imprensa, e as fontes estão no fim de cada estilo. Onde elas discordam, o texto diz. A ordem por data usa o ano mais defensável; para rótulos sem origem, é uma aproximação.</p>
+    <p>Todas as composições são originais e feitas em código, inclusive as cenas em 3D e a imagem de abertura do site em cada board. Os estilos marcados “com board” trazem player, card, formulário, site e admin que funcionam. Obras, autores e produtos citados aparecem só no texto.</p>
+  </div>
+</div>
+<article id="estacao" class="estacao" hidden></article>
+<div id="comparar" class="cmp" hidden><div class="miolo">
+  <h1>Comparar</h1>
+  <div class="escolha"><label for="cA">Estilo A<select id="cA"></select></label><button id="troca" class="troca" aria-label="Trocar A e B de lugar"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M2 7h16l-4-4M20 15H4l4 4"/></svg></button><label for="cB">Estilo B<select id="cB"></select></label></div>
+  <div class="palco" id="palco"><div class="tela" style="display:grid;gap:12px">
+    <div class="sobre" id="sobre"><div id="pA" class="prancha"></div><div class="b"><div id="pB" class="prancha"></div></div><span class="risco"></span><input id="corre" type="range" min="0" max="100" value="50" aria-label="Quanto do estilo A aparece"></div>
+    <p class="nomes"><a id="nA"></a><a id="nB"></a></p>
+    <div class="filtros"><button class="chip" data-modo="sobre" aria-pressed="true">Sobrepor</button><button class="chip" data-modo="lado" aria-pressed="false">Lado a lado</button></div></div>
+    <div style="display:grid;gap:22px"><p id="dif" class="dif"></p><div id="tab" class="tab"></div></div>
+  </div>
+  <h2 style="margin-top:16px">Vizinhos que mais se confundem</h2><nav id="pares" class="pares" aria-label="Pares sugeridos"></nav>
+</div></div>
+</main>
+<nav class="dial" aria-label="Dial de estilos"><div class="cima"><a href="#" id="iIndice">Índice</a><span id="visor" class="visor" aria-hidden="true"></span><a href="#comparar" id="iComparar">Comparar</a></div>
+<div class="trilho"><div id="fita" class="fita" role="slider" tabindex="0" aria-label="Sintonizar estilo" aria-valuemin="1" aria-valuemax="%N%" aria-valuenow="1"></div><div id="rotulos" class="rotulos" aria-hidden="true"></div><span id="agulha" class="agulha"></span></div></nav>
+<script type="application/json" id="dados">%DADOS%</script>
+<link rel="stylesheet" href="%FONTES%">
+<script src="board.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

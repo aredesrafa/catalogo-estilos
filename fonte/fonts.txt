@@ -1,0 +1,38 @@
+Inter Tight:400,500,600,700,800,900
+Archivo Black:400
+Space Mono:400,700
+IBM Plex Mono:400,500,600
+VT323:400
+Playfair Display:400,700,900,400italic
+Cormorant Garamond:400,500,500italic
+Instrument Serif:400,400italic
+Newsreader:400,600
+Tinos:400,700
+Comic Neue:700
+Limelight:400
+Poiret One:400
+Federo:400
+Oswald:500,700
+Orbitron:900
+Mr Dafoe:400
+Yellowtail:400
+Chakra Petch:500,700
+Rye:400
+Old Standard TT:400,700
+Michroma:400
+Open Sans:400,600,700
+Rammetto One:400
+Bangers:400
+Special Elite:400
+Permanent Marker:400
+Londrina Solid:400,900
+Poppins:500,700
+Baloo 2:700,800
+Jost:400,500,700
+Shippori Mincho:400,600
+Saira Stencil One:400
+Saira Condensed:500,700,900
+Bodoni Moda:700,900
+Abril Fatface:400
+Shrikhand:400
+Bowlby One:400

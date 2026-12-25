@@ -1,0 +1,24 @@
+{
+  "name": "catalogo-estilos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Catálogo visual de 56 estilos de design, com boards de interface",
+  "engines": { "node": ">=22.22.2" },
+  "scripts": {
+    "montar": "node fonte/montar.js",
+    "teste": "npm run montar && node fonte/teste-geral.js",
+    "foto": "node fonte/foto-board.js",
+    "foto-pagina": "node fonte/foto-pagina.js",
+    "letra": "node fonte/letra.js",
+    "pranchas": "node fonte/foto-pranchas.js",
+    "ver": "node fonte/ver.js"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "@takumi-rs/core": "2.23.2",
+    "@takumi-rs/helpers": "2.23.2",
+    "jsdom": "31.3.0",
+    "opentype.js": "2.0.2",
+    "sharp": "0.35.6"
+  }
+}

@@ -1,0 +1,789 @@
+{
+ "Retrofuturism": {
+  "origin_kind": "named_later",
+  "year_label": "word in print from 1981-1983",
+  "sort_year": 1981,
+  "place": "USA (earliest printed uses found)",
+  "facts": [
+   "Earliest related form found by the Historical Dictionary of Science Fiction: 'retro-futurist', Trouser Press, June 1981, in a review of the band the Revillos [1]",
+   "'Retro-futuristic' appears in a New York Times advertisement on 27 Oct 1983 [2]; Wikipedia, citing the OED, identifies it as a Bloomingdale's jewellery ad [5]",
+   "The noun 'retro-futurism' is first cited there from Inland Architect, May-June 1988, on architecture [3]",
+   "Lloyd Dunn founded PhotoStatic magazine in 1983 and renamed it Retrofuturism in 1987, tied to the Tape-beatles group [4]",
+   "The Smithsonian exhibition Yesterday's Tomorrows, on past visions of the American future, opened 9 Aug 1984 with 300+ objects [6]",
+   "A critic used 'retro-futuristic' of Terry Gilliam's Brazil in Cinefantastique, Oct 1985 [2]",
+   "Dictionary sense: a style considered futuristic in an earlier era, typically mixing retro and futuristic elements [3]"
+  ],
+  "key_works": [
+   "Yesterday's Tomorrows, Smithsonian exhibition (1984) [6]",
+   "Brazil, Terry Gilliam (1985) [2]",
+   "Retrofuturism magazine, Lloyd Dunn / Tape-beatles (from 1987) [4]"
+  ],
+  "uncertain": [
+   "No single coiner is documented. 'Coined by Lloyd Dunn in 1983' was not supported by any page opened: 1983 is the start of PhotoStatic, the Retrofuturism title dates from 1987. The two dates were probably conflated (inference).",
+   "Word Spy credits the Tape-beatles (1987) with the word [7], but the 1981 and 1983 citations predate it.",
+   "A supposed 1967 Pelican book 'Retro-Futurism' by T. R. Hinchliffe is widely repeated online; a wiki copy of the Wikipedia article says no record of book or author exists [8]. Do not cite it as real."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "retro-futurist, Historical Dictionary of Science Fiction",
+    "url": "https://sfdictionary.com/view/3052/retro-futurist",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "retro-futuristic, Historical Dictionary of Science Fiction",
+    "url": "https://sfdictionary.com/view/3044/retro-futuristic",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "retro-futurism, Historical Dictionary of Science Fiction",
+    "url": "https://sfdictionary.com/view/3045/retro-futurism",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "PhotoStatic, Monoskop",
+    "url": "https://monoskop.org/PhotoStatic",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Retrofuturism, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Retrofuturism",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "'Yesterday's Tomorrow' Opens at NMAH, Smithsonian Institution Archives",
+    "url": "https://siarchives.si.edu/collections/siris_sic_1690",
+    "opened": true
+   },
+   {
+    "n": 7,
+    "title": "retrofuturism, Word Spy",
+    "url": "https://wordspy.com/words/retrofuturism",
+    "opened": true
+   },
+   {
+    "n": 8,
+    "title": "Retrofuturism, Ultimate Pop Culture Wiki (mirror, weak)",
+    "url": "https://ultimatepopculture.fandom.com/wiki/Retrofuturism",
+    "opened": true
+   }
+  ]
+ },
+ "Futurism": {
+  "origin_kind": "documented",
+  "year_label": "1909",
+  "sort_year": 1909,
+  "place": "Italy (Bologna, Milan); launched internationally in Paris",
+  "facts": [
+   "F. T. Marinetti's manifesto ran in the Gazzetta dell'Emilia, Bologna, on 5 Feb 1909 and was reprinted in other Italian papers before Paris [1]",
+   "Le Figaro, Paris, printed it on its front page on 20 Feb 1909, the date usually given as the founding [1][2]",
+   "Manifesto of the Futurist Painters: 11 Feb 1910, signed by Boccioni, Carra, Russolo, Balla and Severini [3]",
+   "Technical Manifesto of Futurist Painting: 11 Apr 1910, Milan, published by Poesia [2][3]",
+   "Marinetti's words-in-freedom manifesto (11 May 1913) broke syntax and used onomatopoeia, mathematical signs and expressive typography [2]",
+   "Antonio Sant'Elia's Futurist Architecture manifesto is dated 11 Jul 1914 and appeared in Lacerba on 1 Aug 1914 [3]",
+   "The 1909 text proclaims 'the beauty of speed' [2]"
+  ],
+  "key_works": [
+   "Boccioni, Unique Forms of Continuity in Space (1913; MoMA bronze cast 1931 or 1934) [4]",
+   "Marinetti, Zang Tumb Tumb (1914), letterpress book [5]",
+   "Russolo, The Art of Noises (manifesto, 11 Mar 1913) [3]",
+   "Balla and Depero, Futurist Reconstruction of the Universe (manifesto, 11 Mar 1915) [3]"
+  ],
+  "uncertain": [
+   "Manifestos often carry a symbolic date (the 11th) that differs from actual publication [3].",
+   "Marinetti circulated leaflets before the newspapers; a De Gruyter study reopens the 1909 chronology [6] (abstract only read).",
+   "Title spelling varies: MoMA catalogues 'Zang Tumb Tumb'; 'Zang Tumb Tuuum' is also common."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "The Founding and Manifesto of Futurism, HistoryofInformation",
+    "url": "https://historyofinformation.com/detail.php?id=4002",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Words in Freedom: Futurism at 100, MoMA",
+    "url": "https://www.moma.org/interactives/exhibitions/2009/futurism/index.html",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Futurism, Monoskop (dated manifesto list)",
+    "url": "https://monoskop.org/Futurism",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Boccioni, Unique Forms of Continuity in Space, MoMA",
+    "url": "https://www.moma.org/collection/works/81179",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Marinetti, Zang Tumb Tumb, MoMA",
+    "url": "https://www.moma.org/collection/works/31450",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "The Futurist Manifestos of 1909: Dates and Editions Reconsidered, De Gruyter (abstract)",
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110702200-001/html",
+    "opened": true
+   }
+  ]
+ },
+ "Cyberpunk": {
+  "origin_kind": "documented",
+  "year_label": "1980-1984",
+  "sort_year": 1983,
+  "place": "USA and Canada (literary science fiction)",
+  "facts": [
+   "Bruce Bethke drafted the short story 'Cyberpunk' in Feb 1980 and sold it in Jul 1982 [1]",
+   "It was published in Amazing Stories, Nov 1983 [1][2]",
+   "The SF Encyclopedia says the word was 'almost certainly' coined by Bethke; the story had circulated in manuscript [3]",
+   "Editor Gardner Dozois applied the word to a group of writers; earliest dictionary citation is Washington Post Book World, 1984 [4]",
+   "William Gibson's Neuromancer (1984) shaped the subgenre [3]",
+   "Blade Runner (1982) predates the published word; the SF Encyclopedia calls it a forebear and template for the genre's settings [3]",
+   "The Academy Museum describes the Blade Runner look as neon-drenched, rain-slicked streets [5]"
+  ],
+  "key_works": [
+   "Blade Runner, Ridley Scott (1982) [3][5]",
+   "Neuromancer, William Gibson (1984) [3]",
+   "Mirrorshades anthology, ed. Bruce Sterling (1986) [3]",
+   "Ghost in the Shell (1995) [5]",
+   "The Matrix (1999) [5]"
+  ],
+  "uncertain": [
+   "Whether Dozois took the word from Bethke's manuscript is presented as near certain, not proven [2][3].",
+   "No one is documented as naming a cyberpunk graphic or UI style: the visual code is inherited from film, comics and games."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Ask Dr. Cyberpunk, Bruce Bethke's own account",
+    "url": "https://stupefyingstories.blogspot.com/2024/11/ask-dr-cyberpunk-with-your-host-bruce.html?m=1",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Bethke, Bruce, SF Encyclopedia",
+    "url": "https://sf-encyclopedia.com/entry/bethke_bruce",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Cyberpunk, SF Encyclopedia",
+    "url": "https://sf-encyclopedia.com/entry/cyberpunk",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "cyberpunk n. 2, Historical Dictionary of Science Fiction",
+    "url": "https://sfdictionary.com/view/1002/cyberpunk",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Cyberpunk exhibition, Academy Museum of Motion Pictures",
+    "url": "https://academymuseum.org/en/exhibitions/cyberpunk",
+    "opened": true
+   }
+  ]
+ },
+ "Solarpunk": {
+  "origin_kind": "documented",
+  "year_label": "2008 (word); 2014 (visual identity)",
+  "sort_year": 2008,
+  "place": "Online; first anthology in Brazil",
+  "facts": [
+   "First documented use: anonymous post 'From Steampunk to Solarpunk', blog Republic of the Bees, 27 May 2008 [1][2]",
+   "That post proposed a literary genre built on revived old technology run on renewables; its emblem was the kite-assisted cargo ship Beluga SkySails [1]",
+   "The Brazilian anthology Solarpunk, ed. Gerson Lodi-Ribeiro, Editora Draco, Sao Paulo, predates the 2014 Tumblr boom; submission guidelines circulated in 2011 [2][3]",
+   "In 2014 Miss Olivia Louise's Tumblr post set the look: Art Nouveau, natural colours, handcraft, stained-glass solar panels [3][4]",
+   "Adam Flynn's 'Solarpunk: Notes toward a manifesto' was posted 4 Sep 2014 and credits that post [5]",
+   "Flynn contrasts it with glossy minimalist 'iPod futures' [5]",
+   "The Brazilian anthology appeared in English in 2018 (World Weaver Press, trans. Fabio Fernandes) [2]"
+  ],
+  "key_works": [
+   "Solarpunk: Historias ecologicas e fantasticas em um mundo sustentavel (Editora Draco, 2012/2013) [2][6]",
+   "Miss Olivia Louise, Tumblr post and drawings (2014) [3][4]",
+   "Sunvault, ed. Wagner and Wieland (2017) [2]",
+   "A Psalm for the Wild-Built, Becky Chambers (2021) [2]"
+  ],
+  "uncertain": [
+   "Anthology year conflicts: 2012 in the Solarpunks reference guide [3]; 2013 in the SF Encyclopedia [2], Skoob [6] and a Medium history that says January 2013 [7]. Prefer 2013, or write '2012/2013'.",
+   "e-flux dates the Olivia Louise post 2014 in the text and 2015 in a footnote [4]; Flynn citing it in Sep 2014 [5] confirms 2014. Exact day not verified.",
+   "The author of the 2008 post is anonymous."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "From Steampunk to Solarpunk, Republic of the Bees (primary)",
+    "url": "https://republicofthebees.wordpress.com/2008/05/27/from-steampunk-to-solarpunk/",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Solarpunk, SF Encyclopedia",
+    "url": "https://sf-encyclopedia.com/entry/solarpunk",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Solarpunk: a reference guide, Solarpunks",
+    "url": "https://medium.com/solarpunks/solarpunk-a-reference-guide-8bcf18871965",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Elvia Wilk, Is Ornamenting Solar Panels a Crime?, e-flux",
+    "url": "https://www.e-flux.com/architecture/positions/191258/is-ornamenting-solar-panels-a-crime/",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Adam Flynn, Solarpunk: Notes toward a manifesto, Project Hieroglyph, ASU (primary)",
+    "url": "https://hieroglyph.asu.edu/2014/09/Solarpunk-notes-toward-a-manifesto",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "Solarpunk, Skoob",
+    "url": "https://www.skoob.com.br/book/325278",
+    "opened": true
+   },
+   {
+    "n": 7,
+    "title": "Solarpunk, the First Anthologies Published",
+    "url": "https://medium.com/solarpunk-worldscene/solarpunk-the-first-anthologies-published-and-those-in-progress-7def496011ad",
+    "opened": true
+   }
+  ]
+ },
+ "Steampunk": {
+  "origin_kind": "documented",
+  "year_label": "1987 (word); works from the 1970s",
+  "sort_year": 1987,
+  "place": "USA (letter to Locus magazine)",
+  "facts": [
+   "K. W. Jeter coined the term in a letter printed in Locus, Apr 1987 [1][2]",
+   "His wording: 'Something based on the appropriate technology of that era; like \"steam-punks\", perhaps' [2]",
+   "It named the 'Victorian fantasies' of Jeter, Tim Powers and James Blaylock, by analogy with cyberpunk [1][3]",
+   "The works came first: Jeter's Morlock Night is from 1979, Powers's The Anubis Gates from 1983 [1]",
+   "Precursors include Michael Moorcock's The Warlord of the Air (1971) and Christopher Priest's The Space Machine (1976) [1]",
+   "Core setting: alternate nineteenth century, usually an invention-saturated Victorian or Edwardian England [1]"
+  ],
+  "key_works": [
+   "Morlock Night, K. W. Jeter (1979) [1]",
+   "The Anubis Gates, Tim Powers (1983) [1]",
+   "Infernal Devices, K. W. Jeter (1987) [1]",
+   "The Difference Engine, William Gibson and Bruce Sterling (1990) [1]"
+  ],
+  "uncertain": [
+   "The word named a literary group; when the maker, fashion and design style (brass, gears, goggles) took it over was not pinned to a sourced date."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Steampunk, SF Encyclopedia",
+    "url": "https://sf-encyclopedia.com/entry/steampunk",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "steampunk n. 1, Historical Dictionary of Science Fiction",
+    "url": "https://sfdictionary.com/view/327",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "The birth of steampunk (letter reproduced), Boing Boing",
+    "url": "https://boingboing.net/2011/03/01/the-birth-of-steampu.html?amp",
+    "opened": true
+   }
+  ]
+ },
+ "Y2K": {
+  "origin_kind": "named_later",
+  "year_label": "look c. 1996-2003; named 2014",
+  "sort_year": 1996,
+  "place": "USA / global consumer culture; named online",
+  "facts": [
+   "Evan Collins titled an Imgur album 'Y2K Aesthetic', covering c. 1996-03, on 24 Oct 2014 (originally 'y2k futurism') [1]",
+   "He created the Y2K Aesthetic Institute Facebook group on 11 Dec 2014 and its Tumblr on 4 Dec 2015 [1]",
+   "The institute later became the Consumer Aesthetics Research Institute (CARI) [1]",
+   "The abbreviation Y2K comes from the millennium bug and is attributed to programmer David Eddy [2]",
+   "CARI's summary: tight leather pants, silver eyeshadow, shiny clothing, Oakleys, gradients, blobby electronics [2]",
+   "The translucent iMac G3 (1998, Jonathan Ive and Apple Industrial Design) is cited as a seminal piece [3][4]",
+   "Froyo Tam coined 'McBling' on 5 Jan 2017 for the later, blingier 2000s look often mislabelled Y2K [1]"
+  ],
+  "key_works": [
+   "iMac G3, Apple (1998) [3][4]",
+   "Blobject product design: Karim Rashid, Marc Newson, Philippe Starck (1990s) [5]",
+   "'Y2K Aesthetic' Imgur album, Evan Collins (2014) [1]"
+  ],
+  "uncertain": [
+   "Naming year is 2014 per CARI's own timeline, not 2016; 2016 is when the press picked it up (i-D interview, 6 Jun 2016 [1]).",
+   "Date range varies: c. 1996-03 in the original album [1], 'early 1990s - late 1990s' on CARI's current page [2], late 1990s to early 2000s on Wikipedia.",
+   "CARI lists the name's coiner as 'Historical Event Name' [2], while Wikipedia credits Collins: he named the style, not the acronym."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "CARI History timeline",
+    "url": "https://www.cari.institute/history",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Y2K Aesthetic, CARI",
+    "url": "https://cari.institute/aesthetics/y2k-aesthetic",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "iMac G3, Cooper Hewitt / Smithsonian",
+    "url": "https://www.si.edu/object/imac-g3-personal-computer%3Achndm_2000-63-1-a_c",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "CARI feature, It's Nice That (12 Nov 2025)",
+    "url": "https://www.itsnicethat.com/features/the-consumer-aesthetics-research-institute-spotlight-creative-industry-121125",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Blobject, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blobject",
+    "opened": true
+   }
+  ]
+ },
+ "Frutiger Aero": {
+  "origin_kind": "named_later",
+  "year_label": "look c. 2004-2013; named 2017-2018",
+  "sort_year": 2004,
+  "place": "Global software and corporate design; named online",
+  "facts": [
+   "CARI's page credits the name to Froyo Tam and Sofi Xian (also published as Sofi Lee) [1]",
+   "CARI timeline: research with Froyo Tam began 8 Aug 2017; the first Frutiger Aero Facebook group opened 18 Jan 2018 [2]",
+   "Sofi proposed 'Frutiger Colorful' and Froyo added 'Aero' [2]",
+   "The name joins Adrian Frutiger's typeface and Windows Vista's Aero interface [1][3]",
+   "Period: approx. 2005-2013 (CARI) or roughly 2004-2013 (Dazed) [1][3]",
+   "Motifs: glass and transparency, bokeh, auroras, globes, tropical fish [3], plus bubbles, water and cloudy skies [4]",
+   "Windows Vista reached consumers on 30 Jan 2007 [5]; the look had no such name at the time, and went viral in 2022 [6]"
+  ],
+  "key_works": [
+   "Windows Vista / Aero (2007) [1][5]",
+   "Xbox 360 and PlayStation Home interfaces [3]",
+   "The Sims 3 and Super Mario Galaxy [3]"
+  ],
+  "uncertain": [
+   "Coinage year conflicts: 2017 on Know Your Meme [6] and the Aesthetics Wiki; CARI's timeline makes the name public only on 18 Jan 2018 [2]. '2017-2018' is safe.",
+   "Coiner conflicts: press and wikis credit Sofi Lee alone; CARI now credits Sofi Xian and Froyo Tam. That Lee and Xian are one person is inferred from CARI's team page (her site is sofialee.info) [7]."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Frutiger Aero, CARI",
+    "url": "https://cari.institute/aesthetics/frutiger-aero",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "CARI History timeline",
+    "url": "https://www.cari.institute/history",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "What is Frutiger Aero, Dazed",
+    "url": "https://www.dazeddigital.com/life-culture/article/58103/1/what-is-frutiger-aero-aesthetic-tiktok-msn-messenger-windows-vista-noughties",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "CARI feature, It's Nice That",
+    "url": "https://www.itsnicethat.com/features/the-consumer-aesthetics-research-institute-spotlight-creative-industry-121125",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Microsoft launches Windows Vista, Microsoft News",
+    "url": "https://news.microsoft.com/source/2007/01/29/microsoft-launches-windows-vista-and-microsoft-office-2007-to-consumers-worldwide/",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "Frutiger Aero, Know Your Meme",
+    "url": "https://knowyourmeme.com/memes/cultures/frutiger-aero",
+    "opened": true
+   },
+   {
+    "n": 7,
+    "title": "CARI Team",
+    "url": "https://www.cari.institute/team",
+    "opened": true
+   }
+  ]
+ },
+ "Vaporwave": {
+  "origin_kind": "documented",
+  "year_label": "2010-2011",
+  "sort_year": 2011,
+  "place": "Online (Bandcamp, Tumblr)",
+  "facts": [
+   "Precursor: Chuck Person's Eccojams Vol. 1, Daniel Lopatin, Aug 2010 [1]",
+   "First reported use of the word: a blog post of Oct 2011 by an anonymous user, reviewing Girlhood's Surf's Pure Hearts [1]",
+   "The word plays on 'vaporware', software announced but never released [1][2]",
+   "James Ferraro's Far Side Virtual (Oct 2011) and Macintosh Plus's Floral Shoppe (9 Dec 2011, Beer on the Rug) fixed the template [1][3]",
+   "The Floral Shoppe cover: classical sculpture of Helios, Japanese title in bright pink, Twin Towers behind [3]",
+   "Adam Harper's Dummy essay (12 Jul 2012) tied the look to malls, infomercials, corporate video and the 'virtual plaza' [2]",
+   "Versus synthwave: faded pastels, glitch, classical busts, old PCs, malls, Japanese text and Times New Roman, not neon on black, chrome lettering and cars [4][5][6]"
+  ],
+  "key_works": [
+   "Chuck Person's Eccojams Vol. 1, Daniel Lopatin (2010) [1]",
+   "Far Side Virtual, James Ferraro (Oct 2011) [1]",
+   "New Dreams Ltd., Laserdisc Visions (Jul 2011) [1]",
+   "Floral Shoppe, Macintosh Plus / Vektroid (9 Dec 2011) [3]",
+   "Blank Banshee 0 (Sep 2012) [1]"
+  ],
+  "uncertain": [
+   "Coiner is disputed: the first known use is anonymous, while Robin Burnett (Internet Club) is also credited with coining it [1].",
+   "Floral Shoppe's artist is Vektroid; sources give the legal name differently over time (Ramona Andra Xavier, now Langley). Safer to print 'Macintosh Plus (Vektroid)'.",
+   "Helios is Greek; Bandcamp's iconography essay speaks of Roman statues [4]. 'Classical busts' is accurate for both.",
+   "Overlap is real: one comparison also lists grids among vaporwave motifs [5], so a grid alone does not separate it from synthwave."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Vaporwave, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vaporwave",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Adam Harper, Vaporwave and the pop-art of the virtual plaza, Dummy (primary criticism)",
+    "url": "https://dmy.co/news/adam-harper-vaporwave",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Floral Shoppe, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Floral_Shoppe",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Simon Chandler, Escaping Reality: the Iconography of Vaporwave, Bandcamp Daily",
+    "url": "https://daily.bandcamp.com/features/vaporwave-iconography-column",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Synthwave vs Vaporwave, Audio Network",
+    "url": "https://blog.audionetwork.com/the-edit/music/synthwavevsvaporwave",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "Vaporwave, Aesthetics Wiki (weak, palette comparison)",
+    "url": "https://aesthetics.fandom.com/wiki/Vaporwave",
+    "opened": true
+   }
+  ]
+ },
+ "Synthwave": {
+  "origin_kind": "named_later",
+  "year_label": "mid-2000s; mainstream 2011",
+  "sort_year": 2005,
+  "place": "France (Kavinsky; Nantes) and online",
+  "facts": [
+   "Scholar Mattia Merlini dates its emergence to the mid-2000s, with recognition after Drive (2011) [1]",
+   "Kavinsky and College (David Grellier) are among the earliest acts, both out of French house [2]",
+   "Grellier and friends founded the Valerie Collective in Nantes in 2007 [3]",
+   "Kavinsky: Teddy Boy EP (2005/2006), Nightcall (2010), OutRun (Feb 2013) [4]",
+   "Drive, by Nicolas Winding Refn, opens with Nightcall, 'arguably synthwave's first hit song' [1]",
+   "It was also called 'outrun', after Sega's 1986 arcade game Out Run [1][2]",
+   "Look, versus vaporwave: cinematic 1980s; purple, magenta and blue neon on dark, wireframe grid to the horizon, chrome 3D lettering, sports cars [1][5][6]"
+  ],
+  "key_works": [
+   "Teddy Boy EP, Kavinsky (2005/2006) [4]",
+   "Nightcall, Kavinsky (2010) [4]",
+   "Drive, Nicolas Winding Refn (2011) [1]",
+   "Hotline Miami (2012) [6]",
+   "OutRun, Kavinsky (2013), cover with Ferrari Testarossa and palms [4][6]"
+  ],
+  "uncertain": [
+   "Who coined 'synthwave' and when is not documented in any source opened.",
+   "Teddy Boy EP date conflicts inside one article: 10 Dec 2005 in the discography, 2006 in the text [4].",
+   "The striped setting sun is a common motif, but no opened source describes it.",
+   "Tron (1982), Blade Runner (1982) and Carpenter/Vangelis scores are influences, not synthwave works."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Mattia Merlini, More 1980s than the 1980s, Sound Stage Screen 3/1 (2023), peer-reviewed",
+    "url": "https://riviste.unimi.it/index.php/sss/article/download/14136/19996?inline=1",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Synthwave, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Synthwave",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Valerie Collective, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Valerie_Collective",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Kavinsky, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kavinsky",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "The Rise of Synthwave, Bandcamp Daily (2016)",
+    "url": "https://daily.bandcamp.com/features/rosso-corsa-interview",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "How synthwave music inspired games, PC Gamer",
+    "url": "https://www.pcgamer.com/uk/how-synthwave-music-inspired-games-to-explore-a-past-that-never-existed",
+    "opened": true
+   }
+  ]
+ },
+ "Cyber Minimalism": {
+  "origin_kind": "informal",
+  "year_label": "label undocumented; look c. late 2010s",
+  "sort_year": 2018,
+  "place": "Online / tech branding",
+  "facts": [
+   "No coiner, manifesto or first use is documented; one trend catalogue says so outright [1]",
+   "The Aesthetics Wiki page places it in the late 2010s, cites no sources and is tagged 'Needs Work' [2]",
+   "Traits listed there: sans-serif and grotesque type, black or white text, plain or grainy gradients, squares and circles, bento grids [2]",
+   "The same wiki gives 'Cyberbougie' as an alternate name [2]",
+   "CARI documents Cyberbougie separately: named by Alex Edwards, late 2010s to present, tech startup branding [3]",
+   "CARI's traits for it: monospaced fonts, gradients, black backgrounds, emphasis on sleekness [3]"
+  ],
+  "key_works": [
+   "No canonical works documented. Treat any example as illustrative."
+  ],
+  "uncertain": [
+   "Dating is inconsistent: the trend catalogue [1] calls it both a late-2010s design and a retrospective label for late-1990s-2000s sources.",
+   "The sort year 2018 is an approximation of 'late 2010s'.",
+   "'Cyberminimalism' also appears in digital-wellbeing writing, unrelated to the visual style [1]."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Cyberminimalism, daisyUI trends (weak)",
+    "url": "https://trends.daisyui.com/trend/cyberminimalism/",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Cyberminimalism, Aesthetics Wiki (weak)",
+    "url": "https://aesthetics.fandom.com/wiki/Cyberminimalism",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Cyberbougie, CARI",
+    "url": "https://cari.institute/aesthetics/cyberbougie",
+    "opened": true
+   }
+  ]
+ },
+ "Terminal / CLI Aesthetic": {
+  "origin_kind": "informal",
+  "year_label": "hardware 1963-1978; style label undocumented",
+  "sort_year": 1963,
+  "place": "USA (Teletype, IBM, DEC)",
+  "facts": [
+   "The Teletype Model 33 (1963) was among the first products to use ASCII; uppercase only, 10 characters per second, on paper [1]",
+   "Unix's 'tty' is short for Teletype [1]",
+   "The 80-column width comes from punched cards; IBM's 3270 (1971) made 80x24 the size rivals had to match [2]",
+   "DEC's first video terminal was the VT05 (1970), 20 rows by 72 columns, uppercase [3]",
+   "The DEC VT100 (Aug 1978) was DEC's first ANSI-compliant terminal, 80x24 [3]; over 1 million sold [2]",
+   "Green screens: P31 phosphor sits near the eye's peak sensitivity, giving bright, sharp text at low power; amber was sold as easier on the eyes [4]"
+  ],
+  "key_works": [
+   "Teletype Model 33 (1963) [1]",
+   "IBM 3270 (1971) [2]",
+   "DEC VT100 (1978) [3]",
+   "IBM PC with monochrome display (1981), 80x25 text [2][4]"
+  ],
+  "uncertain": [
+   "No coiner or date is documented for the terminal look as a deliberate design style: only the hardware is well documented.",
+   "Model 33 line length: 74 characters supported, 72 often cited [1].",
+   "The VT100 did not invent 80x24, a frequent error; IBM got there first [2].",
+   "Green was not the only standard: amber and white screens also existed. The green cliche is a simplification."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Teletype Model 33, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Teletype_Model_33",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Ken Shirriff, IBM, sonic delay lines, and the history of the 80x24 display",
+    "url": "https://www.righto.com/2019/11/ibm-sonic-delay-lines-and-history-of.html",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Digital's Video Terminals, VT100.net",
+    "url": "https://vt100.net/dec/vt_history",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Why Did Old-School Computers Have Green Text?, SlashGear",
+    "url": "https://www.slashgear.com/2285611/why-old-school-computer-have-green-text-monochrome-monitor/",
+    "opened": true
+   }
+  ]
+ },
+ "HUD / FUI Design": {
+  "origin_kind": "named_later",
+  "year_label": "HUD in service 1961; FUI label c. 2000s, undated",
+  "sort_year": 1961,
+  "place": "UK (aviation HUD); film industry (FUI)",
+  "facts": [
+   "BAE Systems says the first HUD in operational service was on the Blackburn Buccaneer, 1961, by Elliott Flight Automation and Cintel [1]",
+   "'FUI' is widely credited to screen-graphics designer Mark Coleran (1969-2024) [2][3][4]",
+   "Coleran himself hedged: 'I'm not sure I can take credit for that name, even though I'm given credit for it' [3]",
+   "The F is read as fantasy, fictional or fake [2][5]",
+   "Coleran called film interfaces 'plot visualizations', not interfaces [6]",
+   "Minority Report (2002) made the gestural screen iconic; John Underkoffler was its interface consultant [7]",
+   "Chris Noessel's sample of 10,000+ film images found sci-fi screens mostly blue from 1968 to 2011 [8]"
+  ],
+  "key_works": [
+   "Minority Report (2002) [7]",
+   "Mark Coleran screens: Mr. & Mrs. Smith (2005), The Island (2005), The Bourne Ultimatum (2007) [3]",
+   "Make It So, Nathan Shedroff and Christopher Noessel (2012), reference book [7]"
+  ],
+  "uncertain": [
+   "No dated first use of 'FUI' was found; Coleran only places it some time after his early film work.",
+   "The HUD 'first' is the claim of the manufacturer's successor company, not independent history.",
+   "Real HUDs and film FUI are two lineages merged by the style label; no source documents the merger."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "The evolution of the Head-Up Display, BAE Systems",
+    "url": "https://www.baesystems.com/en/feature/our-innovations-hud",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Glossary, Sci-fi Interfaces (Noessel)",
+    "url": "https://scifiinterfaces.com/scifiinterfaces-glossary/",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Interview with Mark Coleran, Pushing Pixels (2021), primary",
+    "url": "https://www.pushing-pixels.org/2021/12/21/pragmatic-futurism-and-screen-graphics-interview-with-mark-coleran.html",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Remembering Mark Coleran, Pushing Pixels (2024)",
+    "url": "https://www.pushing-pixels.org/?p=19367",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Designing fictional UI for TV and film, WePresent",
+    "url": "https://wepresent.wetransfer.com/stories/designing-fictional-ui-for-tv-and-film",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "An interview with Mark Coleran, Sci-fi Interfaces (2017)",
+    "url": "https://scifiinterfaces.com/2017/05/24/an-interview-with-mark-coleran/",
+    "opened": true
+   },
+   {
+    "n": 7,
+    "title": "What Sci-Fi Tells Interaction Designers About Gestural Interfaces, Smashing Magazine",
+    "url": "https://www.smashingmagazine.com/2013/03/sci-fi-interaction-designers-gestural-interfaces/",
+    "opened": true
+   },
+   {
+    "n": 8,
+    "title": "Future Screens Are Mostly Blue, 99% Invisible",
+    "url": "https://99percentinvisible.org/episode/future-screens-are-mostly-blue/transcript",
+    "opened": true
+   }
+  ]
+ },
+ "Techno-organic": {
+  "origin_kind": "informal",
+  "year_label": "label undocumented; roots 1977-1984",
+  "sort_year": 1977,
+  "place": "Switzerland (Giger), USA (comics, product design)",
+  "facts": [
+   "No founder, manifesto or first use is documented for 'techno-organic' as a design style",
+   "H. R. Giger's 'biomechanoid' style blends organic and machine forms; his book Necronomicon (1977) led to Alien [1]",
+   "In comics, Marvel's Warlock, a 'techno-organic' being by Chris Claremont and Bill Sienkiewicz, debuted in New Mutants #18, Aug 1984 [2]",
+   "Karim Rashid published an essay titled 'Technorganics' in his book Evolution (2004) [3]",
+   "Steven Skov Holt says he coined 'blobject' in 1989 and printed it in 1993, for fluid computer-shaped products [3]",
+   "Paola Antonelli (Domus, 2011) calls the digital-biological strand 'organic design', where computers let designers simulate nature's complexity; she does not use 'techno-organic' [4]"
+  ],
+  "key_works": [
+   "H. R. Giger, Necronomicon (1977) and Alien designs (1979) [1]",
+   "Warlock, New Mutants #18 (1984) [2]",
+   "Karim Rashid blobjects (1990s-2000s) [3]",
+   "Neri Oxman, computational organic design (cited by Antonelli, 2011) [4]"
+  ],
+  "uncertain": [
+   "The lineage above is an assembly of neighbouring terms, not a documented history; say so in print.",
+   "That the 1984 comic itself used the words 'techno-organic' was not checked in the original: Wikipedia describes the character that way.",
+   "The coiner of 'blobject' is disputed between Holt and Rashid."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Giger, H R, SF Encyclopedia",
+    "url": "https://sf-encyclopedia.com/entry/giger_h_r",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Warlock (New Mutants), Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Warlock_(New_Mutants)",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Karim Rashid exhibition essay by Steven Skov Holt, OCAD (2007)",
+    "url": "https://www.ocadu.ca/sites/default/files/legacy_assets/content/galleries/onsite/pubs/Karim%20Rashid.pdf",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Paola Antonelli, States of Design 05: Organic Design, Domus (2011)",
+    "url": "https://www.domusweb.it/en/design/2011/10/03/states-of-design-05-organic-design.amp.html",
+    "opened": true
+   }
+  ]
+ }
+}

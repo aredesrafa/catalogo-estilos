@@ -1,0 +1,12 @@
+Referências do board Abstract Geometric. Nenhum código nem desenho foi copiado: módulos, painel e algarismos foram feitos para este catálogo.
+
+Konstrukt, de MarcelMue (MIT): padrões a partir de um azulejo e de uma ordem de giro.
+https://github.com/MarcelMue/konstrukt
+Sophie Taeuber-Arp, Composition of Circles and Semicircles, 1935: alternância de círculo e meio círculo em poucas cores.
+https://nmwa.org/art/collection/composition-circles-and-semicircles/
+Modulize, da Snøhetta: ícone, ilustração e navegação na mesma malha.
+https://www.snohetta.com/projects/modulize
+(Des)Ordres, recriação da obra de Vera Molnár por wmp3 (sem licença declarada, só estudo).
+https://github.com/wmp3/desordres
+
+Letra: Jost, sob a SIL Open Font License, servida pelo Google Fonts.

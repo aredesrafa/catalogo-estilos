@@ -1,0 +1,807 @@
+{
+ "Minimalism": {
+  "origin_kind": "named_later",
+  "year_label": "art label 1965; web movement early 2000s",
+  "sort_year": 2000,
+  "place": "Art: USA (New York); web: no single place",
+  "facts": [
+   "Minimal art emerged in the USA in the late 1950s and flourished in the 1960s-70s; Tate names Andre, Flavin, Judd, LeWitt, Martin and Morris as key innovators [1]",
+   "Label traced to Richard Wollheim's 1965 essay 'Minimal Art' [2]",
+   "NN/g (Kate Moran, 28 Jun 2015) dates minimalism as a web-design movement to the early 2000s, a reaction to busy interfaces [3]",
+   "NN/g also names Bauhaus, Mies van der Rohe ('Less is more'), Muller-Brockmann and Dieter Rams as roots [3]",
+   "HCI roots: Tufte's data-ink ratio (1983), Carroll's minimalism in technical communication (1990), Nielsen's heuristic on minimalist design (dated 1995 by NN/g) [3]",
+   "NN/g credits Google as pioneer of minimalist web interfaces, simple since its 1990s beta [3]",
+   "iOS 7 was unveiled 10 Jun 2013; Ive: 'True simplicity is derived from so much more than just the absence of clutter and ornamentation' [4]"
+  ],
+  "key_works": [
+   "Frank Stella, Black Paintings (shown at MoMA 1959)",
+   "Dan Flavin, Homages to Vladimir Tatlin (begun 1964)",
+   "Carl Andre, 144 Magnesium Square (1969)",
+   "Google home page (since 1990s beta)",
+   "Apple iOS 7 (2013)"
+  ],
+  "uncertain": [
+   "No documented coiner or founding text for minimalism as an interface style; NN/g gives only a period",
+   "NN/g's genealogy mixes minimal art with Swiss graphic and industrial design; Tate's definition covers only art. Treat Rams/Muller-Brockmann as influences, not as members of the art movement"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Tate: Minimalism",
+    "url": "https://www.tate.org.uk/art/art-terms/minimalism",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Kyle Chayka, The Nation, 14 Jan 2020",
+    "url": "https://www.thenation.com/article/archive/longing-for-less-excerpt/",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "NN/g: The Roots of Minimalism in Web Design",
+    "url": "https://www.nngroup.com/articles/roots-minimalism-web-design/",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Apple Unveils iOS 7",
+    "url": "https://www.apple.com/ca/newsroom/2013/06/10Apple-Unveils-iOS-7/",
+    "opened": true
+   }
+  ]
+ },
+ "Brutalism": {
+  "origin_kind": "named_later",
+  "year_label": "web 2014; architecture 1950-1955",
+  "sort_year": 2014,
+  "place": "Web: Zurich; architecture: Sweden / UK",
+  "facts": [
+   "Pascal Deville, creative director at Freundliche Grusse, Zurich, founded brutalistwebsites.com in 2014 [1]",
+   "It went viral via Hacker News in 2016: over 100,000 unique visitors in 24 hours (reported 13 May 2016) [1]",
+   "Creative Bloq says Deville adopted the architectural term for web design [2]",
+   "The site defines it by 'ruggedness and lack of concern to look comfortable or easy', a younger generation's reaction to the lightness of current web design [3]",
+   "Architecture: Hans Asplund is believed to have coined the term jokingly in 1950 about Villa Goth, Uppsala (Edman and Holm) [4]",
+   "Banham's essay 'The New Brutalism' (Architectural Review, Dec 1955) set three traits: memorability as an image, clear exhibition of structure, valuation of materials 'as found' [5]",
+   "NN/g (Kate Moran, 5 Nov 2017) separates brutalism (raw, undecorated) from antidesign (intentionally ugly, disorienting or complex) [6]"
+  ],
+  "key_works": [
+   "Villa Goth, Uppsala (1950)",
+   "Alison and Peter Smithson, Hunstanton School (published 1954)",
+   "brutalistwebsites.com (2014)",
+   "Craigslist and Drudge Report (raw sites cited retrospectively)",
+   "Bloomberg Businessweek Design 2016 conference site (NN/g files it under antidesign, not brutalism)"
+  ],
+  "uncertain": [
+   "Sources disagree on the architectural coinage: Tate credits Banham; Banham's own writing and the Villa Goth history credit Asplund",
+   "Alison Smithson's first print use: Banham's 1955 essay gives Architectural Design Nov 1953; his later book cites Dec 1953",
+   "No source shows Deville was literally the first to apply the word to the web; he popularised it",
+   "Craigslist's look was a technical constraint, not a chosen style (NN/g)"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Il Post, 13 May 2016",
+    "url": "https://www.ilpost.it/2016/05/13/siti-brutti-brutalismo/",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Creative Bloq: Are brutalist sites the web's punk rock moment?",
+    "url": "https://www.creativebloq.com/features/are-brutalist-sites-the-webs-punk-rock-moment",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Brutalist Websites",
+    "url": "https://brutalistwebsites.com/",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Wikipedia: Villa Goth",
+    "url": "https://en.wikipedia.org/wiki/Villa_G%C3%B6th",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Reyner Banham, The New Brutalism, AR Dec 1955 (PDF copy)",
+    "url": "https://moodle2.units.it/pluginfile.php/318412/mod_resource/content/1/1955-december_-the-new-brutalism-by-reyner-banham-_-archive-_-architectural-review.pdf",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "NN/g: Brutalism and Antidesign",
+    "url": "https://www.nngroup.com/articles/brutalism-antidesign/",
+    "opened": true
+   },
+   {
+    "n": 7,
+    "title": "Tate: Brutalism",
+    "url": "https://www.tate.org.uk/art/art-terms/b/brutalism",
+    "opened": true
+   },
+   {
+    "n": 8,
+    "title": "Banham, The New Brutalism (book, full text)",
+    "url": "https://archive.org/stream/TheNewBrutalismReynerBanham/The%20New%20Brutalism%20-%20Reyner%20Banham_djvu.txt",
+    "opened": true
+   }
+  ]
+ },
+ "Neobrutalism": {
+  "origin_kind": "informal",
+  "year_label": "early 2020s",
+  "sort_year": 2021,
+  "place": "Web; no documented place",
+  "facts": [
+   "NN/g (Hayat Sheikh, 11 Apr 2025) defines it by high contrast, blocky layouts, bold colors, thick borders and 'unpolished' elements; also spelled neubrutalism [1]",
+   "NN/g calls it an evolution of brutalism, mixed with nostalgic 90s graphic design; more colorful and orderly than true web brutalism [1]",
+   "NN/g names Gumroad and Figma's brand refresh among examples [1]",
+   "Gumroad's redesign shipped around Black Friday 2021 with a custom library of about 40 components [2]",
+   "Gumroad's own design-system post never uses the word brutalism; its stated principle is consistency [2]",
+   "Michal Malewicz wrote 'Neubrutalism is taking over the web' but neither claims nor credits the coinage there [3]"
+  ],
+  "key_works": [
+   "Gumroad redesign (Black Friday 2021)",
+   "Figma brand refresh (cited by NN/g)",
+   "Tony's Chocolonely e-commerce (Tinloof; cited by NN/g)",
+   "Sui Overflow 2025 site (cited by NN/g)"
+  ],
+  "uncertain": [
+   "Coiner and first use NOT documented in any source opened; NN/g gives no origin date",
+   "2021 is an anchor from the Gumroad release, not a birth date",
+   "Malewicz's article is undated on the page opened",
+   "Not to be confused with 'New Brutalism', the 1950s architecture term"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "NN/g: Neobrutalism",
+    "url": "https://www.nngroup.com/articles/neobrutalism/",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Gumroad: Behind Gumroad's New Design System",
+    "url": "https://gumroad.com/blog/behind-gumroads-new-design-system",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Malewicz: Neubrutalism is taking over the web",
+    "url": "https://hype4.academy/articles/design/neubrutalism-is-taking-over-web",
+    "opened": true
+   }
+  ]
+ },
+ "Neumorphism": {
+  "origin_kind": "documented",
+  "year_label": "Nov-Dec 2019",
+  "sort_year": 2019,
+  "place": "Ukraine (first shot) / Poland (naming article)",
+  "facts": [
+   "Alexander Plyuto, designer based in Ukraine, posted a banking-app concept on Dribbble in Nov 2019 [1]",
+   "Malewicz says 'the entire hype started' with that one shot, which gained over 3,000 likes [2]",
+   "Michal Malewicz (HYPE4, Poland) published 'Neumorphism in user interfaces' on UX Collective; byline 17 Dec 2019 [3]",
+   "The name came from Jason Kelley, who wrote 'Neuomorphism' in the comments; Malewicz dropped the first 'o' [2]",
+   "Meaning: new + skeuomorphism [4]",
+   "By Feb 2020 Malewicz called it 'the zombie trend': much discussed, rarely shipped [4]",
+   "Accessibility was the early criticism (Built In, 3 Mar 2020), due to low contrast [1]"
+  ],
+  "key_works": [
+   "Alexander Plyuto, banking-app concept on Dribbble (Nov 2019)",
+   "Malewicz, 'Neumorphism in user interfaces' (17 Dec 2019)",
+   "Bank App, Mathis Freudenberger (concept cited by Smashing Magazine)"
+  ],
+  "uncertain": [
+   "Coinage credit is split: Kelley (Malewicz's own account, Creative Bloq) vs Malewicz (Built In, SVGator). Best wording: suggested by Kelley, adjusted and spread by Malewicz",
+   "Wikipedia spells the name 'Kelly'; Malewicz writes 'Kelley'",
+   "Webflow dates the Plyuto shot to 2020; Built In and the Dec 2019 article contradict that",
+   "Dribbble page itself not readable, so shot title and exact day are unverified",
+   "No widely used shipped product in this style was found in the sources"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Built In: Neumorphism accessibility, 3 Mar 2020",
+    "url": "https://builtin.com/design-ux/neumorphism-accessibility",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Malewicz: Neumorphism in user interfaces (Hype4 copy, 2021 update)",
+    "url": "https://hype4.academy/articles/design/neumorphism-in-user-interfaces",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Malewicz: Neumorphism in user interfaces (UX Collective)",
+    "url": "https://uxdesign.cc/neumorphism-in-user-interfaces-b47cef3bf3a6?gi=51c20aabb13e",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Creative Bloq, 18 Feb 2020",
+    "url": "https://www.creativebloq.com/news/neumorphism",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Webflow: Neumorphism",
+    "url": "https://webflow.com/blog/neumorphism",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "Wikipedia: Neumorphism",
+    "url": "https://en.wikipedia.org/wiki/Neumorphism",
+    "opened": true
+   },
+   {
+    "n": 7,
+    "title": "SVGator: Neumorphism origin",
+    "url": "https://www.svgator.com/blog/neumorphism-origin-influence-design/",
+    "opened": true
+   }
+  ]
+ },
+ "Glassmorphism": {
+  "origin_kind": "named_later",
+  "year_label": "named Nov 2020; effect since Windows Vista",
+  "sort_year": 2020,
+  "place": "Poland (term); Microsoft / Apple (effect)",
+  "facts": [
+   "Michal Malewicz (Hype4) says he coined the term, to give one name to an effect each company called something else [1]",
+   "The original article dates from Nov 2020; a Chinese translation was already online on 28 Nov 2020 [2][3]",
+   "Windows Vista's Aero Glass blended the desktop behind each window for a 'frosted glass effect' (MSDN Magazine, Apr 2007) [4]",
+   "iOS 7 (10 Jun 2013) used translucency and 'distinct, functional layers' [5]",
+   "Malewicz lists Vista, iOS 7, macOS Big Sur and the Windows 11 preview as uses of the effect [1]",
+   "NN/g (Megan Brown, 7 Jun 2024): style using levels of translucency to create depth, popular since 2020; Microsoft's own term is the 'Acrylic' material [6]"
+  ],
+  "key_works": [
+   "Windows Vista Aero Glass (documented 2007)",
+   "Apple iOS 7 (2013)",
+   "macOS Big Sur (2020)",
+   "Microsoft Acrylic material",
+   "Windows 11 (previewed 2021)"
+  ],
+  "uncertain": [
+   "The coinage rests on Malewicz's own claim plus contemporaneous credits; no earlier use was found, but none was ruled out",
+   "Exact day in Nov 2020 not verified"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Malewicz: Glassmorphism in 2021",
+    "url": "https://hype4.academy/articles/design/glassmorphism-in-2021",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Page credited to Hype4 on the Nov 2020 article (via Frontend Focus link)",
+    "url": "https://frontendfoc.us/link/103643/rss",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "36Kr translation, 28 Nov 2020",
+    "url": "https://www.36kr.com/p/984380476595079",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "MSDN Magazine, Apr 2007: Aero Glass",
+    "url": "https://learn.microsoft.com/en-us/archive/msdn-magazine/2007/april/aero-glass-create-special-effects-with-the-desktop-window-manager",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Apple Unveils iOS 7",
+    "url": "https://www.apple.com/ca/newsroom/2013/06/10Apple-Unveils-iOS-7/",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "NN/g: Glassmorphism",
+    "url": "https://www.nngroup.com/articles/glassmorphism/",
+    "opened": true
+   }
+  ]
+ },
+ "Skeuomorphism": {
+  "origin_kind": "named_later",
+  "year_label": "word 1889; interfaces 1980s-2013",
+  "sort_year": 1889,
+  "place": "Word: England; interfaces: USA",
+  "facts": [
+   "OED's earliest evidence for 'skeuomorph' is 1889: 'forms of ornament demonstrably due to structure' [1]",
+   "The earliest source usually cited is H. Colley March, 'The Meaning of Ornament', Trans. Lancashire and Cheshire Antiquarian Society, 1889 [2][3]",
+   "From Greek skeuos, vessel or implement, plus -morph [4]",
+   "Digital cases: desktop metaphor, Microsoft Bob, IBM RealThings (1998) [2]",
+   "In Sept 2012 press reported a split inside Apple: Scott Forstall and earlier Steve Jobs in favor, Jony Ive against; stitched-leather iCal was the emblem [5]",
+   "iOS 7 (WWDC 2013) officially moved Apple away from it [2]"
+  ],
+  "key_works": [
+   "Microsoft Bob",
+   "IBM RealThings (1998)",
+   "Apple iCal with stitched leather (OS X Lion)",
+   "iOS before version 7"
+  ],
+  "uncertain": [
+   "Colley March as coiner is the common attribution, but the 1889 paper itself was not opened; the word page read does not name the coiner",
+   "Wikipedia dates the term's use from 1890 because the volume was published in 1890; OED says 1889",
+   "Who first applied the word to software interfaces is not documented in these sources",
+   "Strictly, a skeuomorph keeps a formerly functional feature as ornament; UI usage is looser"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Haggard Hawks: Skeuomorph (cites OED)",
+    "url": "https://www.haggardhawks.com/post/skeuomorph",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Wikipedia: Skeuomorph",
+    "url": "https://en.wikipedia.org/wiki/Skeuomorph",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Haddon, Evolution in Art (Gutenberg), citing March 1889",
+    "url": "https://gutenberg.org/files/46079/old/46079-h/46079-h.htm",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Merriam-Webster: skeuomorph",
+    "url": "https://www.merriam-webster.com/dictionary/skeuomorphs",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "MacRumors, 11 Sep 2012",
+    "url": "https://www.macrumors.com/2012/09/11/apples-designers-clashing-over-tacky-software-skeuomorphisms/",
+    "opened": true
+   }
+  ]
+ },
+ "Flat Design": {
+  "origin_kind": "named_later",
+  "year_label": "Metro 2006-2010; term 2012",
+  "sort_year": 2012,
+  "place": "USA",
+  "facts": [
+   "LayerVault's writeup on flat interface design was circulating by 26 Sep 2012; it argued for dropping bevels and shadows [1]",
+   "Speckyboy (11 Dec 2012) says Allan Grinshtein of LayerVault may have originated the term [2]",
+   "Precursors: Windows Media Center (2002), Zune (2006), Windows Phone 7 with Metro (2010) [3]",
+   "Microsoft's Mike Kruzeniski (17 Feb 2011) cited Muller-Brockmann, the International Style and Vignelli as Metro influences [4]",
+   "Metro's 'Authentically Digital' principle rejected skeuomorphic shading and gloss [4]",
+   "iOS 7 (2013) and Google's Material Design (2014) followed; Material kept shadows for hierarchy [3]",
+   "A 2017 NN/g study found flat interfaces 22% slower on average to use [3]"
+  ],
+  "key_works": [
+   "Microsoft Zune (2006)",
+   "Windows Phone 7 / Metro (2010)",
+   "LayerVault (2012)",
+   "Apple iOS 7 (2013)",
+   "Google Material Design (2014)"
+  ],
+  "uncertain": [
+   "Coinage by Grinshtein is hedged even in the 2012 source ('may have'); TNW (2014) says the start is difficult to determine",
+   "LayerVault's original post was not reachable; date comes from a blog post linking to it",
+   "The 22% figure was read on Wikipedia, not on NN/g",
+   "'Metro' was a design language; 'flat design' is the later generic label"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Yewknee, 26 Sep 2012, linking LayerVault",
+    "url": "https://www.yewknee.com/blog/the-flat-design-era",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Speckyboy: The Flat Design Aesthetic, 11 Dec 2012",
+    "url": "https://speckyboy.com/the-flat-design-aesthetic",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Wikipedia: Flat design",
+    "url": "https://en.wikipedia.org/wiki/Flat_design",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Microsoft: From Transportation to Pixels, 17 Feb 2011",
+    "url": "https://blogs.windows.com/windowsdeveloper/2011/02/17/from-transportation-to-pixels/",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "TNW: history of flat design, 19 Mar 2014",
+    "url": "https://thenextweb.com/dd/2014/03/19/history-flat-design-efficiency-minimalism-made-digital-world-flat/",
+    "opened": true
+   }
+  ]
+ },
+ "Claymorphism": {
+  "origin_kind": "documented",
+  "year_label": "by Dec 2021",
+  "sort_year": 2021,
+  "place": "Poland (term)",
+  "facts": [
+   "Smashing Magazine (Adrian Bece, 16 Mar 2022) credits Michal Malewicz with coining the term [1]",
+   "The word was already in Diana Malewicz's 2022 trends guide on 21 Dec 2021 [2]",
+   "Malewicz's article describes a trend he saw emerging from 'fluffy 3d' art, made mainstream by the startup Pitch's key visuals [3]",
+   "His recipe: inflated rounded shapes, two inner shadows (lighter top-left, darker bottom-right) and one larger outer shadow [3]",
+   "He frames it as a successor to Neumorphism, which he found visually boring [3]",
+   "Bece released clay.css, a customizable CSS class for the effect [1]"
+  ],
+  "key_works": [
+   "Pitch key visuals",
+   "Amrit Pal Singh, 3D artwork",
+   "clay.css, Adrian Bece (2022)",
+   "Claymorphism UI, Meng To (concept)",
+   "Meta Horizon Worlds (soft 3D, cited by Smashing)"
+  ],
+  "uncertain": [
+   "Malewicz's own article, as read, does not claim the coinage; UX Misfit (29 Apr 2022) says he 'noticed' the style",
+   "The article is undated on the page opened; Dec 2021 is only a latest-possible date for the term",
+   "Examples are mostly concepts and illustration, not shipped product UI"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Smashing Magazine: Claymorphism, 16 Mar 2022",
+    "url": "https://www.smashingmagazine.com/2022/03/claymorphism-css-ui-design-trend?ref=refind",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Diana Malewicz: 2022 UI Design Trends Guide, 21 Dec 2021",
+    "url": "https://uxdesign.cc/2022-ui-design-trends-guide-22ddc386557b",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Malewicz: Claymorphism in User Interfaces",
+    "url": "https://hype4.academy/articles/design/claymorphism-in-user-interfaces",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "UX Misfit, 29 Apr 2022",
+    "url": "https://uxmisfit.com/?p=3465",
+    "opened": true
+   }
+  ]
+ },
+ "Aurora UI": {
+  "origin_kind": "informal",
+  "year_label": "named by Mar 2021",
+  "sort_year": 2021,
+  "place": "Poland (naming article)",
+  "facts": [
+   "Michal Malewicz published 'Aurora UI - new visual trend for 2021' on UX Collective; byline 7 Mar 2021 [1]",
+   "He describes it as 'blurred, organic gradient backgrounds' [1]",
+   "He frames Neumorphism and Glassmorphism as the pendulum swinging back from 'forced minimalism' [1]",
+   "In a later article he lists Aurora UI among trends he 'created the basis for' [2]"
+  ],
+  "key_works": [
+   "Malewicz, 'Aurora UI' article (2021)",
+   "No canonical product is named in the primary source"
+  ],
+  "uncertain": [
+   "No source opened states outright who coined the name; Malewicz's article is the earliest dated use found",
+   "No origin date for the visual effect itself",
+   "Stripe's animated gradient and Big Sur wallpapers are often associated with the look, but no opened source documents either as the origin",
+   "Byline says 7 Mar 2021, page metadata says 2025 (likely a republish)",
+   "Near-synonyms such as mesh gradient overlap; boundaries are informal"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Malewicz: Aurora UI, UX Collective",
+    "url": "https://uxdesign.cc/aurora-ui-new-visual-trend-for-2021-c763a7daa7e2?gi=3cef785231e4",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Malewicz: Claymorphism in User Interfaces",
+    "url": "https://hype4.academy/articles/design/claymorphism-in-user-interfaces",
+    "opened": true
+   }
+  ]
+ },
+ "Bento UI": {
+  "origin_kind": "informal",
+  "year_label": "Apple slides 2020; trend 2023",
+  "sort_year": 2023,
+  "place": "USA (Apple); name from Japanese bento",
+  "facts": [
+   "Bring to Front (Luka Krcmar, 7 May 2023) says bento grids have appeared in Apple keynotes since 2020 and only later inspired designers outside Apple [1]",
+   "Junhan Sim (19 Mar 2023) describes the trend as inspired by Apple promo videos that show specs in a grid, and cites the iPhone 14 Pro page [2]",
+   "Sim also reports the rival view: roots in Microsoft's Metro, from Windows Phone 7 [2]",
+   "The name refers to the Japanese compartmented meal box [3]",
+   "Growth is linked to CSS Grid Layout [3]"
+  ],
+  "key_works": [
+   "Apple keynote summary slides (since 2020)",
+   "Apple iPhone 14 Pro page (2022)",
+   "Microsoft Metro tiles, Windows Phone 7 (2010; claimed precursor)",
+   "bentogrids.com (inspiration gallery)"
+  ],
+  "uncertain": [
+   "Coiner and first use of 'bento' for layouts NOT documented",
+   "Apple is credited by designers; no Apple source using the word 'bento' was found",
+   "Metro as origin is an opinion repeated in blogs, not evidence of lineage",
+   "All sources are trade blogs; no primary or institutional source found"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Bring to Front: Summary grids, 7 May 2023",
+    "url": "https://btf.beehiiv.com/p/summary-grids-10",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Junhan Sim: Web design trend: bento box, 19 Mar 2023",
+    "url": "https://medium.com/design-bootcamp/web-design-trend-bento-box-95814d99ac62",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "freeCodeCamp: Bento Grids, 4 Apr 2024",
+    "url": "https://www.freecodecamp.org/news/bento-grids-in-web-design/",
+    "opened": true
+   }
+  ]
+ },
+ "Soft UI": {
+  "origin_kind": "informal",
+  "year_label": "c. 2020",
+  "sort_year": 2020,
+  "place": "No documented place",
+  "facts": [
+   "Mostly a synonym: Design Shack (Carrie Cousins, 23 Jul 2021) writes 'Soft UI, also called neumorphism' [1]",
+   "Webflow says neumorphism is 'often referred to as soft UI', for its light look [2]",
+   "Webdesigner Depot labels it 'Soft UI (Neumorphism)' and uses both interchangeably [3]",
+   "Usage can be broader: the same Design Shack piece includes frosted, glass-like blur and pastel palettes, which are not in neumorphism's extruded-surface recipe [1]",
+   "The word is absent from Malewicz's founding neumorphism article [4]"
+  ],
+  "key_works": [
+   "Alexander Plyuto, banking-app concept (2019), shared with Neumorphism"
+  ],
+  "uncertain": [
+   "Coiner, date and first use NOT documented",
+   "No authoritative source defines Soft UI as a separate style. A distinction (Soft UI = broad family of soft shadows, pastel and blur; Neumorphism = same-color extruded surface with paired light and dark shadows) is an editorial reading, and should be presented as such",
+   "'c. 2020' is inferred from neumorphism's date"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Design Shack: Soft UI, 23 Jul 2021",
+    "url": "https://designshack.net/articles/trends/soft-ui",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Webflow: Neumorphism",
+    "url": "https://webflow.com/blog/neumorphism",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Webdesigner Depot: Soft UI",
+    "url": "https://webdesignerdepot.com/?p=4301",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Malewicz: Neumorphism in user interfaces",
+    "url": "https://hype4.academy/articles/design/neumorphism-in-user-interfaces",
+    "opened": true
+   }
+  ]
+ },
+ "Liquid Design": {
+  "origin_kind": "informal",
+  "year_label": "liquid layout 1995-96; Liquid Glass 2025",
+  "sort_year": 2025,
+  "place": "USA",
+  "facts": [
+   "First meaning is layout: Glenn Davis (Project Cool) is credited with 'liquid' in 1995 or 1996, with 'ice' (fixed) and 'jello' (mixed) [1]",
+   "Davis, 1997: 'A liquid page will resize to fit whatever size browser window' [1]",
+   "Ethan Marcotte's 'Fluid Grids' (A List Apart, 3 Mar 2009) gave the formula target / context = result [2]",
+   "Visual precursor: Mac OS X's Aqua, unveiled 5 Jan 2000 [3], with a 'watery, translucent look' for controls [4]",
+   "Apple announced Liquid Glass on 9 Jun 2025: a translucent material that reflects and refracts its surroundings, rendered in real time [5]",
+   "It spans iOS 26, iPadOS 26, macOS Tahoe 26, watchOS 26 and tvOS 26; Apple says it is inspired by visionOS; Alan Dye: 'our broadest software design update ever' [5]",
+   "NN/g's Raluca Budiu criticised it in Oct 2025: decorative effects 'start to get in the way' [6]"
+  ],
+  "key_works": [
+   "Project Cool, liquid/ice/jello pages (1995-97)",
+   "Mac OS X Aqua (2000)",
+   "Fluid Grids, Ethan Marcotte (2009)",
+   "Apple Liquid Glass (2025)"
+  ],
+  "uncertain": [
+   "'Liquid Design' as the name of a visual style has no documented coiner or definition; it covers two unrelated things (elastic layout, fluid material)",
+   "Apple's release does not mention Aqua or iOS 7; that lineage is commentary",
+   "Zeldman himself hedges between 1995 and 1996",
+   "NN/g article could not be opened (fetch limit); quoted via OSnews, 11 Oct 2025"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Zeldman: A Dao of Responsive Liquid, 19 Nov 2017",
+    "url": "https://zeldman.com/2017/11/19/dao-responsive-liquid/",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Marcotte: Fluid Grids, 3 Mar 2009",
+    "url": "https://alistapart.com/article/fluidgrids",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Apple press release, 5 Jan 2000",
+    "url": "https://www.apple.com/newsroom/2000/01/05Apple-Unveils-Mac-OS-X-and-Internet-Strategy-at-Macworld-Expo/",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "TidBITS: A Quick Dip into Aqua, 17 Jan 2000",
+    "url": "https://tidbits.com/2000/01/17/a-quick-dip-into-aqua-the-mac-os-x-interface/",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Apple Newsroom, 9 Jun 2025",
+    "url": "https://www.apple.com/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "OSnews, 11 Oct 2025",
+    "url": "https://www.osnews.com/story/143522/liquid-glass-is-cracked-and-usability-suffers-in-ios-26/",
+    "opened": true
+   }
+  ]
+ },
+ "Editorial UI": {
+  "origin_kind": "informal",
+  "year_label": "web practice 1996-2012",
+  "sort_year": 2012,
+  "place": "USA (documented web examples)",
+  "facts": [
+   "Descriptive label for interfaces using magazine conventions: type hierarchy, columns, captions, art-directed images, pacing [1]",
+   "Zeldman (19 Jun 2008) called Jason Santa Maria's redesign, with per-post layout and type, a call to arms for real art direction on the web [2]",
+   "He cites Derek Powazek's {fray} (1996), hand-coded and art directed page by page, as forerunner [2]",
+   "The New York Times' 'Snow Fall' launched 20 Dec 2012: 3.5 million page views and 2.9 million visitors in six days [3]",
+   "Jacky Myint led Snow Fall's initial design; Steve Duenes was graphics director [3]",
+   "Smashing Magazine (Frederick O'Brien, 10 Sep 2021): 'Web technologies are supplemental, not the main event' [4]"
+  ],
+  "key_works": [
+   "{fray}, Derek Powazek (1996)",
+   "Jason Santa Maria's site (2008)",
+   "Snow Fall, The New York Times (2012)",
+   "The Boat, SBS",
+   "The Pudding"
+  ],
+  "uncertain": [
+   "No coiner, manifesto or first use of 'Editorial UI' found; the documented concepts are editorial design and art direction on the web",
+   "2012 is an anchor from Snow Fall, not a birth date",
+   "Its current meaning as a product or marketing UI look (large serif, whitespace) is defined only by trend galleries"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "daisyUI Trends: Editorial design",
+    "url": "https://trends.daisyui.com/trend/editorial-design/",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Zeldman: Art direction on the web, 19 Jun 2008",
+    "url": "https://zeldman.com/2008/06/19/art-direction-on-the-web/",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Source: How We Made Snow Fall, 1 Jan 2013",
+    "url": "https://source.opennews.org/articles/how-we-made-snow-fall/",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Smashing Magazine: Excellent Editorial, 10 Sep 2021",
+    "url": "https://smashingmagazine.com/2021/09/web-design-done-well-excellent-editorial/",
+    "opened": true
+   }
+  ]
+ },
+ "Anti-design": {
+  "origin_kind": "named_later",
+  "year_label": "Italy 1966; digital use by 2017",
+  "sort_year": 1966,
+  "place": "Florence and Pistoia, Italy",
+  "facts": [
+   "Superarchitettura, by Archizoom and Superstudio, opened 4 Dec 1966 at the Jolly 2 gallery, Pistoia [1]; a Modena edition followed in 1967 [2]",
+   "Its manifesto: 'the architecture of superproduction, of superconsumption, of superinduction to consumption' [1]",
+   "Scholar Cat Rossi treats radical design, antidesign and counterdesign as overlapping labels for the same scene [3]",
+   "MoMA's 'Italy: The New Domestic Landscape' (26 May to 11 Sep 1972, curator Emilio Ambasz) gave the 'counter-design approach' four of its eleven environments [4]",
+   "Global Tools, a counter-school, was formed in 1973; Studio Alchimia followed in 1976 [3]",
+   "Digital: Kate Moran (NN/g, 5 Nov 2017) defined antidesign as 'intentionally creating ugly, disorienting, or complex interfaces' and advised most products to avoid it [5]",
+   "Between the two, David Carson's Ray Gun (1990s) is cited as a forerunner of the digital use [6]"
+  ],
+  "key_works": [
+   "Superonda sofa, Archizoom for Poltronova (1966-67)",
+   "Passiflora lamp, Superstudio for Poltronova (1966)",
+   "Safari sofa, Archizoom for Poltronova (designed 1967)",
+   "No-Stop City, Archizoom (1970)",
+   "Bloomberg Businessweek Design 2016 conference site (digital)"
+  ],
+  "uncertain": [
+   "Who coined 'anti-design' is NOT documented in the sources opened",
+   "'Radical' is credited to Germano Celant in a 1972 essay (Antiques and the Arts); his 'Radical Architecture' is in the MoMA catalogue, but Rossi does not say he coined it",
+   "Superonda's date varies: 1966 (Rossi) vs 1967 or 1968 (Centre Pompidou)",
+   "Pompidou says Archizoom was formally founded days after Superarchitettura, others say the group staged it",
+   "No documented lineage links the Italian movement to web antidesign; the shared name suggests a kinship, not a proven one"
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Fondazione Sozzani: Superarchitettura",
+    "url": "https://fondazionesozzani.org/exhibitions/2007/04/superarchitettura/",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Centre Pompidou: Archizoom archive",
+    "url": "https://www.centrepompidou.fr/en/ressources/archive/kM15JKd",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Catharine Rossi: Crafting a Design Counterculture (PDF)",
+    "url": "https://www.research.ucreative.ac.uk/6052/7/Made%20in%20Italy%20-%207.%20Crafting%20a%20Design%20Counterculture%20-%20Cat%20Rossi.pdf",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "MoMA press release, 26 May 1972",
+    "url": "https://www.moma.org/documents/moma_press-release_326797.pdf",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "NN/g: Brutalism and Antidesign",
+    "url": "https://www.nngroup.com/articles/brutalism-antidesign/",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "Built In: Anti-Design",
+    "url": "https://builtin.com/articles/anti-design",
+    "opened": true
+   },
+   {
+    "n": 7,
+    "title": "Antiques and the Arts: Radical Italian Design",
+    "url": "https://antiquesandthearts.com/radical-italian-design-1965-1985/",
+    "opened": true
+   },
+   {
+    "n": 8,
+    "title": "Vitra Design Museum: Safari",
+    "url": "https://collection.design-museum.de/en/collection/item/41985/",
+    "opened": true
+   }
+  ]
+ }
+}

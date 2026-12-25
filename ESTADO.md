@@ -1,0 +1,88 @@
+# Estado
+
+Seis estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+
+**Próximos na fila:** bauhaus e de-stijl. Rótulo informal fica para o fim.
+
+O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não foram conferidos em Safari.
+
+## Design digital e interfaces
+
+| Estilo | Origem | Board | Observação |
+|---|---|---|---|
+| minimalism | nome posterior | falta |  |
+| brutalism | nome posterior | falta |  |
+| neobrutalism | rótulo informal | falta |  |
+| neumorphism | documentada | falta |  |
+| glassmorphism | nome posterior | pronto | Aprovado como modelo. Hero: piano de vidro em 3D; aceita versão melhor |
+| skeuomorphism | nome posterior | pronto | Mesma régua do modelo. Hero: rádio em 3D; aceita versão melhor |
+| flat-design | nome posterior | falta |  |
+| claymorphism | documentada | falta |  |
+| soft-ui | rótulo informal | falta |  |
+| liquid-design | rótulo informal | falta |  |
+| editorial-ui | rótulo informal | falta |  |
+| anti-design | nome posterior | pronto | Hero em colagem própria; aceita versão melhor |
+
+## Estéticas futuristas e tecnológicas
+
+| Estilo | Origem | Board | Observação |
+|---|---|---|---|
+| retrofuturism | nome posterior | falta |  |
+| futurism | documentada | falta |  |
+| cyberpunk | documentada | falta |  |
+| solarpunk | documentada | falta |  |
+| steampunk | documentada | falta |  |
+| y2k | nome posterior | falta |  |
+| frutiger-aero | nome posterior | falta |  |
+| vaporwave | documentada | falta |  |
+| synthwave | nome posterior | falta |  |
+| cyber-minimalism | rótulo informal | falta |  |
+| terminal-cli-aesthetic | rótulo informal | falta |  |
+| hud-fui-design | nome posterior | falta |  |
+| techno-organic | rótulo informal | falta |  |
+
+## Movimentos gráficos e artísticos
+
+| Estilo | Origem | Board | Observação |
+|---|---|---|---|
+| swiss-design | nome posterior | falta |  |
+| bauhaus | documentada | falta |  |
+| constructivism | documentada | falta |  |
+| de-stijl | documentada | falta |  |
+| art-deco | nome posterior | pronto | Hero em 3D, final |
+| art-nouveau | documentada | pronto | Hero de vitral, final |
+| memphis-design | documentada | falta |  |
+| pop-art | documentada | falta |  |
+| postmodernism | nome posterior | falta |  |
+| expressionism | nome posterior | falta |  |
+| abstract-geometric | rótulo informal | pronto | Hero em código, final |
+| maximalism | rótulo informal | falta |  |
+
+## Branding e direção de arte
+
+| Estilo | Origem | Board | Observação |
+|---|---|---|---|
+| quiet-luxury | rótulo informal | falta |  |
+| scandinavian | documentada | falta |  |
+| japandi | nome posterior | falta |  |
+| wabi-sabi | nome posterior | falta |  |
+| organic-modernism | nome posterior | falta |  |
+| industrial | nome posterior | falta |  |
+| deconstructed-design | documentada | falta |  |
+| corporate-memphis | documentada | falta |  |
+| grunge | nome posterior | falta |  |
+| handcrafted | rótulo informal | falta |  |
+| psychedelic | documentada | falta |  |
+| monochromatic | rótulo informal | falta |  |
+
+## Abordagens contemporâneas e híbridas
+
+| Estilo | Origem | Board | Observação |
+|---|---|---|---|
+| swiss-modernism | rótulo informal | falta |  |
+| editorial-minimalism | rótulo informal | falta |  |
+| neo-bauhaus | rótulo informal | falta |  |
+| techno-industrial | rótulo informal | falta |  |
+| neo-skeuomorphism | rótulo informal | falta |  |
+| data-driven-aesthetic | rótulo informal | falta |  |
+| technical-minimalism | rótulo informal | falta |  |

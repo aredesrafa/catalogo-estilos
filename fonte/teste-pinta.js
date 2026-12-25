@@ -1,0 +1,15 @@
+// Confere o rasterizador do HTML que passa sob o vidro (pinta) num canvas fora do navegador, com letterSpacing e sem.
+const {createCanvas,Path2D,DOMMatrix,GlobalFonts,loadImage}=require('@napi-rs/canvas'),{JSDOM}=require('jsdom'),fs=require('fs');
+for(const w of [400,600,700])GlobalFonts.registerFromPath(`${__dirname}/letras/InterTight-${w}.ttf`,'Inter Tight');
+const {S0}=require('../boards/glassmorphism/board.js'),{linha,ic}=require('../boards/base.js');
+const w=new JSDOM(`<div id=r><i id=c></i><img id=im><svg id=g viewBox="0 0 300 96"><path class=ar data-grad="v|rgba(224,48,79,.42)|rgba(47,107,255,.02)" d="${linha(S0)}V96H0Z"/><path class=ln data-grad="h|#e0304f|#7a35d8|#2f6bff" d="${linha(S0)}"/></svg><span id=ico>${ic('gente',20)}</span><p id=t>Concerto<br>para a</p></div>`).window,d=w.document;
+let src=fs.readFileSync(__dirname+'/../boards/glassmorphism/vidro.js','utf8').replace('/* ---------- formas com mola','window._pinta=pinta;/* ----------');
+new Function('window','document','Path2D','DOMMatrix','getComputedStyle',src)(w,d,Path2D,DOMMatrix,null);
+const R={r:[0,0,360,400],c:[20,20,320,46],g:[20,90,320,110],ico:[20,215,20,20],t:[20,250,300,140],im:[260,210,80,60]};
+w.Element.prototype.getBoundingClientRect=function(){const k=this.id||(this.closest('#ico')?'ico':'r'),[x,y,a,b]=R[k];return{left:x,top:y,width:a,height:b}};
+const st=e=>({display:'block',visibility:'visible',opacity:'1',backgroundColor:e.id==='c'?'rgba(20, 24, 50, 0.3)':'rgba(0, 0, 0, 0)',borderTopLeftRadius:e.id==='c'?'23px':e.id==='im'?'14px':'0px',color:'rgb(11, 15, 30)',fontWeight:'700',fontSize:'60px',fontFamily:"'Inter Tight'",letterSpacing:'-2.7px',objectPosition:'50% 50%',fill:e.classList.contains('ar')?'rgb(1, 2, 3)':'none',fillOpacity:'1',stroke:e.classList.contains('ar')?'none':'rgb(11, 15, 30)',strokeOpacity:'1',strokeWidth:e.classList.contains('ln')?'3.4px':'1.9px',vectorEffect:e.classList.contains('ln')?'non-scaling-stroke':'none'});
+(async()=>{const im=d.getElementById('im'),foto=await loadImage(fs.readFileSync(__dirname+'/../boards/glassmorphism/cena.webp'));
+ const linhas=no=>{const i=[...no.parentNode.childNodes].filter(n=>n.nodeType===3).indexOf(no);return[{t:no.textContent,x:20,y:250+i*62,w:200,h:72}]};w.VIDRO.troca({linhas});
+ const out=[];for(const sem of [false,true]){const c=createCanvas(720,800),x=c.getContext('2d');x.fillStyle='#e9d7e6';x.fillRect(0,0,720,800);x.scale(2,2);const px=new Proxy(x,{has:(t,k)=>k==='letterSpacing'?!sem:k in t,get:(t,k)=>{const v=t[k];return k==='drawImage'?(e,...a)=>t.drawImage(foto,...a):typeof v==='function'?v.bind(t):v},set:(t,k,v)=>{if(!(sem&&k==='letterSpacing'))t[k]=v;return true}});
+  Object.defineProperties(im,{complete:{value:true,configurable:true},naturalWidth:{value:foto.width,configurable:true},naturalHeight:{value:foto.height,configurable:true}});w._pinta(px,d.getElementById('r'),0,0,st);out.push(c)}
+ const f=createCanvas(1440,800),x=f.getContext('2d');out.forEach((c,i)=>x.drawImage(c,i*720,0));fs.mkdirSync(__dirname+'/../saida',{recursive:true});fs.writeFileSync(process.argv[2]||__dirname+'/../saida/pinta.png',f.toBuffer('image/png'));console.log('ok')})();

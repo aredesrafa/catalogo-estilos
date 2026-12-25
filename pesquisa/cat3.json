@@ -1,0 +1,707 @@
+{
+ "Swiss Design": {
+  "origin_kind": "named_later",
+  "year_label": "1950s-60s (roots 1910s-20s)",
+  "sort_year": 1950,
+  "place": "Zurich and Basel, Switzerland",
+  "facts": [
+   "First applied graphic design courses taught at arts and crafts schools in Basel and Zurich in 1915; Ernst Keller headed Zurich's graphic design programme 1920-1956 [1].",
+   "Postwar style merges a Zurich School and a Basel School; Armin Hofmann headed the Basel school and built links with Yale [2].",
+   "Hallmarks: typographic grid and sans serif type [2].",
+   "Became known internationally as 'Swiss Style' during the 1950s-60s [1]; also called International Style or International Typographic Style [2].",
+   "Neue Grafik ran 18 trilingual issues 1958-1965, edited by Richard Paul Lohse, Josef Müller-Brockmann, Hans Neuburg and Carlo Vivarelli ('LMNV') [3][1].",
+   "Helvetica (Max Miedinger) and Univers (Adrian Frutiger) both launched in 1957 [1].",
+   "First US 'Swiss Graphic Designers' show: Cincinnati Contemporary Arts Center, 14 Apr-11 May 1958, then toured by AIGA [4]."
+  ],
+  "key_works": [
+   "Josef Müller-Brockmann, Beethoven poster, 1955 (Cooper Hewitt) [5]",
+   "Armin Hofmann, Giselle, Basler Freilichtspiele, 1959 (MoMA) [6]",
+   "Neue Grafik magazine, 1958-1965 [3]",
+   "Helvetica and Univers, 1957 [1]"
+  ],
+  "uncertain": [
+   "No source found says who coined 'Swiss Style' or 'International Typographic Style', or exactly when: do not name a coiner.",
+   "Terms are not always treated as synonyms: some writing reserves 'International Typographic Style' for the 1920s-30s phase (Tschichold etc.) and 'Swiss Style' for the 1950s-60s (seen only via Wikipedia, 'Swiss Style (design)').",
+   "Recent scholarship says the canonical story was largely constructed by the Modernist designers themselves through their own journals and publications [7].",
+   "Curator of the 1958 US show disputes that Swiss design was accepted in the US before the 1960s [4]."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "House of Switzerland: Swiss Style forever",
+    "url": "https://houseofswitzerland.org/swissstories/history/swiss-style-forever-story-graphic-design-tradition",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Swiss National Library: The International style 1950-1970",
+    "url": "https://www.nb.admin.ch/snl/en/home/publications-research/dossiers/swiss-poster/international-style.html",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Lars Müller Publishers: Neue Grafik 1958-1965 (reprint)",
+    "url": "https://www.lars-mueller-publishers.com/neue-grafiknew-graphic-designgraphisme-actuel1958-1965",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Design Observer: The Swiss Grid",
+    "url": "https://designobserver.com/the-swiss-grid/",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Cooper Hewitt: Poster, Beethoven, 1955",
+    "url": "https://collection.cooperhewitt.org/objects/2318803418",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "MoMA: Armin Hofmann, Giselle, 1959",
+    "url": "https://www.moma.org/collection/works/6775",
+    "opened": true
+   },
+   {
+    "n": 7,
+    "title": "Design Issues 37/1 (2021), introduction to Swiss graphic design issue",
+    "url": "https://arbor.bfh.ch/server/api/core/bitstreams/da2fefd4-171c-45ea-b591-a23138a0ddd7/content",
+    "opened": true
+   }
+  ]
+ },
+ "Bauhaus": {
+  "origin_kind": "documented",
+  "year_label": "1919-1933",
+  "sort_year": 1919,
+  "place": "Weimar, Dessau, Berlin, Germany",
+  "facts": [
+   "Founded in Weimar in 1919 by architect Walter Gropius, whose 1919 Proclamation envisioned a craft guild uniting architecture, sculpture and painting [1].",
+   "The name is the school's own from the start (Staatliches Bauhaus in Weimar) [1]; from 1926 officially 'Bauhaus - School of Design' [2].",
+   "In 1923 Gropius turned to mass production, under the slogan 'Art into Industry' [1].",
+   "Moved to Dessau in 1925 [1]; Gropius's building there opened in 1926 [2].",
+   "Directors: Gropius 1919-1928, Hannes Meyer 1928-1930, Mies van der Rohe 1930-1933 [1].",
+   "Dessau school dissolved 30 Sep 1932 after the Nazi win in municipal elections; restarted in a former telephone factory in Berlin-Steglitz in Oct 1932 [3].",
+   "Police and SA sealed the Berlin premises 11 Apr 1933; the staff itself formally dissolved the school 20 Jul 1933 [3]."
+  ],
+  "key_works": [
+   "Marianne Brandt, tea infuser and strainer, c. 1924 [1]",
+   "Marcel Breuer, 'Wassily' armchair, 1925 [1]",
+   "Walter Gropius, Bauhaus Building, Dessau, opened 1926 [2]",
+   "Gropius / Herbert Bayer, book 'Staatliches Bauhaus in Weimar 1919-1923', 1923 [1]",
+   "Mies van der Rohe and Lilly Reich, MR armchair, 1927 [1]"
+  ],
+  "uncertain": [
+   "Bauhaus was a school with shifting programmes (craft/expressionist, industrial, social, architectural), not one style; 'Bauhaus style' is a later simplification (editorial judgement supported by the phase histories, no single quote).",
+   "Met essay dates the Berlin move to 1930; Bauhaus Kooperation gives Oct 1932. Use 1932.",
+   "'Closed by the Nazis' is shorthand: the police sealed it, the faculty voted to dissolve when reopening terms were unacceptable [3]."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "The Met: The Bauhaus, 1919-1933",
+    "url": "https://www.metmuseum.org/essays/the-bauhaus-1919-1933",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Bauhaus Kooperation: Dessau",
+    "url": "https://bauhauskooperation.de/en/knowledge/the-bauhaus/phases/dessau",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Bauhaus Kooperation: Berlin",
+    "url": "https://bauhauskooperation.de/en/knowledge/the-bauhaus/phases/berlin",
+    "opened": true
+   }
+  ]
+ },
+ "Constructivism": {
+  "origin_kind": "documented",
+  "year_label": "c. 1915 / named 1921",
+  "sort_year": 1921,
+  "place": "Moscow, Russia",
+  "facts": [
+   "Tate dates its founding to about 1915 with Vladimir Tatlin and Alexander Rodchenko; Tatlin had seen Picasso's constructions in Paris in 1913 [1].",
+   "First Working Group of Constructivists formed March 1921 at INKhUK, Moscow: Rodchenko, Stepanova, Gan, Medunetsky, Ioganson, Georgii and Vladimir Stenberg [2][3].",
+   "By 1921 Russian artists following Tatlin's ideas called themselves constructivists [1].",
+   "The Stenbergs and Medunetsky showed 61 constructivist works in Moscow, Jan 1922, with catalogue and manifesto [2].",
+   "Aleksei Gan published the book Konstruktivizm in Tver in summer 1922 (70 pages, 2,000 copies) [2].",
+   "1923 manifesto in the magazine Lef defined it as 'purely technical mastery and organisation of materials' [1].",
+   "Rejected painting as an individualist bourgeois form and recast the artist as an engineer of a new society [4]."
+  ],
+  "key_works": [
+   "Tatlin, Monument to the Third International, 1920 [4]",
+   "El Lissitzky, Beat the Whites with the Red Wedge, 1919 [5]",
+   "Rodchenko, Spatial Construction no. 12, c. 1920 [4]",
+   "Aleksei Gan, Konstruktivizm, 1922 [2]",
+   "Rodchenko, Books (Please)! In All Branches of Knowledge, 1924 [6]"
+  ],
+  "uncertain": [
+   "Start date depends on criterion: c. 1915 (Tate), 1917 Revolution (MoMA), 1918-21 (Met, geometric abstraction essay), 1921 for the self-named group.",
+   "Wikipedia says the term first appears in Gabo's Realistic Manifesto (5 Aug 1920); not confirmed in any museum source opened. Safer: self-named in 1921.",
+   "Gabo and Pevsner took a more purely artistic 'constructive' line to the West; distinct from the Moscow utilitarian group.",
+   "'Beat the Whites' is dated 1919 here; other sources use 1920 or 1919-20 (not resolved)."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Tate: Constructivism",
+    "url": "https://www.tate.org.uk/art/art-terms/constructivism",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Monoskop: Constructivism",
+    "url": "https://www.monoskop.org/Constructivism",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Wikipedia: First Working Group of Constructivists (citing Gough 2005)",
+    "url": "https://en.wikipedia.org/wiki/First_Working_Group_of_Constructivists",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "MoMA: Constructivism",
+    "url": "https://www.moma.org/collection/terms/constructivism",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Wikipedia: Constructivism (art)",
+    "url": "https://en.wikipedia.org/wiki/Constructivism_(art)",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "Frye Art Museum: Rodchenko, Books (Please)!",
+    "url": "https://fryemuseum.org/node/2063",
+    "opened": true
+   }
+  ]
+ },
+ "De Stijl": {
+  "origin_kind": "documented",
+  "year_label": "1917-1931/32",
+  "sort_year": 1917,
+  "place": "Netherlands (Delft, then Leiden)",
+  "facts": [
+   "Began as a magazine; first issue October 1917, founded and edited by Theo van Doesburg [1][2].",
+   "The name is Dutch for 'the style' and was the magazine's title; the group is named after it [3][1].",
+   "First-issue cover: woodcut by Vilmos Huszár; texts by Mondrian, van der Leck, Kok and Oud [1].",
+   "Mondrian used 'neo-plasticism' in the magazine's first year; it became the name for the abstract style [3].",
+   "Main figures: van Doesburg, Mondrian, van der Leck, Huszár, Vantongerloo, Rietveld, Oud [3][2].",
+   "Mondrian left in 1923 after van Doesburg introduced diagonals [3].",
+   "90 issues appeared Oct 1917-Jan 1932 [2]."
+  ],
+  "key_works": [
+   "De Stijl magazine no. 1, Oct 1917, cover by Huszár [1]",
+   "Gerrit Rietveld, Red Blue Chair, designed 1918, colour c. 1923 (MoMA) [4]",
+   "Piet Mondrian, compositions in red, yellow, blue and black [1]"
+  ],
+  "uncertain": [
+   "Place of first publication: Delft 1917-18, Leiden only from 1918 to 1921 [2]. The common 'founded in Leiden' is loose.",
+   "The Red Blue Chair was not originally in primary colours: colour came about 1923, five years after the design [4].",
+   "Founder: Cambridge/Monoskop credit van Doesburg; Tate credits Mondrian and van Doesburg jointly.",
+   "End: Tate says van Doesburg kept the magazine going until 1931 (he died that year); last issue Jan 1932."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Cambridge University Library: Celebrating 100 years of De Stijl",
+    "url": "https://languagecollections-blog.lib.cam.ac.uk/2017/10/13/celebrating-100-years-of-de-stijl/",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Monoskop: De Stijl",
+    "url": "https://monoskop.org/De_Stijl",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Tate: De Stijl",
+    "url": "https://www.tate.org.uk/art/art-terms/d/de-stijl",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "MoMA: Rietveld, Red Blue Chair",
+    "url": "https://www.moma.org/collection/works/4044",
+    "opened": true
+   }
+  ]
+ },
+ "Art Deco": {
+  "origin_kind": "named_later",
+  "year_label": "1910s-1930s / named 1960s",
+  "sort_year": 1925,
+  "place": "Paris, France",
+  "facts": [
+   "Focal event: Exposition internationale des arts décoratifs et industriels modernes, Paris, 1925 [1].",
+   "The fair was first planned for about 1915 and delayed by the First World War; over 20 countries took part [2].",
+   "The label came in the 1960s; contemporaries said 'Style Moderne', 'Moderne', 'Jazz Moderne' or 'Zigzag Moderne' [1].",
+   "The term appeared with the 1966 exhibition Les Années 25 at the Musée des Arts Décoratifs, Paris, and in The Times in 1966 [2].",
+   "Bevis Hillier's 1968 book Art Deco of the 20s and 30s popularised it; he calls it the first English book on art deco, 'a despised style' then [2][3].",
+   "Sources: Cubism, Fauvism, Constructivism, De Stijl, late geometric Art Nouveau, African and East Asian art, Mesoamerica, and ancient Egypt after Tutankhamun's tomb was found in 1922 [1].",
+   "High point was the 1920s; by the mid-1930s critics dismissed it as garish and falsely luxurious [1]."
+  ],
+  "key_works": [
+   "Auguste Perret, Théâtre des Champs-Élysées, Paris, 1913 [2]",
+   "Robert Bonfils, woodblock poster for the 1925 Paris exhibition [1]",
+   "René Lalique, 'Ceylan' vase, 1924 [1]",
+   "Chrysler Building, New York, completed 1930 [4]",
+   "Cassandre, Normandie poster, 1935 (V&A) [5]"
+  ],
+  "uncertain": [
+   "Hillier is often credited with coining 'Art Deco'; he popularised it. Uses in 1966 predate his book [2].",
+   "The style predates its namesake fair by more than a decade (1913 theatre is widely considered the first Art Deco building in Paris).",
+   "A single coiner of the 1966 usage was not identified."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "V&A: An introduction to Art Deco",
+    "url": "https://www.vam.ac.uk/articles/an-introduction-to-art-deco",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Dezeen: Art Deco guide (2025)",
+    "url": "https://www.dezeen.com/2025/03/03/art-deco-guide/",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Dezeen: Bevis Hillier interview (2025)",
+    "url": "https://www.dezeen.com/?p=2178206",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Dezeen: A to Z of Art Deco",
+    "url": "https://www.dezeen.com/2025/04/29/a-to-z-art-deco-centenary/",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "V&A Collections: Cassandre, Normandie, 1935",
+    "url": "https://collections.vam.ac.uk/item/O1405126/normandie-poster-cassandre",
+    "opened": true
+   }
+  ]
+ },
+ "Art Nouveau": {
+  "origin_kind": "documented",
+  "year_label": "1880s-1914",
+  "sort_year": 1893,
+  "place": "Brussels and Paris",
+  "facts": [
+   "The term first appeared in the 1880s in the Belgian journal L'Art Moderne, describing Les Vingt, twenty artists seeking reform through art [1][2].",
+   "Dealer Siegfried Bing opened his Paris gallery L'Art Nouveau in December 1895; it popularised movement and name [1].",
+   "Main span: 1880s to the First World War; centres include Brussels, Paris and Munich [1][2].",
+   "The 1900 Paris Exposition Universelle brought it to wide attention [2].",
+   "Whiplash line drew on botanical studies and deep-sea organisms, e.g. Haeckel's Kunstformen der Natur (1899) [1].",
+   "Regional names: Jugendstil (Germany; magazine Jugend, Munich, 1896), Sezessionstil (Austria), Stile Liberty (Italy, after the London shop), Modernista (Spain), Tiffany style (US) [2].",
+   "V&A calls it the first new decorative style of the modern age [2]."
+  ],
+  "key_works": [
+   "Victor Horta, Hôtel Tassel, Brussels, 1893-95 (with Hôtel Van Eetvelde, joint date) [1]",
+   "Toulouse-Lautrec, Aristide Bruant poster, 1893 [2]",
+   "Aubrey Beardsley, J'ai baisé ta bouche Iokanaan, for Wilde's Salomé (1894) [1]",
+   "Henry van de Velde, Tropon poster, 1898 [2]",
+   "Mackintosh and Margaret Macdonald, Hill House, Helensburgh, 1902-04 [1]"
+  ],
+  "uncertain": [
+   "Popular claim that the name comes from Bing's 1895 gallery is incomplete: the Belgian press used it about a decade earlier.",
+   "Exact issue or year of L'Art Moderne not given by V&A or Met (only '1880s').",
+   "The Met gives Hôtel Tassel and Hôtel Van Eetvelde one joint date, 1893-95: do not print a single year for Tassel from this source."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "The Met: Art Nouveau",
+    "url": "https://www.metmuseum.org/en/essays/art-nouveau",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "V&A: Art Nouveau, an international style",
+    "url": "https://www.vam.ac.uk/articles/art-nouveau-an-international-style",
+    "opened": true
+   }
+  ]
+ },
+ "Memphis Design": {
+  "origin_kind": "documented",
+  "year_label": "1980-81 to 1987/88",
+  "sort_year": 1981,
+  "place": "Milan, Italy",
+  "facts": [
+   "In December 1980 Ettore Sottsass met younger architects and designers at his flat in Via San Galdino, Milan, to plan a furniture line [1].",
+   "Name: first 'The New Design', then Memphis, after Bob Dylan's 'Stuck Inside of Mobile with the Memphis Blues Again', played at the first meeting; also Tennessee and ancient Egypt [1][2][3].",
+   "First collection shown 18 September 1981 at Arc '74, Milan, during that year's Furniture Fair [1][2]; 55 objects [2].",
+   "Members included Michele De Lucchi, Nathalie du Pasquier, George Sowden, Martine Bedin, Matteo Thun, Marco Zanini, Aldo Cibic and Barbara Radice [1].",
+   "Plastic laminate came from Abet Laminati, 'the formica of Italy', which Sottsass had already used on furniture before Memphis [4].",
+   "Sottsass left in 1985 [1][2]."
+  ],
+  "key_works": [
+   "Ettore Sottsass, Carlton room divider, 1981 [4]",
+   "Sottsass, Beverly sideboard, 1981 [1][3]",
+   "Martine Bedin, Super lamp, 1981 [1][3]",
+   "Masanori Umeda, Tawaraya boxing-ring bed, 1981 [3]",
+   "Michele De Lucchi, First chair, 1983 [3]"
+  ],
+  "uncertain": [
+   "Exact day of the first meeting conflicts: 11 Dec 1980 (Domus) vs 6 Dec 1980 (Wikipedia citing Fiell 2005) [2][5]. Print 'December 1980'.",
+   "End date conflicts: 1987 (Vitra Design Museum) vs 1988 (Domus; Design Museum biographies).",
+   "Today's 'Memphis' graphic look (squiggles, confetti, 80s pastiche) is a later reading of a furniture and object collective; no opened source dates that extension."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Design Museum, London: Memphis",
+    "url": "https://designmuseum.org/memphis",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Domus: Memphis",
+    "url": "https://domusweb.it/en/movements/memphis.html",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Vitra Design Museum: Memphis, 40 Years of Kitsch and Elegance",
+    "url": "https://design-museum.de/en/exhibitions/detailpages/memphis-40-years-of-kitsch-and-elegance.html",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "NGV: The rise and fall of Milan Memphis",
+    "url": "https://ngv.vic.gov.au/essay/the-rise-and-fall-of-milan-memphis",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Wikipedia: Memphis Group (conflicting date only)",
+    "url": "https://en.wikipedia.org/wiki/Memphis_Group",
+    "opened": true
+   }
+  ]
+ },
+ "Pop Art": {
+  "origin_kind": "documented",
+  "year_label": "mid-1950s to 1960s",
+  "sort_year": 1956,
+  "place": "London, then New York",
+  "facts": [
+   "Began in Britain in the mid-1950s and in the US in the late 1950s, peaking in the 1960s [1].",
+   "Precursor: the Independent Group, meeting at the ICA, London, in the early 1950s to discuss films, advertising and US consumerism [2].",
+   "Early print use: 'the pop art of today', Alison and Peter Smithson, 'But Today We Collect Ads', Ark no. 18, Nov 1956 [3].",
+   "Lawrence Alloway claimed the term 'originated in England by me' for mass communications; his Feb 1958 essay 'The Arts and the Mass Media' says 'mass popular art', never 'Pop Art' [4][5].",
+   "Richard Hamilton defined it in a 1957 letter to the Smithsons: popular, transient, expendable, low cost, mass produced, young, witty, sexy, gimmicky, glamorous, big business [1].",
+   "US Pop returned to representation with hard edges against Abstract Expressionism; British Pop used irony and parody at a distance [1]."
+  ],
+  "key_works": [
+   "Eduardo Paolozzi, I was a Rich Man's Plaything, 1947 (contains the word 'pop') [1][2]",
+   "Andy Warhol, Marilyn Diptych, 1962 [1]",
+   "Roy Lichtenstein, Whaam!, 1963 [1]",
+   "Peter Blake, Tuesday, 1961 [1]"
+  ],
+  "uncertain": [
+   "Coinage is disputed: Alloway's own claim vs John McHale, whose son says he coined it in 1954 in talk with Frank Cordell [4].",
+   "The widespread 'coined by Alloway in 1958' is wrong as a print citation [5].",
+   "In 1956-58 the term meant mass culture itself, not the fine art made from it; the art sense came later."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Tate: Pop art",
+    "url": "https://www.tate.org.uk/art/art-terms/pop-art",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "National Galleries of Scotland: Pop Art",
+    "url": "https://www.nationalgalleries.org/art-and-artists/glossary-terms/pop-art",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Smithsons, But Today We Collect Ads (text)",
+    "url": "https://warholstars.org/articles/But Today We Collect Ads.html",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Wikipedia: Lawrence Alloway",
+    "url": "https://en.wikipedia.org/wiki/Lawrence_Alloway",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Warholstars: Alloway, The Arts and the Mass Media (text and note)",
+    "url": "https://warholstars.org/arts_mass-media_lawrence_alloway.html",
+    "opened": true
+   }
+  ]
+ },
+ "Postmodernism": {
+  "origin_kind": "named_later",
+  "year_label": "c. 1970-1990",
+  "sort_year": 1970,
+  "place": "Basel, then California and New York (graphic design)",
+  "facts": [
+   "V&A frames design postmodernism as about 1970-1990: a 1970s radical fringe that became the look of the 1980s [1].",
+   "The label came through architecture: Charles Jencks, 'The Rise of Post-Modern Architecture' (1975) and the book The Language of Post-Modern Architecture (1977); he considered 'post-modern' evasive and temporary [2].",
+   "Armin Hofmann invited Wolfgang Weingart, aged 27, to teach typography in Basel's new postgraduate programme in 1968 [3].",
+   "April Greiman studied with Hofmann and Weingart in Basel in the early 1970s; Weingart introduced students to what was later called New Wave, an intuitive departure from the grid [4].",
+   "Greiman bought her first Macintosh in 1984; Design Quarterly 133 (Walker Art Center, 1986) was her foldout poster 'Does It Make Sense?' [4].",
+   "Emigre, founded 1984 by Rudy VanderLans and Zuzana Licko, ran 69 issues to 2005 and tested early digital type [5].",
+   "V&A credits post-punk subculture with spreading the style via music video and cutting-edge graphics [1]."
+  ],
+  "key_works": [
+   "Wolfgang Weingart, Kunstkredit Basel posters, 1976-79 [3]",
+   "April Greiman and Jayme Odgers, CalArts poster, 1979 [4]",
+   "April Greiman, Design Quarterly 133, 'Does It Make Sense?', 1986 [4]",
+   "Emigre magazine, 1984-2005 [5]"
+  ],
+  "uncertain": [
+   "AIGA's profile of Weingart uses neither 'New Wave' nor a postmodern label: treat 'postmodern' as a historians' label for him.",
+   "Who coined 'New Wave' for typography is not documented in the sources opened.",
+   "First architectural use: Jencks Foundation credits Joseph Hudnut, 'The Post-Modern House', dated there 1949; often cited elsewhere as 1945 (1949 may be a reprint, not checked).",
+   "Dan Friedman's parallel role (Yale from 1969) seen only via Wikipedia."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "V&A: What is Postmodernism?",
+    "url": "https://www.vam.ac.uk/articles/what-is-postmodernism",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Jencks Foundation: Writing from the Battlefield",
+    "url": "https://jencksfoundation.org/explore/text/writing-from-the-battlefield-charles-jencks-and-the-language-of-post-modern-architecture",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "AIGA: 2013 Medalist Wolfgang Weingart",
+    "url": "https://www.aiga.org/membership-community/aiga-awards/2013-aiga-medalist-wolfgang-weingart",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "AIGA: 1998 Medalist April Greiman (Steven Heller)",
+    "url": "https://www.aiga.org/membership-community/aiga-awards/1998-aiga-medalist-april-greiman",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "MoMA: Emigre Magazine, issues 1-69",
+    "url": "https://www.moma.org/collection/works/101653",
+    "opened": true
+   }
+  ]
+ },
+ "Expressionism": {
+  "origin_kind": "named_later",
+  "year_label": "1905 / named c. 1910-1914",
+  "sort_year": 1905,
+  "place": "Dresden, Munich and Berlin, Germany",
+  "facts": [
+   "Die Brücke, founded 1905 (Kirchner, Heckel, Schmidt-Rottluff, Bleyl; Dresden), is treated as the birth of Expressionism; active to 1913 [1][2].",
+   "Der Blaue Reiter formed in Munich in 1911 around Kandinsky and Franz Marc; dissolved with the First World War [1].",
+   "In April 1911 the Berlin Secession catalogue applied 'Expressionisten' to French painters, mostly of Matisse's circle, not to Germans [3].",
+   "Paul Fechter's 1914 book Der Expressionismus fixed the term on German artists [3].",
+   "Prints were central: they circulated work fast and carried social and political causes [1].",
+   "In cinema: painted, skewed sets, high angles and deep shadows; Caligari (Robert Wiene, 1920) is the emblem [4].",
+   "In architecture: Bruno Taut's Glass Pavilion, Cologne, 1914 [5], and Erich Mendelsohn's Einstein Tower, Potsdam, built 1919-1924, opened 6 Dec 1924 [6]."
+  ],
+  "key_works": [
+   "Die Brücke prints, 1905-1913 [1]",
+   "Bruno Taut, Glass Pavilion, Cologne, 1914 [5]",
+   "Robert Wiene, The Cabinet of Dr. Caligari, 1920 [4]",
+   "Erich Mendelsohn, Einstein Tower, Potsdam, 1919-1924 [6]"
+  ],
+  "uncertain": [
+   "Coinage is contested: Tait's Edinburgh Magazine 1850, J.-A. Hervé's 1901 paintings, Cassirer c. 1910, Matějček 1910 [2][5].",
+   "Die Brücke members did not use the term themselves [2].",
+   "Einstein Tower dates vary: 1921 (structure, Wikipedia) vs built 1919-1924 (its owner AIP).",
+   "BFI notes that Expressionist cinema is slippery to define; many films are only partly so [4]."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "MoMA Learning: Expressionism",
+    "url": "https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/themes/expressionism/",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "1914-1918 Online Encyclopedia: Expressionism",
+    "url": "https://encyclopedia.1914-1918-online.net/article/expressionism/?format=pdf",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Warholstars: history of the term Expressionism",
+    "url": "https://warholstars.org/abstract-expressionism/abstract/expressionism.html",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "BFI: 10 great German expressionist films",
+    "url": "https://www.bfi.org.uk/lists/10-great-german-expressionist-films",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "Wikipedia: Expressionism",
+    "url": "https://en.wikipedia.org/wiki/Expressionism",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "AIP Potsdam: 100 years Einstein Tower",
+    "url": "https://www.aip.de/en/institute/locations/einstein-tower/100-years-einstein-tower/",
+    "opened": true
+   }
+  ]
+ },
+ "Abstract Geometric": {
+  "origin_kind": "informal",
+  "year_label": "roots 1915-1959",
+  "sort_year": 1915,
+  "place": "Petrograd; Paris; Basel; São Paulo; Rio de Janeiro",
+  "facts": [
+   "Suprematism: Malevich first showed Black Square at the 0.10 exhibition in December 1915; he had used the square in a 1913 stage curtain design [1].",
+   "Alfred Barr's 1936 chart for MoMA's Cubism and Abstract Art split abstraction into 'geometrical' and 'non-geometrical' [2].",
+   "Theo van Doesburg introduced 'concrete art' in a 1930 manifesto in the only issue of Art Concret; Max Bill organised its first international show in Basel in 1944 [3].",
+   "Grupo Ruptura launched its exhibition and manifesto on 9 December 1952 at the Museu de Arte Moderna de São Paulo; seven artists, including Waldemar Cordeiro, Geraldo de Barros and Luiz Sacilotto; the show lasted twelve days [4][5].",
+   "Neoconcrete Manifesto published 22 March 1959 in the Jornal do Brasil Sunday supplement; signed by Gullar, Amílcar de Castro, Weissmann, Lygia Clark, Lygia Pape, Reynaldo Jardim and Theon Spanudis [6].",
+   "1st Neoconcrete Exhibition: MAM Rio, 19 March-19 April 1959 [6]; Hélio Oiticica joined in 1960 [7].",
+   "Bridge to design: Alexandre Wollner's poster for the IV São Paulo Biennial, 1957, sits in a museum collection of Brazilian constructive art [8]."
+  ],
+  "key_works": [
+   "Kazimir Malevich, Black Square, 1915 [1]",
+   "Theo van Doesburg, Art Concret, 1930 [3]",
+   "Manifesto Ruptura, 1952 [5]",
+   "Alexandre Wollner, IV Bienal de São Paulo poster, 1957 [8]",
+   "Lygia Pape, Book of Creation, 1959-60 (MoMA) [9]"
+  ],
+  "uncertain": [
+   "'Abstract Geometric' as a named design style has no founding date, group or manifesto: it is a descriptive catalogue label. The art-historical term is 'geometric abstraction', whose coiner was not found.",
+   "Oiticica did not sign the 1959 manifesto. Tate's page lists Sergio de Camargo as a signatory; the manifesto facsimile does not: trust the facsimile.",
+   "MoMA's glossary wording pairs Grupo Frente/Ruptura with São Paulo/Rio in the wrong order: Ruptura was São Paulo, Frente was Rio.",
+   "The manifesto appeared three days after the exhibition opened."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Tate: Five ways to look at Malevich's Black Square",
+    "url": "https://tate.org.uk/art/artists/kazimir-malevich-1561/five-ways-look-malevichs-black-square",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "MoMA: Barr's chart, Cubism and Abstract Art, 1936",
+    "url": "https://www.moma.org/interactives/exhibitions/2000/madm/start/01_03/sidebox.html",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Tate: Concrete art",
+    "url": "https://www.tate.org.uk/art/art-terms/c/concrete-art",
+    "opened": true
+   },
+   {
+    "n": 4,
+    "title": "Tate: Grupo Ruptura",
+    "url": "https://www.tate.org.uk/art/art-terms/g/grupo-ruptura",
+    "opened": true
+   },
+   {
+    "n": 5,
+    "title": "MAM São Paulo: Rupture and the group",
+    "url": "https://mam.org.br/en/exhibition/rupture-and-the-group/",
+    "opened": true
+   },
+   {
+    "n": 6,
+    "title": "UAL: Neoconcrete facsimile and study",
+    "url": "https://ualresearchonline.arts.ac.uk/id/eprint/17800/1/facsimile_neoconcrete_lowres2-1%20copy.pdf",
+    "opened": true
+   },
+   {
+    "n": 7,
+    "title": "Tate: Neo-concrete",
+    "url": "https://www.tate.org.uk/art/art-terms/n/neo-concrete",
+    "opened": true
+   },
+   {
+    "n": 8,
+    "title": "MFAH via Google Arts & Culture: Cartaz da IV Bienal",
+    "url": "https://artsandculture.google.com/asset/cartaz-da-iv-bienal-de-são-paulo/wQHFy27XAz0dCQ",
+    "opened": true
+   },
+   {
+    "n": 9,
+    "title": "MoMA: Neo-concrete art",
+    "url": "https://www.moma.org/collection/terms/neo-concrete-art",
+    "opened": true
+   }
+  ]
+ },
+ "Maximalism": {
+  "origin_kind": "informal",
+  "year_label": "no founding date (label in art criticism by 1983)",
+  "sort_year": 1983,
+  "place": "No single origin; US art criticism",
+  "facts": [
+   "No founding group, manifesto or date found; defined by opposition to minimalism ('more is more') [1].",
+   "Critic Robert Pincus-Witten published Entries (Maximalism): Art at the Turn of the Decade in 1983 and Postminimalism into Maximalism: American Art 1966-1986 in 1987 [2].",
+   "He applied it to Neo-expressionist painters such as Julian Schnabel and David Salle [1].",
+   "Design touchstone: Robert Venturi, author of Complexity and Contradiction in Architecture (1966); his 'Less is a bore' answers Modernist restraint [3].",
+   "Pattern and Decoration, New York, mid-1970s, embraced ornament and craft against conceptual and minimalist art [3].",
+   "Museum framing: 'Less Is a Bore: Maximalist Art & Design', ICA Boston, 26 Jun-22 Sep 2019, curated by Jenelle Porter, 40+ artists, works from 1969 on, with Pattern and Decoration as its starting point [3]."
+  ],
+  "key_works": [
+   "Robert Venturi, Complexity and Contradiction in Architecture, 1966 [3]",
+   "Pattern and Decoration movement, mid-1970s [3]",
+   "Robert Pincus-Witten, Entries (Maximalism), 1983 [2]",
+   "Less Is a Bore, ICA Boston, 2019 [3]"
+  ],
+  "uncertain": [
+   "Not documented as a graphic design movement: it is a retrospective umbrella, and no origin for the graphic design usage was found.",
+   "The word is older in other fields: used for Russian composers by 1965 (Martin Cooper), and discussed in literature in the 1980s-90s [1]. So Pincus-Witten did not invent the word.",
+   "Venturi is a precursor: the opened sources do not show him using 'maximalism'.",
+   "Victorian, Baroque or Rococo ancestry is a common claim but was not sourced here: present as affinity, not origin."
+  ],
+  "sources": [
+   {
+    "n": 1,
+    "title": "Wikipedia: Maximalism",
+    "url": "https://en.wikipedia.org/wiki/Maximalism",
+    "opened": true
+   },
+   {
+    "n": 2,
+    "title": "Dictionary of Art Historians: Pincus-Witten",
+    "url": "https://arthistorians.info/?p=2083",
+    "opened": true
+   },
+   {
+    "n": 3,
+    "title": "Metropolis: Maximalist art and design at ICA Boston (2019)",
+    "url": "https://metropolismag.com/viewpoints/maximalist-art-design-exhibition-ica-boston/",
+    "opened": true
+   }
+  ]
+ }
+}

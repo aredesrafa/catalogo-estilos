@@ -1,0 +1,12 @@
+Referências do board Skeuomorphism. Nenhum código foi copiado: as peças foram modeladas em 3D para este catálogo (cenas/aparelho-pecas.py e aparelho-mesa.py).
+
+Ambient CSS, de Ramakrishnan Veeraragavan (MIT): uma lâmpada para tudo, botão de saia preta, anel de pontos.
+https://github.com/kikkupico/ambientcss
+Bevel, de Hitesh Bandhu (MIT): teclas presas, contador, painel de palhetas, recibo.
+https://github.com/hiteshbandhu/bevel
+Analog UI, do TechSquidTV (MIT): mostrador de ponteiro e parafusos.
+https://github.com/TechSquidTV/Analog-UI
+Fader UI, de Romain Bourdain (MIT): leitura do volume.
+https://github.com/romainbourdain/fader-ui
+
+Letras: Geist e Doto, ambas sob a SIL Open Font License, servidas pelo Google Fonts.

@@ -1,0 +1,12 @@
+Referências do board Art Nouveau. Nenhuma foto, código ou desenho foi copiado: vitral, objetos, linhas e chapas de vidro foram feitos para este catálogo.
+
+Entrada do metrô de Paris, de Hector Guimard, foto de Allan T. Kohl, 1990, coleção Art Images for College Teaching, Universidade de Michigan (CC0): linha estrutural.
+https://quod.lib.umich.edu/a/aict/x-rma177/rma177
+Louis Comfort Tiffany, ensaio do The Met (só estudo): cor dentro do vidro.
+https://www.metmuseum.org/essays/louis-comfort-tiffany-1848-1933
+Lightwell, de Aventurine Atalanta (MIT): vidro, chumbo e luz em camadas separadas.
+https://github.com/AventurineDream/lightwell
+SolarUI, de Emir Ertörer (MIT): interface com contorno contínuo e plantas que crescem.
+https://github.com/EmirErtorer/SolarUI.koplugin
+
+Letras: Amarante e Overlock, sob a SIL Open Font License, servidas pelo Google Fonts.
