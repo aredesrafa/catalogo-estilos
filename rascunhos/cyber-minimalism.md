@@ -1,0 +1,4 @@
+# Oitava / Som em estado puro
+Regra: todo elemento só acende quando carrega informação. Uma cor (azul gelo #81a8ff), superfícies carbono #090a0d, #15171b, #272b35, branco #f5f7fa, texto secundário #a8afbd. Geist e IBM Plex Mono. Espaço vazio é tão importante quanto a luz.
+Hero: grande abertura ótica virtual flutuando em preto quase absoluto, anel de partículas ou linhas finíssimas com luz azul-gelo apenas em um arco; sem planeta, cidade, metal realista, marca ou texto. O anel evoca frequência não objeto físico.
+Player: dial angular em SVG, anel de 120 microtraços (cada minuto), ponteiro móvel e zona de arraste. Range visível e botões garantem teclado, sem som. Dashboard com curva limpa e escala de amostra, não painel de ficção. Contato: formulário em linhas de luz com resumo. Admin: uma coluna de conteúdo, trilho de status e resumo de plano. Website monocromático com tipografia pequena e grande contraste de escala.
