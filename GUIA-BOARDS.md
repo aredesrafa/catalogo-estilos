@@ -57,6 +57,11 @@ O que se mantém: as cinco peças, o conteúdo da Rádio Oitava, os ids dos camp
 - `boards/de-stijl/`: a posição das linhas são duas variáveis de CSS (`--f` e `--vol`), e cada plano se mede por elas. A letra (`letra()` em `board.js`) é uma malha de 5 por 5 com traço fixo e miolo elástico: enche qualquer plano sem engordar.
 - Objetos e heros em Blender: `cenas/solidos.py` traz tinta esmaltada, gesso, blocos com quina, luz e câmera. `bauhaus-blocos.py` e `stijl-casa.py` usam. Etapas do Bauhaus em `cenas/passos-bauhaus.js`; as do De Stijl são os modos `passo0` a `passo2` e o próprio hero, cortados em 1200 x 750.
 
+### Móvel de laminado (Memphis Design)
+- `cenas/memphis-totem.py` faz o hero e as peças do player com o mesmo objeto. No player a câmera olha de frente e o quadro é deslocado: as faces da frente ficam retas, e a estampa entra por cima em CSS (`mix-blend-mode:multiply`), já com a sombra da foto. As peças móveis saem recortadas por `memphis-pecas.js`, com a posição em `pecas.json`.
+- Estampas próprias em `cenas/memphis-estampas.js`, em azulejo que emenda: servem ao CSS e ao Blender.
+- `--pele` guarda a estampa da estação e reveste o board inteiro. `.b` é o bloco em CSS, com topo e lado feitos por `skew`.
+
 ### Vidro (modelo do Glassmorphism, adaptado do Glasswork, MIT)
 - `vidro.js`: um WebGL2 para todas as peças, uma passada por elemento com `data-v`: `claro` (2,2 px), `barra` (9 px), `leite` (26 px). Números em `MAT`. Lê posição de caixa e palco a cada quadro.
 - O fundo decide: poucas formas grandes, arestas nítidas, cor limpa (`cenas/petalas.py`). Vidro dentro de vidro, não. Força da borda perto de 0,6.
@@ -136,7 +141,7 @@ Ponto de partida, a confirmar na pesquisa de cada estilo. Se não houver foto co
 | de-stijl | recriação | feito: maquete de casa com planos que passam uns dos outros |
 | art-deco | foto | saguão, fachada ou luminária dos anos 1920 e 1930 |
 | art-nouveau | foto | escadaria, ferragem ou vitral em licença aberta |
-| memphis-design | ilustração | laminado, estampa e forma totêmica; móveis têm direitos |
+| memphis-design | recriação | móvel próprio de laminado, em 3D; as peças e estampas do grupo têm direitos |
 | pop-art | ilustração | retícula e cor chapada próprias; as obras têm direitos |
 | postmodernism | foto | fachada pós-moderna em licença aberta |
 | expressionism | foto | gravura ou pintura em domínio público |

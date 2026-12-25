@@ -50,10 +50,10 @@ e:'Um vitral de íris, desenhado para este catálogo. A linha de chumbo separa a
 {n:'Memphis Design',y:'Dezembro de 1980 a 1987',ys:1981,o:'Milão',k:'doc',
 d:'O mau gosto promovido a método: laminado, estampa e forma totêmica.',
 h:'Em dezembro de 1980, Ettore Sottsass reuniu jovens designers em seu apartamento em Milão. O nome veio de uma música de Bob Dylan que tocava no encontro. A primeira coleção estreou em 18 de setembro de 1981, com 55 objetos. Sottsass saiu em 1985, e o fim é datado de 1987 ou 1988. Era um coletivo de móveis e objetos: o Memphis gráfico de rabiscos e confetes é leitura posterior.',
-ax:['Pesada e desalinhada, letra por letra','Rosa, turquesa, amarelo, com preto e branco','Totem, rabisco, semicírculo, triângulo','Laminado plástico, estampa densa','Empilhamento instável, assimetria alegre'],
+ax:['Pesada e larga, como um bloco','Rosa, turquesa, amarelo, com preto e branco','Totem, rabisco, semicírculo, triângulo','Laminado plástico, estampa densa','Empilhamento instável, assimetria alegre'],
 u:'Varejo jovem, festas, educação, edições limitadas.',a:'Estampa atrás de texto destrói a leitura. Separe zona de padrão e zona de informação.',
 v:['Ettore Sottsass, estante Carlton (1981)','Martine Bedin, luminária Super (1981)','Michele De Lucchi, cadeira First (1983)'],
-e:'O rádio é um totem de peças que não combinam. A estampa fica no objeto, longe do texto.',s:[1,2,3,4]},
+e:'O rádio é um móvel de peças que não combinam, uma cor de laminado para cada. A estampa fica no objeto, longe do texto.',s:[1,2,3,4]},
 
 {n:'Pop Art',y:'Meados dos anos 1950',ys:1956,o:'Londres, depois Nova York',k:'doc',
 d:'A cultura de massa como tema e como técnica.',
