@@ -1,0 +1,6 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ const s=q('[data-tension]');q('[data-tension-reset]').click();const before=qq('[data-key]').map(e=>e.getAttribute('d')),cut=q('[data-cut="5"]').getAttribute('d');ok('neutralizar',q('[data-tension-value]').textContent==='0%'&&before.every(d=>d.includes('L')));
+ s.value=100;ev(s,'input');ok('deformação real das teclas',qq('[data-key]').every((e,i)=>e.getAttribute('d')!==before[i])&&q('[data-cut="5"]').getAttribute('d')!==cut&&q('[data-city]').getAttribute('transform')==='translate(-10 0) skewX(13)'&&q('[data-tension-value]').textContent==='100%');
+ q('[data-tension-reset]').click();ok('perspectiva recomposta',qq('[data-key]').every((e,i)=>e.getAttribute('d')===before[i]));const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-tension-value]').textContent==='0%');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};
