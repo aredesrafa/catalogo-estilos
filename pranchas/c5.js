@@ -40,15 +40,7 @@ S['techno-industrial']=P=>{const O='#41d7e4',K='#1c242c',G='#e9eef0',M=(x,y,s,o)
  n(58,i=>r(24+i*6.4,790,[1.6,4,2.4,3.2][(i*7+(i>>2))%4],92,K))+M(24,910,'OIT-058-2300-SAB',{s:23,ls:3})+t(776,868,'SÁB 23H',{f:'Chakra Petch',s:112,w:900,c:K,a:'e',ls:-2})+M(776,910,'JANELA DE OPERAÇÃO 23:00 A 07:00',{a:'e',s:21})+
  reg(50,956)+reg(750,956)+l(84,956,716,956,K,2)+n(41,i=>l(84+i*15.8,956,84+i*15.8,i%5?948:940,K,2))+M(400,984,'PEÇA 58 DE 58',{a:'m',s:18})};
 
-S['technical-minimalism']=P=>{const K='#22252a',G='#7b8089',O='#ff5a1f',M=(x,y,s,o)=>t(x,y,s,{f:'IBM Plex Mono',fb:'monospace',s:17,c:G,...o});
- const dim=(x,y,X,Y,s)=>l(x,y,X,Y,G,1.2)+(x===X?l(x-6,y,x+6,y,G,1.2)+l(x-6,Y,x+6,Y,G,1.2)+M(x-10,(y+Y)/2,s,{a:'m',transform:`rotate(-90 ${x-10} ${(y+Y)/2})`}):l(x,y-6,x,y+6,G,1.2)+l(X,y-6,X,y+6,G,1.2)+r((x+X)/2-34,y-12,68,24,'#eceeef')+M((x+X)/2,y+6,s,{a:'m'}));
- return `<defs>${sh(P+'s',[[0,2,2,'#5f656e',.35],[0,16,18,'#5f656e',.2]],.3)}${sh(P+'b',[[0,3,3,'#5f656e',.5]],.6)}</defs>`+r(0,0,800,1000,'#eceeef')+
- dim(150,96,650,96,'500')+dim(104,140,104,700,'560')+
- r(150,140,500,560,'#fafbfb',{rx:22,filter:`url(#${P}s)`})+n(13,i=>n(13,j=>c(202+i*17,192+j*17,4,K)))+
- r(446,184,156,104,'#d3d8cf',{rx:6})+t(590,254,'105.8',{f:'IBM Plex Mono',fb:'monospace',s:46,w:500,c:K,a:'e',ls:-2})+M(460,208,'fm',{s:16,c:K})+
- c(524,376,46,'#fafbfb',{filter:`url(#${P}b)`,stroke:'#d7dade','stroke-width':1.5})+mv('tune',524,376,0,r(522.5,334,3,20,O))+M(524,446,'sintonia',{a:'m',s:16})+
- n(4,i=>r(194+i*106,500,88,88,i===3?O:i===0?K:'#e5e8ea',{rx:10,filter:`url(#${P}b)`}))+play(660-425,544,22,'#fafbfb')+r(330,532,6,24,K)+r(342,532,6,24,K)+p('M438 532h24v24h-24Z',K)+c(556,544,9,'#fafbfb')+['tocar','pausar','parar','gravar'].map((s,i)=>M(238+i*106,618,s,{a:'m',s:16,c:K})).join('')+
- t(194,668,'oitava',{s:25,w:600,c:K,ls:-.5})+M(606,667,'mod. 58',{a:'e',s:16})+
- p('M524 376L700 330V240',undefined,{stroke:O,'stroke-width':1.4})+c(524,376,4,O)+M(700,228,'passo 0,1',{a:'m',c:'#c23c0a'})+
- t(150,800,'Concerto para a madrugada',{s:31,w:500,c:K,ls:-.6})+t(150,840,'Sábado, 23h',{s:31,w:500,c:G,ls:-.6})+l(150,884,650,884,'#c5c9ce',1.2)+[['alimentação','4 × AA'],['peso','620 g']].map(([a,b],i)=>M(150,914+i*30,a)+M(650,914+i*30,b,{a:'e',c:K})).join('')};
+S['technical-minimalism']=P=>{const K='#20282b',G='#53625f',O='#176b61',W='#f6f8f7',M=(x,y,s,o={})=>t(x,y,s,{f:'IBM Plex Mono',fb:'monospace',s:20,c:G,...o});
+ const x=v=>65+670*v/120;
+ return r(0,0,800,1000,W)+c(83,82,25,'none',{stroke:K,'stroke-width':3})+c(83,82,12,'none',{stroke:K,'stroke-width':2})+l(49,82,117,82,O,2)+l(83,48,83,116,O,2)+c(83,82,5,O)+t(130,93,'OITAVA',{s:35,w:700,c:K})+M(735,88,'105.8 FM',{a:'e'})+l(65,125,735,125,G,1.3)+M(65,203,'PROGRAMA 08 / SÁBADO',{s:24})+t(65,280,'Concerto para',{s:62,w:700,c:K,ls:-2})+t(65,345,'a madrugada.',{s:62,w:700,c:K,ls:-2})+M(65,426,'HORÁRIO DO PROGRAMA',{s:21})+M(65,530,'23h41',{s:115,c:K,ls:-5})+M(735,530,'41 min',{a:'e',s:26,c:O})+r(65,591,670,175,'#fff',{stroke:'#cbd5d1','stroke-width':2})+l(82,656,718,656,G,1.4)+n(25,i=>{const a=82+i*636/24;return l(a,656,a,i%6===0?689:674,G,i%6===0?2:1)})+n(5,i=>M(82+i*636/4,730,String(i*30),{a:i===0?'s':i===4?'e':'m',s:20}))+l(82+636*41/120,618,82+636*41/120,699,O,4)+c(82+636*41/120,656,6,O)+M(65,802,'0–120 min',{s:23})+M(735,802,'5 min / marca',{a:'e',s:20,c:O})+l(65,853,735,853,G,1)+r(65,890,198,62,O)+M(164,929,'120 min',{a:'m',c:'#fff',s:20})+r(278,890,198,62,W,{stroke:G,'stroke-width':1})+M(377,929,'30 min',{a:'m',s:20})+r(491,890,244,62,W,{stroke:G,'stroke-width':1})+M(613,929,'10 min',{a:'m',s:20})};
 module.exports=S;
