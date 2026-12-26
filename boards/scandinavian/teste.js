@@ -1,0 +1,5 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ const a=q('[data-lamp-angle]'),initial=q('[data-beam]').getAttribute('d');a.value=30;ev(a,'input');ok('feixe geométrico dirigido',q('[data-beam]').getAttribute('d')!==initial&&q('[data-lamp-head]').getAttribute('transform')==='rotate(-30 220 69)'&&Number(q('[data-coverage]').textContent.replace('%',''))>70);q('[data-lamp-toggle]').click();ok('desliga luz',q('[data-beam]').getAttribute('visibility')==='hidden'&&q('[data-coverage]').textContent==='0%');q('[data-lamp-reset]').click();ok('centraliza',q('[data-angle-value]').textContent==='0°'&&q('[data-beam]').getAttribute('visibility')==='visible');
+ const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-angle-value]').textContent==='0°');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};
