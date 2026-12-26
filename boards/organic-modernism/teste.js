@@ -1,0 +1,5 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ const s=q('[data-curve]'),before=q('[data-shell]').getAttribute('d');s.value=100;ev(s,'input');const d=q('[data-shell]').getAttribute('d');ok('curva contínua real',d!==before&&d===q('[data-cushion]').getAttribute('d')&&d==='M55 23C105 82 155 153 210 153C265 153 320 122 360 107'&&q('[data-curve-value]').textContent==='100%');q('[data-guides-toggle]').click();ok('guias independentes',q('[data-guides]').getAttribute('visibility')==='hidden'&&q('[data-shell]').getAttribute('d')===d);q('[data-curve-reset]').click();ok('repor',q('[data-curve-value]').textContent==='55%'&&q('[data-guides]').getAttribute('visibility')==='visible');
+ const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-curve-value]').textContent==='55%');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};
