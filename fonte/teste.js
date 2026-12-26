@@ -35,9 +35,17 @@ const $ = s => w.document.querySelector(s), $$ = s => [...w.document.querySelect
     $('#q').value = q; $('#q').dispatchEvent(new w.Event('input'));
     console.log(q, $$('#parede li').length, $$('#parede li span').slice(0, 4).map(e => e.textContent).join(', '));
   }
-  $('#q').value = ''; $('[data-ordem=data]').click();
-  console.log($$('#parede h2').map(h => h.textContent + ':' + h.nextSibling.textContent).join(' | '), $$('#parede li').length);
+  $('#q').value = ''; $('#ordem').value = 'data'; $('#ordem').dispatchEvent(new w.Event('change'));
+  console.log($$('#parede h2').map(h => h.textContent + ':' + h.closest('header').querySelector('.faixa-total').textContent).join(' | '), $$('#parede li').length);
   $('#origem').value = 'doc'; $('#origem').dispatchEvent(new w.Event('change')); console.log('doc', $$('#parede li').length);
+  $('#limpar').click();
+  $('[data-categoria="0"]').click();
+  if ($$('#parede li').length !== estilos.filter(x=>x.c===0).length || $$('#parede .faixa').length!==1) ruins.push('filtro de categoria');
+  $('[data-vista="lista"]').click();
+  if (!$('#parede').classList.contains('modo-lista')) ruins.push('modo lista');
+  $('#limpar').click();
+  if ($$('#parede li').length !== 54) ruins.push('limpar filtros');
+  $('[data-vista="grade"]').click();
   $('#fita').dispatchEvent(new w.KeyboardEvent('keydown', {key: 'Home', bubbles: true})); await z(40); console.log('home', w.location.hash);
   console.log('ERROS', err.slice(0, 3)); process.exit(faltam || ruins.length || err.length ? 1 : 0);
 })();
