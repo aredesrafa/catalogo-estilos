@@ -1,0 +1,3 @@
+Sistema de grade adaptável, composição vetorial, identidade fictícia, interfaces, etapas e fotografia arquitetônica original gerada para estudo. Sem áudio, sem reprodução de edifício, interface, marca ou obra identificável.
+SBB Lyne https://digital.sbb.ch/en/design-system/lyne/design-tokens/layout/ ; Swiss Federal Chancellery https://www.opensource.admin.ch/en/softwares/2odubf/ ; Grilli Type https://www.grillitype.com/about e https://www.grillitype.com/typeface/gt-america ; Museum für Gestaltung Zürich https://museum-gestaltung.ch/en/article/corporate-diversity-swiss-graphics-and-advertising-geigy-1940-1970 . Referências consultadas, nenhum código/arquivo copiado.
+Inter Tight 800, Geist 400/700 e IBM Plex Mono 400 TTF OFL 1.1, acervo fonte/letras e LICENCAS.md.

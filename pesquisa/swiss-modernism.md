@@ -1,0 +1,8 @@
+# Swiss Modernism | pesquisa
+Neste catálogo, Swiss Modernism é uma abordagem contemporânea derivada do Estilo Tipográfico Internacional, não um movimento independente com origem ou manifesto distintos. O Swiss Design histórico está em outro board; aqui interessam a continuidade das regras em design systems, responsividade, tipografia e um sistema capaz de se adaptar sem perder identidade.
+- [SBB Lyne, Layout](https://digital.sbb.ch/en/design-system/lyne/design-tokens/layout/): documentação atual de tokens de grid com 4, 8, 12 e 16 colunas e gutters por breakpoint. O estudo trabalha com 4, 8 e 12, sem reproduzir tamanhos exatos, layout ou marca.
+- [Federal Chancellery, Design System (Swiss Administration)](https://www.opensource.admin.ch/en/softwares/2odubf/): elementos, layouts, CSS e biblioteca para consistência de serviços digitais federais.
+- [Grilli Type, About](https://www.grillitype.com/about): ponto de vista contemporâneo sobre a tradição suíça como modo de pensar, não estilo a ser preservado ou imitado.
+- [Grilli Type, GT America](https://www.grillitype.com/typeface/gt-america): espécimes com escalas, pesos e larguras, composição disciplinada com contraste; fonte não usada nem imagens reproduzidas.
+- [Museum für Gestaltung Zürich, Corporate Diversity](https://museum-gestaltung.ch/en/article/corporate-diversity-swiss-graphics-and-advertising-geigy-1940-1970): antecedente histórico de sistemas gráficos corporativos, sem duplicar o foco do Swiss Design histórico.
+Imagens e interfaces de referência consultadas, não reproduzidas. Sem reutilizar código, logotipos ou fontes proprietárias.
