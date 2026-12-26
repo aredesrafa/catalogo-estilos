@@ -15,9 +15,9 @@ S['editorial-minimalism']=P=>{const F='Newsreader',K='#272b23';
  t(64,214,'nº 58',{f:'Inter Tight',s:19,c:'#6a665f'})+t(232,746,'Natureza-morta com sinal fraco',{f:'Inter Tight',s:19,c:'#6a665f'})+
  t(62,858,'Concerto para',{f:F,fb:'serif',s:92,c:K,ls:-2})+t(62,940,'a madrugada',{f:F,fb:'serif',s:92,i:1,c:K,ls:-2})+t(736,940,'Sábado, 23h',{f:'Inter Tight',s:21,c:K,a:'e'})};
 
-S['neo-bauhaus']=P=>{const C=['#ff5c4d','#3d2bff','#c9b8ff','#ffb81f','#12c9a0','#17132b','#fff3e6'],k=200;
+S['neo-bauhaus']=P=>{const C=['#e54b33','#1747af','#f5f2eb','#f7c745','#1747af','#242b35','#f5f2eb'],k=200;
  const G=(id,a,b,x=1,y=1)=>lg(P+id,[[0,a],[1,b]],x,y);
- return `<defs>${G('a','#ff5c4d','#ffb81f')}${G('b','#3d2bff','#c9b8ff')}${G('c','#12c9a0','#3d2bff')}${G('d','#c9b8ff','#ff5c4d',0,1)}<filter id="${P}n" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .05 0 0 0 0 .03 0 0 0 0 .15 0 0 0 .9 -.36"/></filter></defs>`+r(0,0,800,1000,C[6])+
+ return `<defs>${G('a','#e54b33','#f7c745')}${G('b','#1747af','#f5f2eb')}${G('c','#1747af','#1747af')}${G('d','#f5f2eb','#e54b33',0,1)}<filter id="${P}n" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .05 0 0 0 0 .03 0 0 0 0 .15 0 0 0 .9 -.36"/></filter></defs>`+r(0,0,800,1000,C[6])+
  r(0,0,200,200,C[5])+c(100,100,100,`url(#${P}a)`)+r(200,0,400,200,C[2])+p('M200 200A200 200 0 0 1 600 200Z',`url(#${P}b)`)+r(600,0,200,200,C[3])+p('M600 200L800 0V200Z',C[5])+
  r(0,200,400,400,C[0])+mv('spin',200,400,0,p('M200 200A200 200 0 0 1 200 600Z',`url(#${P}d)`),p('M200 200A200 200 0 0 0 200 600Z',C[5]),c(200,400,70,C[6]))+
  r(400,200,200,200,C[4])+p('M400 200A200 200 0 0 1 600 400H400Z',C[6])+r(600,200,200,400,C[1])+c(700,300,100,`url(#${P}c)`)+c(700,500,100,C[2])+c(700,500,46,C[1])+
