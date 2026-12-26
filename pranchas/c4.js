@@ -47,7 +47,7 @@ S['grunge']=P=>{const K='#171714',X=rnd(77),EL='Special Elite';
  [[-10,40,190,46,-24],[650,30,190,46,30]].map(([x,y,w,h,a])=>r(x,y,w,h,'#e6dcb6',{opacity:.72,transform:`rotate(${a} ${x+w/2} ${y+h/2})`})).join('')+
  t(560,60,'nao ajuste o volume',{f:EL,s:21,c:K,transform:'rotate(3 560 60)'})+r(0,0,800,1000,'#fff',{filter:`url(#${P}m)`,opacity:.55})+r(0,0,800,1000,'#fff',{filter:`url(#${P}k)`,opacity:.5})};
 
-S['handcrafted']=P=>{const K='#22302b',C='#e9d8b4',R='#c0432a',X=rnd(50),LS='Londrina Solid';
+S['handcrafted']=P=>{const K='#263f35',C='#ebd9b6',R='#b64e31',X=rnd(50),LS='Londrina Solid';
  const cuts=(x,y,w,h,m,k,a=0)=>n(m,()=>{const X0=x+X()*w,Y0=y+X()*h,L=14+X()*26,b=a+X()*24-12;const[A,B]=pol(X0,Y0,L,b),[D,E]=pol(X0,Y0,L*.5,b+9);return p(`M${X0.toFixed(0)} ${Y0.toFixed(0)}Q${D} ${E} ${A} ${B}Q${pol(X0,Y0,L*.5,b-7).join(' ')} ${X0.toFixed(0)} ${Y0.toFixed(0)}Z`,k)});
  return `<defs>${noise(P+'n','.5',3,[.45,.33,.18],3,'0 0 0 1.4 -.65')}<filter id="${P}e" x="-4%" y="-4%" width="108%" height="108%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7 5"/><feComposite in="d" operator="in"/></filter></defs>`+
  r(0,0,800,1000,C)+r(0,0,800,1000,'#fff',{filter:`url(#${P}n)`,opacity:.6})+
