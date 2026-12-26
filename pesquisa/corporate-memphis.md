@@ -1,0 +1,6 @@
+# Corporate Memphis | pesquisa
+Design de ilustração vetorial corporativa dos anos 2010, aplicado a produtos e comunicação digital, não uma escola histórica unívoca. A agência BUCK foi contratada pelo Facebook em 2017 e desenvolveu Alegria, um sistema amplo de ilustração e animação para diversas mídias. [BUCK: Facebook Alegria](https://buck.co/work/facebook-alegria). As imagens da documentação mostram construção com formas simples, proporções elásticas e personagens em ações. A designação Corporate Memphis é posterior e informal, muitas vezes crítica; não equivale ao grupo Memphis de Milão.
+- [Humaaans, Pablo Stanley](https://www.humaaans.com/): biblioteca de pessoas montáveis por rotação, posicionamento e substituição de partes. O exemplo de três figuras mostra como um mesmo vocabulário sustenta poses distintas.
+- [unDraw, Katerina Limpitsouni](https://undraw.co/): reutilização de ilustrações SVG em produtos, com paleta ajustável.
+- [Michele Rosenthal, A Definitive Essay on Flat Art (2021)](https://michelerosenthal.com/2021/10/26/a-definitive-essay-on-flat-art-or-as-i-will-be-refusing-to-call-it-corporate-memphis/): distinção entre arte plana, contexto corporativo e autoria; a simplificação não é substituto para diversidade de corpos.
+Referências e imagens consultadas, não reproduzidas. A Oitava tem personagens, gestos e sistema próprios.
