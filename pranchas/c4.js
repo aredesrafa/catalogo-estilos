@@ -61,7 +61,7 @@ S['handcrafted']=P=>{const K='#263f35',C='#ebd9b6',R='#b64e31',X=rnd(50),LS='Lon
   t(396,858,'OITAVA',{f:LS,s:186,w:900,c:R,a:'m',ls:4}),t(56,926,'Concerto para a madrugada',{f:LS,s:47,c:K}),t(56,970,'Sábado, 23h, 105.8',{f:LS,s:36,c:K}))+
  t(744,966,'8/58',{f:'Permanent Marker',fb:'cursive',s:28,c:'#5a4a33',a:'e'})};
 
-S['psychedelic']=P=>{const{warp}=require('./warp.js');const A='#ff3d00',B='#2a0fd6',G='#ffc400',M='#ff2e93';
+S['psychedelic']=P=>{const{warp}=require('./warp.js');const A='#ff873c',B='#32134d',G='#fff1b7',M='#ee497d';
  const ring=n(15,i=>{const q=560-i*36;let d='';for(let k=0;k<=72;k++){const a=k*5,w=q+Math.sin(a*Math.PI/180*6+i*.55)*(12+i*.8);d+=(k?'L':'M')+pol(400,330,w,a).join(' ')}return p(d+'Z',[A,B,M,G][i%4])});
  return r(0,0,800,1000,B)+ring+
  mv('spin',400,330,0,n(8,i=>g({transform:`rotate(${i*45} 400 330)`},p('M400 330C360 270 372 200 400 176C428 200 440 270 400 330Z',i%2?G:'#fff')))) +c(400,330,40,B)+c(400,330,22,G)+
