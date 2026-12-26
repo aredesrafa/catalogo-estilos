@@ -1,0 +1,5 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ q('[data-cols="12"]').click();ok('grade real 12',q('[data-module]').style.getPropertyValue('--cols')==='12'&&qq('[data-ruler] span').length===12&&q('[data-tile="title"]').style.getPropertyValue('--span')==='7');q('[data-cols="4"]').click();ok('reflow 4',q('[data-module]').style.getPropertyValue('--cols')==='4'&&qq('[data-ruler] span').length===4&&q('[data-tile="art"]').style.getPropertyValue('--span')==='4');q('[data-cols="8"]').click();ok('reflow 8',q('[data-tile="freq"]').querySelector('[data-span-label]').textContent==='3/8'&&q('[data-cols="8"]').getAttribute('aria-pressed')==='true');
+ const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-cols-label]').textContent==='08 colunas');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};

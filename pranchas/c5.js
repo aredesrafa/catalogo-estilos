@@ -1,6 +1,6 @@
 const {t,r,c,e,l,p,g,n,mv,lg,rg,blur,sh,ish,grain,rnd,pol,arc,play}=require('./lib.js');
 const S={};
-S['swiss-modernism']=P=>{const K='#0c0c0c',O='#ff4a1c',W='#fff',M=(x,y,s,o)=>t(x,y,s,{s:21,w:500,c:K,...o});
+S['swiss-modernism']=P=>{const K='#17212b',O='#0058c8',W='#f8faf9',M=(x,y,s,o)=>t(x,y,s,{s:21,w:500,c:K,...o});
  return r(0,0,800,1000,W)+n(13,i=>l(32+i*61.33,0,32+i*61.33,1000,K,1,{opacity:.13}))+
  M(32,52,'Oitava 105.8')+M(338.7,52,'Ao vivo')+M(461,52,'Arquivo')+M(768,52,'Menu',{a:'e'})+l(32,72,768,72,K,2)+
  g({transform:'translate(18 344)'},t(0,0,'Oit',{s:330,w:600,c:K,ls:-22}))+r(522,96,246,248,O)+mv('spin',645,220,0,c(645,220,84,W),r(641,136,8,84,O))+
