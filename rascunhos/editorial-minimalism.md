@@ -1,0 +1,3 @@
+# Direção: ritmo de leitura
+Uma pequena página editorial no player mantém o trecho do caderno de sábado, com duas variáveis práticas: medida máxima (28–56 ch, limitada pela largura disponível) e corpo (16, 19, 22 px). Altere sem modificar o conteúdo, e observe a linha real se recompor. O restante da interface tem poucas linhas, hierarquia serifada e uma única cor de ação. Não apresentar largura ch como contagem real de caracteres.
+Paleta: papel #faf8f2, tinta #272b23, oliva #546047, linha #d6d1c5. Newsreader e Geist. Hero: fotografia silenciosa original de uma cadeira de madeira perto de uma janela alta à noite, livro aberto sem texto legível e luz lateral suave; composição editorial austera, imagem com espaço e tons naturais, sem marcas ou texto, sem tratar como luxo.
