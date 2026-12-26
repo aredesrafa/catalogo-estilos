@@ -1,0 +1,5 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ const s=q('[data-wave]'),before=q('[data-band="3"]').getAttribute('d');s.value=100;ev(s,'input');ok('curvatura paramétrica',q('[data-band="3"]').getAttribute('d')!==before&&q('[data-wave-value]').textContent==='100%');q('[data-palette="1"]').click();ok('paleta',q('[data-ps-bg]').getAttribute('fill')==='#532565'&&q('[data-band="0"]').getAttribute('fill')==='#a1bd41');s.value=0;ev(s,'input');ok('bandas sem onda',q('[data-wave-value]').textContent==='0%'&&q('[data-palette="1"]').getAttribute('aria-pressed')==='true');
+ const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-wave-value]').textContent==='0%');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};

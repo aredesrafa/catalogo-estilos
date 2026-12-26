@@ -1,0 +1,15 @@
+const refs=[
+['Cooper Hewitt, Remembering Wes Wilson (2020)','Letras que se acomodam em formas orgânicas, espaço e percepção.','https://www.cooperhewitt.org/2020/01/31/remembering-wes-wilson-1937-2020/','Ensaio e imagens de acervo consultados, sem reprodução'],
+['Smithsonian American Art Museum, Victor Moscoso','Interação de cores, bordas e formas e influência dos estudos de Josef Albers.','https://americanart.si.edu/artist/victor-moscoso-18206','Perfil institucional consultado'],
+['MoMA, Wes Wilson, cartaz de 1966','Letreiro fluido, comprimido e campos de alto contraste.','https://www.moma.org/collection/works/5598','Obra consultada, sem reprodução'],
+['SFMOMA, Victor Moscoso, cartaz de 1967','Bandas em vórtice e contraste de cor na impressão.','https://www.sfmoma.org/artwork/95.510/','Obra consultada, sem reprodução'],
+['MoMA, Victor Moscoso, cartaz de 1967','Composição simétrica construída com instrumentos de desenho.','https://www.moma.org/collection/works/5418','Obra consultada, sem reprodução']];
+module.exports={
+abre:'A linguagem psicodélica se consolidou na segunda metade dos anos 1960 em cartazes ligados à contracultura e à cena de São Francisco. Wes Wilson explorou lettering que ocupa formas orgânicas, e Victor Moscoso usou relações cromáticas de grande intensidade óptica, influenciado por Josef Albers. Há diálogo com Art Nouveau e arte óptica, mas não um único método. O board da Oitava calcula oito bandas radiais em coordenadas polares. A posição de cada ponto depende do raio, do ângulo e da intensidade de curvatura; duas paletas exploram interações de cor diferentes. Nada se move automaticamente, e o campo óptico não interfere na operação da rádio.',
+refs,
+passos:{recorte:'50% 50%',itens:[['ps-0','Bandas regulares','Anéis elípticos compartilham o mesmo centro.'],['ps-1','Curvatura','A função polar varia o raio e deforma todas as bandas.'],['ps-2','Paleta alternativa','As formas preservam a geometria enquanto a interação cromática muda.'],['ps-3','Cartaz original','Formas orgânicas e campos radiais sem reprodução de obras.']]},
+casos:[['Wes Wilson, cartaz de 1966','Tipografia integrada a formas fluidas e campos de cor.','https://www.moma.org/collection/works/5598','MoMA'],['Victor Moscoso, cartaz de 1967','Vórtice gráfico impresso e relação entre cores.','https://www.sfmoma.org/artwork/95.510/','SFMOMA'],['Victor Moscoso, cartaz de 1967','Construção geométrica e simetria em cartaz psicodélico.','https://www.moma.org/collection/works/5418','MoMA']],
+falha:['**Confundir com Synthwave.** Não depende de neon, gradientes ou estética eletrônica dos anos 1980.','**Confundir com Art Nouveau.** O foco é a percepção óptica e a contracultura dos anos 1960.','**Usar flash ou padrões de alta frequência.** As bandas aqui são largas, estáticas e ajustadas por ação explícita.','**Tornar dados ilegíveis.** Reserve a deformação à composição gráfica.'],
+acesso:['Curvatura por teclado com porcentagem textual.','Paletas selecionáveis com estado pressionado.','Sem piscar ou animação automática; bandas largas, foco visível e player silencioso.'],
+fontes:refs.map(([n,d,u])=>[n,u])
+};
