@@ -1,0 +1,5 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ q('[data-plate="block"]').click();ok('matriz espelhada',q('[data-block]').getAttribute('transform')==='translate(460 0) scale(-1 1)'&&q('[data-stock]').getAttribute('fill')==='#bc9d6c');q('[data-cut="curvas"]').click();ok('goiva curva',q('[data-cuts="curvas"]').getAttribute('visibility')==='visible'&&q('[data-cuts="diagonal"]').getAttribute('visibility')==='hidden');q('[data-plate="print"]').click();ok('estampa espelhada',q('[data-block]').getAttribute('transform')==='translate(0 0)'&&q('[data-stock]').getAttribute('fill')==='#ebd9b6'&&q('[data-cuts="curvas"]').getAttribute('visibility')==='visible');
+ const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-print-label]').textContent==='Estampa · papel creme');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};
