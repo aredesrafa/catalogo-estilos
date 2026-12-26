@@ -1,4 +1,4 @@
-// A página inteira em jsdom: índice, os 54 estilos, comparação, busca e teclado. Uso: node fonte/teste.js <largura>
+// A página inteira em jsdom: índice, os 54 estilos, comparação, categorias e teclado. Uso: node fonte/teste.js <largura>
 const {JSDOM, VirtualConsole} = require('jsdom'), fs = require('fs');
 const P = __dirname + '/../pagina/';
 const vc = new VirtualConsole(); const err = [];
@@ -30,22 +30,15 @@ const $ = s => w.document.querySelector(s), $$ = s => [...w.document.querySelect
   $('#troca').click(); await z(40); console.log(w.location.hash, $$('#pares [aria-current]').length);
   $('#cA').value = 'bauhaus'; $('#cA').dispatchEvent(new w.Event('change')); await z(40); console.log(w.location.hash, $('#dif').textContent.slice(0, 50));
   $('#cB').value = 'bauhaus'; $('#cB').dispatchEvent(new w.Event('change')); await z(40); console.log(w.location.hash);
-  await go(''); console.log('capa', !$('#capa').hidden, $('#retomar').textContent);
-  for (const q of ['sottsass', 'gradiente', 'brasil', 'São Paulo', '1919', 'zzz', 'ui', 'kinfolk']) {
-    $('#q').value = q; $('#q').dispatchEvent(new w.Event('input'));
-    console.log(q, $$('#parede li').length, $$('#parede li span').slice(0, 4).map(e => e.textContent).join(', '));
+  await go(''); console.log('capa', !$('#capa').hidden);
+  if ($$('#parede li').length!==54 || $$('#parede .faixa').length!==5) ruins.push('galeria inicial');
+  if ($('#capa .intro, #q, #origem, #ordem, #retomar, #sorte, [data-vista]')) ruins.push('controles removidos');
+  for (let i=0;i<5;i++){
+    $(`[data-categoria="${i}"]`).click();
+    if ($$('#parede li').length!==estilos.filter(x=>x.c===i).length || $$('#parede .faixa').length!==1) ruins.push('categoria '+i);
   }
-  $('#q').value = ''; $('#ordem').value = 'data'; $('#ordem').dispatchEvent(new w.Event('change'));
-  console.log($$('#parede h2').map(h => h.textContent + ':' + h.closest('header').querySelector('.faixa-total').textContent).join(' | '), $$('#parede li').length);
-  $('#origem').value = 'doc'; $('#origem').dispatchEvent(new w.Event('change')); console.log('doc', $$('#parede li').length);
   $('#limpar').click();
-  $('[data-categoria="0"]').click();
-  if ($$('#parede li').length !== estilos.filter(x=>x.c===0).length || $$('#parede .faixa').length!==1) ruins.push('filtro de categoria');
-  $('[data-vista="lista"]').click();
-  if (!$('#parede').classList.contains('modo-lista')) ruins.push('modo lista');
-  $('#limpar').click();
-  if ($$('#parede li').length !== 54) ruins.push('limpar filtros');
-  $('[data-vista="grade"]').click();
+  if ($$('#parede li').length!==54 || !$('#limpar').hidden) ruins.push('limpar filtros');
   $('#fita').dispatchEvent(new w.KeyboardEvent('keydown', {key: 'Home', bubbles: true})); await z(40); console.log('home', w.location.hash);
   console.log('ERROS', err.slice(0, 3)); process.exit(faltam || ruins.length || err.length ? 1 : 0);
 })();
