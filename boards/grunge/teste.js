@@ -1,0 +1,5 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ const s=q('[data-grain]');s.value=100;ev(s,'input');ok('perda de tinta',qq('[data-fleck]').every(e=>e.getAttribute('opacity')==='1')&&q('[data-red]').getAttribute('transform')==='translate(8.5 -3.7)');q('[data-proof]').click();ok('prova limpa',qq('[data-fleck]').every(e=>e.getAttribute('opacity')==='0')&&q('[data-grain-value]').textContent==='0%');q('[data-proof]').click();ok('comparação reversível',q('[data-grain-value]').textContent==='100%'&&q('[data-proof]').getAttribute('aria-pressed')==='false');
+ const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-grain-value]').textContent==='100%');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};

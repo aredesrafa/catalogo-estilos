@@ -1,0 +1,7 @@
+# Grunge | pesquisa
+A linguagem gráfica grunge se consolidou nos anos 1990, em diálogo com editoriais independentes, zines, cultura alternativa, fotografia e impressão imperfeita. Não foi uma escola com manifesto único, nem todo design áspero é grunge.
+- [David Carson, Ray Gun Magazine](https://www.davidcarsondesign.com/work/magazine/raygun/): acervo do próprio designer. A edição inaugural de novembro de 1992 mostra mistura de fotografia, manchas, texto denso e desalinhamento, conforme exemplares consultados na [Display Graphic Design Collection](https://bookstore.thisisdisplay.org/products/ray-gun-premiere-issue-november-1992-david-carson).
+- [Barry Deck, Template Gothic, Emigre](https://www.emigre.com/Fonts/template-gothic): fonte criada na virada das décadas de 1980–1990, inspirada em uma placa vernacular da lavanderia, segundo a fundição. Explora deformações da reprodução fotomecânica e questiona a perfeição modernista.
+- [Carson, Ray Gun e prática experimental](https://www.davidcarsondesign.com/t/tag/raygun/): colagem de papel encontrado, impressos efêmeros e fotografias; conteúdo orienta a escolha expressiva.
+- [Entrevista com Carson, Eye on Design](https://eyeondesign.aiga.org/anti-grid-icon-david-carson-on-why-computers-make-you-lazy-and-indie-mag-design-needs-to-liven-up/): processos de colagem e relação com revistas independentes.
+Referências e imagens consultadas, não reproduzidas. Não usar música, bandas, capas ou marcas identificáveis.
