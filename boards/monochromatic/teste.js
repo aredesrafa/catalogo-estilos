@@ -1,0 +1,5 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ const s=q('[data-hue]');const before=q('[data-contrast]').textContent;q('[data-hue-preset="25"]').click();ok('matiz aplicada',q('.mc-board').style.getPropertyValue('--h')==='25'&&q('[data-hue-label]').textContent==='25°'&&q('[data-contrast]').textContent!==before);s.value=151;ev(s,'input');ok('escala global',q('.mc-board').style.getPropertyValue('--h')==='151'&&q('[data-hue-preset="151"]').getAttribute('aria-pressed')==='true'&&parseFloat(q('[data-contrast]').textContent.replace(',','.'))>4.5);
+ const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-hue-label]').textContent==='151°');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};

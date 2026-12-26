@@ -70,7 +70,7 @@ S['psychedelic']=P=>{const{warp}=require('./warp.js');const A='#ff873c',B='#3213
  warp('CONCERTO PARA','Shrikhand-400',{x:30,w:740,top:u=>796+40*Math.sin(u*Math.PI*2+.6),bot:u=>868+26*Math.sin(u*Math.PI*2+2)},G)+
  warp('A MADRUGADA','Shrikhand-400',{x:34,w:732,top:u=>884+26*Math.sin(u*Math.PI*2+2),bot:u=>934},M)+t(400,980,'105.8 FM, sábado às 23h',{f:'Shrikhand',fb:'serif',s:36,c:'#fff',a:'m'})};
 
-S['monochromatic']=P=>{const k=['#fff0ec','#ffd3c9','#ffab99','#fb7c63','#ea4f33','#c22f17','#8c1c0b','#4a0c04'];
+S['monochromatic']=P=>{const k=['#f8f9fc','#e2e7f3','#b5c3e3','#7390d3','#3b61ba','#2a4584','#1b2c55','#0f182f'];
  return r(0,0,800,1000,k[4])+n(8,i=>r(i*100,0,100,[640,600,560,520,480,440,400,360][i],k[i]))+
  g({transform:'translate(0 20)'},p('M180 300H620V600H180Z',k[5])+p('M620 300L680 260V560L620 600Z',k[7])+p('M180 300L240 260H680L620 300Z',k[3])+c(320,450,108,k[6])+c(320,450,82,k[4])+mv('pulse',320,450,0,c(320,450,42,k[1]))+r(456,340,132,64,k[0])+n(6,i=>l(472+i*20,352,472+i*20,i%2?372:384,k[5],4))+l(548,346,548,398,k[7],6)+c(488,480,26,k[2])+c(558,480,26,k[1])+r(462,540,120,16,k[7]))+
  t(48,768,'Oitava',{s:150,w:800,c:k[0],ls:-7})+t(54,836,'Concerto para a madrugada',{s:36,w:600,c:k[0],ls:-.6})+t(54,884,'Sábado, 23h',{s:36,w:600,c:k[7],ls:-.6})+t(746,884,'105.8',{s:36,w:600,c:k[7],a:'e',ls:-.6})+n(8,i=>r(54+i*30,928,30,24,k[i]))};
