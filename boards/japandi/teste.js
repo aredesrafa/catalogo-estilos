@@ -1,0 +1,6 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ const op=q('[data-opening]');op.value=50;ev(op,'input');ok('vão proporcional',q('[data-panel-left]').getAttribute('transform')==='translate(-85 0)'&&q('[data-panel-right]').getAttribute('transform')==='translate(85 0)'&&q('[data-opening-line]').getAttribute('d')==='M145 192H315'&&q('[data-opening-value]').textContent==='50%');
+ q('[data-close-panels]').click();ok('fechamento',q('[data-opening-value]').textContent==='0%'&&q('[data-opening-line]').getAttribute('d')==='M230 192H230');q('[data-open-panels]').click();ok('abertura total',q('[data-panel-left]').getAttribute('transform')==='translate(-170 0)'&&q('[data-panel-right]').getAttribute('transform')==='translate(170 0)'&&q('[data-opening-value]').textContent==='100%');
+ const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-opening-value]').textContent==='100%');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};
