@@ -1,0 +1,15 @@
+const refs=[
+['US Web Design System, Typography','Medida, altura de linha, tamanho e espaçamento como variáveis de leitura.','https://designsystem.digital.gov/components/typography/','Documentação de sistema consultada'],
+['W3C, WCAG Visual Presentation','Referência de apresentação visual ajustável e largura de linha; critério AAA, não certificação do board.','https://www.w3.org/WAI/WCAG22/Understanding/visual-presentation.html','Orientação de acessibilidade consultada'],
+['The Gentlewoman','Composição editorial com contraste de escalas, retratos e espaço em branco.','https://thegentlewoman.co.uk/','Publicação consultada, imagens não reproduzidas'],
+['Kinfolk','Pausas, fotografia editorial e hierarquia das histórias.','https://www.kinfolk.com/','Publicação consultada, imagens não reproduzidas'],
+['Pentagram, Builder','Simplificação de editorias e uso do espaço em branco para conteúdo e dados.','https://www.pentagram.com/work/builder/story','Projeto consultado, sem reprodução']];
+module.exports={
+abre:'Editorial Minimalism é uma abordagem contemporânea que concentra a experiência editorial no texto, na imagem escolhida e no espaço que os organiza. Não é uma escola com manifesto único. Diferentemente de Editorial UI, que neste catálogo investiga navegação e organização de notícias, a ênfase aqui é a medida de leitura, o corpo tipográfico e os respiros. A Oitava apresenta um pequeno caderno fictício: alteram-se a medida máxima da coluna, em ch, e o tamanho do texto, em pixels, enquanto o conteúdo e sua ordem se preservam. Ch é uma unidade tipográfica baseada na largura do zero da fonte, não uma contagem exata dos caracteres de cada linha. A largura real também é limitada pelo dispositivo.',
+refs,
+passos:{recorte:'50% 50%',itens:[['em-0','Medida reduzida','Menos largura máxima, linhas mais curtas.'],['em-1','Medida ampliada','A mesma ideia ocupa uma coluna mais larga quando há espaço.'],['em-2','Corpo ampliado','A escala do tipo muda o ritmo e a quebra de linhas.'],['em-3','Imagem editorial','Fotografia original de uma cadeira, um livro e uma janela.']]},
+casos:[['The Gentlewoman','Retratos e títulos com forte economia de composição.','https://thegentlewoman.co.uk/','The Gentlewoman'],['Kinfolk','Fotografia editorial, histórias e hierarquia elegível por conteúdo.','https://www.kinfolk.com/','Kinfolk'],['USWDS Typography','Tokens para leitura, escala de texto e medidas.','https://designsystem.digital.gov/components/typography/','USWDS']],
+falha:['**Confundir economia visual com ausência de informação.** Rótulos e conteúdo permanecem.','**Confundir com Minimalism geral.** A leitura editorial e a relação texto/imagem definem a abordagem.','**Fixar um número de caracteres como verdade.** Ch é uma unidade de medida; o texto real depende do tipo e da largura disponível.','**Tratar tipografia como ornamento.** Corpo, medida, espaçamento e hierarquia devem colaborar.'],
+acesso:['Medida e tamanho alteráveis por teclado, estado dos botões e valor textual.','Preserva o mesmo texto e não altera o tempo do programa.','Largura limitada à tela; foco visível e player silencioso.'],
+fontes:refs.map(([n,d,u])=>[n,u])
+};
