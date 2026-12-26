@@ -22,7 +22,7 @@ S['deconstructed-design']=P=>{const K='#161519',O='#ef552b',W='#f5f1e8';
  [['105','.8 é um número antes de ser um lugar.'],['23h','é tarde para quem?'],['sáb','ado: dia riscado, nota mantida.']].map(([a,b],i)=>t(132+i*74,836+i*40,a,{s:26,w:900,c:O})+t(188+i*74,836+i*40,b,{f:'Space Mono',s:19,c:K})).join('')+
  l(-10,790,560,980,K,2)+t(770,60,'1',{f:'Playfair Display',fb:'serif',s:46,i:1,c:K,a:'e'})+t(770,970,'nota 1: a margem também fala',{f:'Space Mono',s:17,c:K,a:'e'})+c(716,190,60,'none',{stroke:K,'stroke-width':2})+l(656,190,776,190,K,2)};
 
-S['corporate-memphis']=P=>{const V='#5b4be0',SK='#7a5af0',Pch='#ffb59c',Y='#ffc53d',N='#1f1b4d',T='#1fc2a7',C='#ff6f61',W='#fff';
+S['corporate-memphis']=P=>{const V='#5942db',SK='#f6b38b',Pch='#f6b38b',Y='#ed765b',N='#202047',T='#2eb9a0',C='#ed765b',W='#fff';
  const leaf=(x,y,a,s,k)=>g({transform:`translate(${x} ${y}) rotate(${a}) scale(${s})`},p('M0 0C56 -40 60 -130 0 -210C-60 -130 -56 -40 0 0Z',k),l(0,0,0,-180,W,3,{opacity:.6}));
  return r(0,0,800,1000,'#eceaff')+p('M70 470C20 250 190 90 400 110C640 130 790 250 740 470C700 650 560 690 400 680C220 670 110 640 70 470Z','#d5cfff')+
  leaf(690,712,18,1.1,T)+leaf(716,712,48,.85,'#148f7c')+leaf(664,712,-12,.8,'#148f7c')+

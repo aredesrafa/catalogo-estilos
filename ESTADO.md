@@ -1,6 +1,6 @@
 # Estado
 
-Quarenta e quatro estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Quarenta e cinco estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
@@ -69,7 +69,7 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | organic-modernism | nome posterior | pronto | Concha Bézier de tangente contínua, pontos de controle e poltrona original |
 | industrial | nome posterior | pronto | Vista explodida de caixa acústica, realce de peças e galpão de rádio original |
 | deconstructed-design | documentada | pronto | Fragmentos tipográficos deslocáveis, guias, recomposição e pôster original |
-| corporate-memphis | documentada | falta |  |
+| corporate-memphis | documentada | pronto | Personagem vetorial articulado, gestos, roupas e comunidade ilustrada |
 | grunge | nome posterior | falta |  |
 | handcrafted | rótulo informal | falta |  |
 | psychedelic | documentada | falta |  |
