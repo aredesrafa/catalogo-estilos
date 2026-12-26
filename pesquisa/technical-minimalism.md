@@ -1,0 +1,7 @@
+# Technical Minimalism | pesquisa
+Technical Minimalism é um rótulo informal de abordagem contemporânea: reduzir o desenho ao necessário para medir, compreender e operar com precisão. Não corresponde a uma escola ou movimento histórico único. No catálogo, diferencia-se do Minimalism geral por privilegiar unidades, escalas, intervalos e estados explícitos; do Techno-industrial por evitar a estética das máquinas, infraestrutura e controle de processos.
+- [Vitsœ, Dieter Rams, discurso de 1976](https://www.vitsoe.com/gb/voice/design-by-vitsoe): design não é uma cobertura estética de última hora; qualidade, uso, sistema e clareza são parte do objeto.
+- [Grafana, Time series documentation](https://grafana.com/docs/grafana/latest/visualizations/panels-visualizations/visualizations/time-series/): exemplos de ampliação de intervalos temporais, cursores, eixos e leitura de valores sem alterar os dados.
+- [Tektronix, Oscilloscope Fundamentals: Capturing Your Signal](https://www.tek.com/en/documents/poster/oscilloscope-fundamentals-capturing-your-signal): referência visual de cursores e escala de medida; somente interface e organização gráfica, não circuito ou procedimento técnico.
+- [NIST, Guide for the Use of the International System of Units, SP 811](https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf): convenções de indicação de valor, grandeza e unidade. 
+A régua da Oitava é uma escala temporal fictícia de 0–120 min e não instrumento real. Referências consultadas, sem reprodução de equipamento, interface, marca ou sinal.

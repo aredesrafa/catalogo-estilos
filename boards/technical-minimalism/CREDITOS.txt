@@ -1,0 +1,3 @@
+Régua temporal original, cálculo de coordenadas, identidade fictícia, peças, etapas e fotografia original gerada para o estudo. Sem áudio, sinal ou instrumento real. Sem reprodução de marcas, interfaces ou equipamentos.
+Vitsœ https://www.vitsoe.com/gb/voice/design-by-vitsoe ; Grafana https://grafana.com/docs/grafana/latest/visualizations/panels-visualizations/visualizations/time-series/ ; Tektronix https://www.tek.com/en/documents/poster/oscilloscope-fundamentals-capturing-your-signal ; NIST https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf . Referências consultadas, sem reprodução de código ou procedimento.
+Geist 400/700 e IBM Plex Mono 400 TTF OFL 1.1, acervo fonte/letras e LICENCAS.md.

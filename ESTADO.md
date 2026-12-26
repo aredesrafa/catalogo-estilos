@@ -1,6 +1,6 @@
 # Estado
 
-Cinquenta e três estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
+Cinquenta e quatro estilos já têm board. Quem termina um estilo atualiza só a linha dele. Um estilo com pull request aberto está ocupado.
 
 Não há fila nem agenda: board novo só quando o dono do projeto pedir.
 
@@ -83,5 +83,5 @@ O Glassmorphism foi visto num iPhone de verdade. Os outros boards ainda não for
 | editorial-minimalism | rótulo informal | pronto | Caderno de leitura com medida e corpo tipográfico ajustáveis |
 | neo-bauhaus | rótulo informal | pronto | Matriz editável de marca modular global, giro e restauração |
 | techno-industrial | rótulo informal | pronto | Fluxo de sinal fictício, desvios e atraso hipotético calculado |
-| technical-minimalism | rótulo informal | falta |  |
+| technical-minimalism | rótulo informal | pronto | Régua temporal real com zoom, cursor e divisões calculadas |
 
