@@ -1,0 +1,7 @@
+# Techno-industrial | pesquisa
+Techno-industrial é um rótulo informal de hibridização contemporânea: matéria e organização de sistemas industriais, mais instrumentação digital, telemetria e visualização de processos. Não é uma escola de arte única. As interfaces de controle industrial são referências funcionais, não um gênero ficcional nem um requisito visual universal.
+- [Siemens SIMATIC WinCC Unified](https://www.siemens.com/en-us/products/simatic-wincc/unified/): visualização escalável de máquinas e processos, interação com informação operacional.
+- [Rockwell Automation, PlantPAx User Interface Features](https://literature.rockwellautomation.com/idc/groups/literature/documents/wp/ssb-wp009_-en-p.pdf): hierarquia de telas, estados, diagrama de processo e detalhamento progressivo.
+- [Inductive Automation, Ignition Perspective](https://docs.inductiveautomation.com/docs/2027/ignition-modules/perspective): visualização móvel de sistemas industriais, monitoramento e controles.
+- [ABB, System 800xA Operations](https://library.e.abb.com/public/9b0e967a68aa48f6bcc2ff88ff64cffb/3BSE036904-510_F_en_System_800xA_Operations_5.1.pdf): estação de operação integrada de controle e monitoramento de processos.
+As referências orientam clareza dos diagramas e estados; nenhum código, equipamento, marca, interface proprietária ou procedimento operacional é reproduzido. A Oitava usa um diagrama fictício e silencioso.

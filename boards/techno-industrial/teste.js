@@ -1,0 +1,5 @@
+module.exports=async({q,qq,ev,z,ok})=>{
+ q('[data-stage="filter"]').click();ok('desvio filtro',q('[data-bypass="filter"]').getAttribute('stroke')==='#e7b251'&&q('[data-node-state="filter"]').textContent==='DESVIO'&&q('[data-latency]').textContent==='19 ms');q('[data-stage="normalize"]').click();ok('dois desvios',q('[data-latency]').textContent==='12 ms'&&q('[data-bypass="normalize"]').getAttribute('stroke-dasharray')==='none');q('[data-stage="filter"]').click();ok('voltar etapa',q('[data-latency]').textContent==='15 ms'&&q('[data-direct="filter"]').getAttribute('stroke')==='#41d7e4');
+ const t=q('[data-tempo]');t.value=35;ev(t,'input');ok('tempo independente',q('[data-remaining]').textContent==='85'&&q('[data-latency]').textContent==='15 ms');
+ const i=q('[data-inspect]');i.value=5;ev(i,'input');ok('amostra',q('[data-sample]').textContent==='29 / 90');q('[data-serie="mes"]').click();await z(350);ok('mês',q('[data-sample]').textContent==='53 / 90');q('[data-tocar]').click();q('[data-listen]').click();ok('CTA retoma',q('[data-state]').textContent==='No ar');
+};
