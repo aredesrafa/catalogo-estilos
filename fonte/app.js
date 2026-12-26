@@ -4,12 +4,11 @@ const {estilos:E,categorias:C,pares:PARES,origens:K}=JSON.parse($('#dados').text
 $('.pular').addEventListener('click',e=>{e.preventDefault();$('#conteudo').focus();$('#conteudo').scrollIntoView()});
 const T=E.length,POR=Object.fromEntries(E.map((x,i)=>[x.slug,(x.i=i,x)]));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const liso=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const calmo=matchMedia('(prefers-reduced-motion:reduce)'),larga=matchMedia('(min-width:900px)');
 const guarda={le:(k,p)=>{try{return JSON.parse(localStorage.getItem('estilos-'+k))??p}catch{return p}},grava:(k,v)=>{try{localStorage.setItem('estilos-'+k,JSON.stringify(v))}catch{}}};
 const EIXOS=['Tipografia','Cor','Forma','Superfície','Composição'];
 const vistos=new Set(guarda.le('vistos',[]).filter(s=>POR[s]));
-let atual=POR[guarda.le('ultimo','')]?.i??-1,rolagem=0,ordem='lista',origem='',categoria=-1,vista=guarda.le('vista','grade')==='lista'?'lista':'grade',tela='';
+let atual=POR[guarda.le('ultimo','')]?.i??-1,rolagem=0,categoria=-1,tela='';
 const thumb=(x,l='lazy')=>`<img src="mini/${x.slug}.webp" alt="" width="360" height="450" loading="${l}" decoding="async">`;
 
 /* prancha: miniatura na hora, SVG com as fontes carregadas por cima */
@@ -30,31 +29,22 @@ async function monta(el,x,tocar=true){
 const toca=el=>{if(calmo.matches)return;el.classList.remove('toca');void el.offsetWidth;el.classList.add('toca')};
 
 /* parede */
-const PERIODOS=[['Até 1914',0,1914],['1915 a 1945',1915,1945.99],['1946 a 1979',1946,1979.99],['1980 a 1999',1980,1999.99],['2000 a 2015',2000,2015.99],['2016 em diante',2016,3000]];
 const C_CURTAS=['Digital e interfaces','Futuristas e tecnológicas','Gráficos e artísticos','Branding e direção de arte','Contemporâneas e híbridas'];
 const num=n=>String(n).padStart(2,'0');
-const cartao=x=>`<li><a href="#${x.slug}" aria-label="Abrir ${esc(x.n)}, ${esc(x.y)}"><div class="cartao-imagem">${thumb(x)}</div><div class="cartao-info"><p class="cartao-meta"><span>${num(x.i+1)} / ${esc(x.y)}</span>${vistos.has(x.slug)?'<span class="visto">Visto</span>':''}</p><div class="cartao-titulo"><span>${esc(x.n)}</span><span class="seta"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></span></div><p class="cartao-def">${esc(x.d)}</p></div></a></li>`;
+const cartao=x=>`<li><a href="#${x.slug}" aria-label="Abrir ${esc(x.n)}, ${esc(x.y)}"><div class="cartao-imagem">${thumb(x)}</div><div class="cartao-info"><p class="cartao-meta"><span>${num(x.i+1)} / ${esc(x.y)}</span>${vistos.has(x.slug)?'<span class="visto">Visto</span>':''}</p><div class="cartao-titulo"><span>${esc(x.n)}</span><span class="seta"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12 12 4M5 4h7v7"/></svg></span></div></div></a></li>`;
 $('#categorias').innerHTML=[['Todos',-1],...C_CURTAS.map((n,i)=>[n,i])].map(([n,i])=>`<button type="button" data-categoria="${i}" aria-pressed="${i===categoria}">${esc(n)} <span>${num(i<0?T:E.filter(x=>x.c===i).length)}</span></button>`).join('');
 function parede(){
-  const q=liso($('#q').value.trim()),ok=E.filter(x=>(categoria<0||x.c===categoria)&&(!origem||x.k===origem)&&(!q||x.indice.includes(q)));
-  if(q)ok.sort((a,b)=>(liso(b.n).includes(q)-liso(a.n).includes(q))||a.i-b.i);
-  const grupos=q?[['Resultados da busca',ok,'']]:ordem==='data'?PERIODOS.map(([n,a,b])=>[n,ok.filter(x=>x.ys>=a&&x.ys<=b).sort((a,b)=>a.ys-b.ys),'']):C.map((n,i)=>[n,ok.filter(x=>x.c===i),num(i+1)]);
-  $('#parede').classList.toggle('modo-lista',vista==='lista');
-  $('#parede').innerHTML=ok.length?grupos.filter(g=>g[1].length).map(([n,l,k])=>`<section class="faixa"><div class="miolo"><header><div class="faixa-titulo">${k?'<p class="faixa-num">'+k+' / Família</p>':''}<h2>${esc(n)}</h2></div><span class="faixa-total">${num(l.length)} ${l.length===1?'estilo':'estilos'}</span></header><ul class="parede">${l.map(cartao).join('')}</ul></div></section>`).join(''):`<div class="miolo vazio"><p>Nenhum estilo encontrado. Tente outro termo ou ajuste os filtros.</p><button class="texto-acao" id="limpar-vazio">Ver todos os estilos</button></div>`;
+  const ok=E.filter(x=>categoria<0||x.c===categoria);
+  const grupos=C.map((n,i)=>[n,ok.filter(x=>x.c===i),num(i+1)]);
+  $('#parede').innerHTML=ok.length?grupos.filter(g=>g[1].length).map(([n,l,k])=>`<section class="faixa"><div class="miolo"><header><div class="faixa-titulo">${k?'<p class="faixa-num">'+k+' / Família</p>':''}<h2>${esc(n)}</h2></div><span class="faixa-total">${num(l.length)} ${l.length===1?'estilo':'estilos'}</span></header><ul class="parede">${l.map(cartao).join('')}</ul></div></section>`).join(''):`<div class="miolo vazio"><p>Nenhum estilo encontrado nesta família.</p><button class="texto-acao" id="limpar-vazio">Ver todos os estilos</button></div>`;
   $('#achados').textContent=`${ok.length} de ${T} estilos`;
-  $('#limpar').hidden=!q&&!origem&&categoria<0&&ordem==='lista';
+  $('#limpar').hidden=categoria<0;
   $('#limpar-vazio')?.addEventListener('click',limpa);
   $$('[data-categoria]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.categoria===categoria));
-  $$('[data-vista]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.vista===vista));
 }
-function limpa(){categoria=-1;origem='';ordem='lista';$('#q').value='';$('#origem').value='';$('#ordem').value='lista';parede()}
+function limpa(){categoria=-1;parede();$('#categorias').scrollLeft=0}
 $('#limpar').addEventListener('click',limpa);
-$('#q').addEventListener('input',parede);
-$('#q').addEventListener('keydown',e=>{if(e.key==='Enter'){const a=$('#parede a');if(a&&$('#q').value.trim())location.hash=a.hash}if(e.key==='Escape'){$('#q').value='';parede()}});
-$('#ordem').addEventListener('change',e=>{ordem=e.target.value;parede()});
-$('#origem').addEventListener('change',e=>{origem=e.target.value;parede()});
 $$('[data-categoria]').forEach(b=>b.addEventListener('click',()=>{categoria=+b.dataset.categoria;parede()}));
-$$('[data-vista]').forEach(b=>b.addEventListener('click',()=>{vista=b.dataset.vista;guarda.grava('vista',vista);parede()}));
 
 /* board: peças de interface em HTML, isoladas num shadow root para a pele de um estilo não vazar para a página */
 const lidos={},roteiro=u=>lidos[u]??=new Promise((ok,mal)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=mal;document.head.append(s)});
@@ -142,7 +132,7 @@ fita.addEventListener('keydown',e=>{const m={ArrowRight:1,ArrowUp:1,ArrowLeft:-1
 let foco=false;
 addEventListener('keydown',e=>{const de=e.composedPath()[0];if(e.metaKey||e.ctrlKey||e.altKey||/INPUT|SELECT|TEXTAREA/.test(de.tagName))return;
   if(tela==='estacao'&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){location.hash=E[(atual+(e.key==='ArrowRight'?1:T-1))%T].slug}
-  if(e.key==='/'){e.preventDefault();location.hash='';mudaTela('capa');$('#q').focus()}});
+  });
 larga.addEventListener('change',()=>ponteiro(atual,false));
 
 /* rotas */
@@ -153,9 +143,7 @@ function rota(){
   const h=decodeURIComponent(location.hash.slice(1)),[a,b]=h.split('--');
   if(POR[h]){mudaTela('estacao');estacao(POR[h]);scrollTo(0,0);document.title=POR[h].n+', catálogo de estilos';ponteiro(atual);if(!foco)$('#estacao h1').focus({preventScroll:true});foco=false}
   else if(h==='comparar'||(POR[a]&&POR[b]&&a!==b)){const era=mudaTela('comparar');comparar(POR[a]??POR.vaporwave,POR[b]??POR.synthwave);if(era!=='comparar')scrollTo(0,0);document.title='Comparar estilos, catálogo de estilos';ponteiro(atual,false)}
-  else{const era=mudaTela('capa');parede();retoma();document.title='Catálogo de estilos de design';ponteiro(atual,false);if(era&&era!=='capa')scrollTo(0,rolagem)}
+  else{const era=mudaTela('capa');parede();document.title='Catálogo de estilos de design';ponteiro(atual,false);if(era&&era!=='capa')scrollTo(0,rolagem)}
 }
-const retoma=()=>{const x=E[atual],r=$('#retomar');r.hidden=!x;if(x){r.href='#'+x.slug;r.textContent=`Continuar em ${x.n}`}};
-$('#sorte').addEventListener('click',()=>{const f=E.filter(x=>!vistos.has(x.slug)),l=f.length?f:E;location.hash=l[Math.random()*l.length|0].slug});
 addEventListener('hashchange',rota);rota();
 }
