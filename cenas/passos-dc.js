@@ -1,0 +1,8 @@
+const path=require('path'),{Resvg}=require('@resvg/resvg-js'),sharp=require('sharp'),root=path.join(__dirname,'..');
+const fonts=['Arimo-400.ttf','Arimo-700.ttf','ArchivoBlack-400.ttf'].map(n=>path.join(root,'fonte/letras',n));
+const html=require('../boards/deconstructed-design/board.js').html({hero:''}),art=html.match(/<figure class="dc-assembly"><svg[^>]*>([\s\S]*?)<\/svg>/)[1];
+const offsets=[0,-20,29,-13];
+function scene(v,guides){return art.replace(/data-band="(\d+)"/g,(_,k)=>'transform="translate('+offsets[+k]*v/100+' 0)"').replace(/data-guide/g,'visibility="'+(guides?'visible':'hidden')+'"')}
+const T=(x,y,s,n=28,c='#161519',f='Arimo')=>'<text x="'+x+'" y="'+y+'" font-family="'+f+'" font-size="'+n+'" fill="'+c+'">'+s+'</text>';
+async function rend(i,title,desc,v,g){const svg='<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600"><rect width="960" height="600" fill="#f5f1e8"/>'+T(37,72,title,48,'#161519','Archivo Black')+'<g transform="translate(36 110) scale(1.93)">'+scene(v,g)+'</g>'+T(36,555,desc,22)+'</svg>';await sharp(new Resvg(svg,{font:{fontFiles:fonts,loadSystemFonts:false,defaultFontFamily:'Arimo'}}).render().asPng()).webp({quality:88}).toFile(path.join(root,'fonte/passos/dc-'+i+'.webp'))}
+(async()=>{await rend(0,'01 / LEITURA','Palavra integral, os fragmentos compartilham o eixo.',0,true);await rend(1,'02 / CORTE','As relações entre faixas e margens modificam a leitura.',100,true);await rend(2,'03 / INTERVALO','Sem as guias, resta a composição tipográfica.',100,false);await sharp(path.join(root,'herois/deconstructed-design.webp')).resize(960,600,{fit:'cover'}).webp({quality:88}).toFile(path.join(root,'fonte/passos/dc-3.webp'))})();
